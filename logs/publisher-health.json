@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T20:07:28.955Z",
+  "checked_at": "2026-11-28T20:12:45.245Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-11-28T20:07:27.315Z",
+    "checked_at": "2026-11-28T20:12:40.033Z",
     "usage": 9,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-11-28T20:22:27.315Z",
+    "next_check_at": "2026-11-28T20:27:40.033Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-11-28T20:02:29.680Z",
-    "usage": 11,
+    "usage": 12,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-11-28T20:17:29.680Z",
@@ -54,8 +54,24 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-11-28T20:06:41.389Z",
-  "publications": [],
-  "failures": [],
+  "threads_next_eligible_at": "2026-11-28T21:42:38.509Z",
+  "publications": [
+    {
+      "file": "2251-eminem-showed-anderson-cooper-how-to-rhyme-orange-on-60-minutes-.json",
+      "id": "2251-eminem-showed-anderson-cooper-how-to-rhyme-orange-on-60-minutes-",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18095038019214473"
+    }
+  ],
+  "failures": [
+    {
+      "file": "2250-ari-apologizes-to-money-bagg-yo.json",
+      "id": "2250-ari-apologizes-to-money-bagg-yo",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AuOdDg0E27GteNSHeP_sKhj\"}}"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

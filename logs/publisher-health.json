@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T22:30:50.734Z",
+  "checked_at": "2026-11-28T22:36:02.108Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -29,13 +29,13 @@
     "instagram_usage": 10,
     "platform_quota_usage": 10,
     "instagram_remaining": 2,
-    "reserved_story_slots": 0,
+    "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-11-28T23:09:34.475Z",
     "next_budget_eligible_at": null,
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -56,6 +56,14 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-11-28T23:19:31.459Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2250-ari-apologizes-to-money-bagg-yo.json",
+      "id": "2250-ari-apologizes-to-money-bagg-yo",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "instagram_story: ERROR; media refresh required after 3 failed containers"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

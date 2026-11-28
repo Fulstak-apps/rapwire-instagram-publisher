@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T21:44:22.994Z",
+  "checked_at": "2026-11-28T21:49:43.317Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-11-28T21:44:21.719Z",
-    "usage": 9,
+    "checked_at": "2026-11-28T21:49:32.976Z",
+    "usage": 10,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-11-28T21:59:21.719Z",
+    "next_check_at": "2026-11-28T22:04:32.976Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -45,17 +45,32 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-11-28T21:34:18.015Z",
-    "usage": 11,
+    "checked_at": "2026-11-28T21:49:21.928Z",
+    "usage": 12,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-11-28T21:49:18.015Z",
+    "next_check_at": "2026-11-28T22:04:21.928Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-11-28T21:42:38.509Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-11-28T23:19:31.459Z",
+  "publications": [
+    {
+      "file": "2252-ohgeesy-spreads-love-on-thanksgiving-by-giving-back-to-the-commu.json",
+      "id": "2252-ohgeesy-spreads-love-on-thanksgiving-by-giving-back-to-the-commu",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18094609508695723"
+    },
+    {
+      "file": "2251-eminem-showed-anderson-cooper-how-to-rhyme-orange-on-60-minutes-.json",
+      "id": "2251-eminem-showed-anderson-cooper-how-to-rhyme-orange-on-60-minutes-",
+      "platform": "instagram_story",
+      "status": "published",
+      "media_id": "18132352055477310"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

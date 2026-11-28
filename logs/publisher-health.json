@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T17:46:08.788Z",
+  "checked_at": "2026-11-28T17:51:06.584Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -56,6 +56,14 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-11-28T18:30:44.113Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2247-eating-on-thanksgiving-and-the-instrumental-lists-some-of-his-fa.json",
+      "id": "2247-eating-on-thanksgiving-and-the-instrumental-lists-some-of-his-fa",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "instagram_story: ERROR; media refresh required after 3 failed containers"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

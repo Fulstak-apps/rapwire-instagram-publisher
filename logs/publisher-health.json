@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T20:58:52.933Z",
+  "checked_at": "2026-11-28T21:04:00.821Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-11-28T20:58:51.656Z",
+    "checked_at": "2026-11-28T21:03:56.219Z",
     "usage": 8,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-11-28T21:13:51.656Z",
+    "next_check_at": "2026-11-28T21:18:56.219Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-11-28T20:47:55.327Z",
+    "checked_at": "2026-11-28T21:03:54.898Z",
     "usage": 11,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-11-28T21:02:55.327Z",
+    "next_check_at": "2026-11-28T21:18:54.898Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-11-28T21:42:38.509Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2250-ari-apologizes-to-money-bagg-yo.json",
+      "id": "2250-ari-apologizes-to-money-bagg-yo",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AxxwHDaAnDrdm3t2Fq_ymwk\"}}"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -65,14 +65,14 @@
   "threads_story_status": "not_supported",
   "threads_story_note": "Threads API publishing supports posts, video posts, image posts, carousels, and replies; a separate Story format is not available through the current publisher.",
   "media_cleanup_status": "pending",
-  "media_cleanup_error": "ENOENT: no such file or directory, rename '/home/runner/work/rapwire-instagram-publisher/rapwire-instagram-publisher/media/2250-ari-apologizes-to-money-bagg-yo.mp4' -> '/home/runner/.Trash/RapWire-1795899532851-2250-ari-apologizes-to-money-bagg-yo.mp4'",
+  "media_cleanup_error": "ENOENT: no such file or directory, rename '/home/runner/work/rapwire-instagram-publisher/rapwire-instagram-publisher/media/2250-ari-apologizes-to-money-bagg-yo.mp4' -> '/home/runner/.Trash/RapWire-1795899840725-2250-ari-apologizes-to-money-bagg-yo.mp4'",
   "instagram_story_container_created_at": "2026-11-28T20:58:50.865Z",
-  "instagram_story_status": "pending",
-  "instagram_story_container_status": "ERROR",
-  "instagram_story_error": "instagram_story: ERROR; retry after 2026-11-28T20:57:45.175Z: Error: Media upload has failed with error code 2207032",
-  "instagram_story_retry_at": "2026-11-28T20:57:45.175Z",
+  "instagram_story_status": "failed",
+  "instagram_story_container_status": "FINISHED",
+  "instagram_story_error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AxxwHDaAnDrdm3t2Fq_ymwk\"}}",
+  "instagram_story_retry_at": "2026-11-28T21:14:00.724Z",
   "instagram_story_container_failures": 1,
   "instagram_story_previous_container_id": "18121472996078478",
   "instagram_story_container_id": "18121475669078478",
-  "instagram_story_container_checked_at": "2026-11-28T20:58:50.865Z"
+  "instagram_story_container_checked_at": "2026-11-28T21:03:55.199Z"
 }

@@ -65,14 +65,12 @@
   "threads_story_status": "not_supported",
   "threads_story_note": "Threads API publishing supports posts, video posts, image posts, carousels, and replies; a separate Story format is not available through the current publisher.",
   "media_cleanup_status": "pending",
-  "media_cleanup_error": "ENOENT: no such file or directory, rename '/home/runner/work/rapwire-instagram-publisher/rapwire-instagram-publisher/media/2248-ll-cool-j-says-he-knocked-jamie-foxx-out-cold-while-filming-any-.mp4' -> '/home/runner/.Trash/RapWire-1795888869709-2248-ll-cool-j-says-he-knocked-jamie-foxx-out-cold-while-filming-any-.mp4'",
+  "media_cleanup_error": "ENOENT: no such file or directory, rename '/home/runner/work/rapwire-instagram-publisher/rapwire-instagram-publisher/media/2248-ll-cool-j-says-he-knocked-jamie-foxx-out-cold-while-filming-any-.mp4' -> '/home/runner/.Trash/RapWire-1795889184278-2248-ll-cool-j-says-he-knocked-jamie-foxx-out-cold-while-filming-any-.mp4'",
   "instagram_story_container_created_at": "2026-11-28T17:46:05.019Z",
   "instagram_story_status": "failed",
-  "instagram_story_container_status": "FINISHED",
-  "instagram_story_error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AKywphuToc4-4l2Be0MFHwl\"}}",
-  "instagram_story_retry_at": "2026-11-28T18:06:16.306Z",
-  "instagram_story_container_failures": 1,
-  "instagram_story_previous_container_id": "18121461290078478",
-  "instagram_story_container_id": "18121464929078478",
-  "instagram_story_container_checked_at": "2026-11-28T17:56:08.862Z"
+  "instagram_story_container_status": "ERROR",
+  "instagram_story_error": "instagram_story: ERROR; retry after 2026-11-28T19:06:23.835Z: Error: Media upload has failed with error code 2207032",
+  "instagram_story_retry_at": "2026-11-28T19:06:23.835Z",
+  "instagram_story_container_failures": 2,
+  "instagram_story_previous_container_id": "18121464929078478"
 }

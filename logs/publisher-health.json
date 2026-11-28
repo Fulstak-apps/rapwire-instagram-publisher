@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T21:39:35.201Z",
+  "checked_at": "2026-11-28T21:44:22.994Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-11-28T21:39:17.517Z",
+    "checked_at": "2026-11-28T21:44:21.719Z",
     "usage": 9,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-11-28T21:54:17.517Z",
+    "next_check_at": "2026-11-28T21:59:21.719Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,17 +26,17 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 8,
-    "platform_quota_usage": 8,
-    "instagram_remaining": 4,
-    "reserved_story_slots": 0,
+    "instagram_usage": 9,
+    "platform_quota_usage": 9,
+    "instagram_remaining": 3,
+    "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-11-28T23:09:34.475Z",
     "next_budget_eligible_at": null,
-    "feed_allowed": true,
+    "feed_allowed": false,
     "story_allowed": true
   },
   "instagram_steps": 1,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,16 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-11-28T21:42:38.509Z",
-  "publications": [
-    {
-      "file": "2251-eminem-showed-anderson-cooper-how-to-rhyme-orange-on-60-minutes-.json",
-      "id": "2251-eminem-showed-anderson-cooper-how-to-rhyme-orange-on-60-minutes-",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18094331162229952",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

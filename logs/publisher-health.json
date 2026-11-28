@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T19:57:23.441Z",
+  "checked_at": "2026-11-28T20:02:43.382Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-11-28T19:57:21.931Z",
-    "usage": 8,
+    "checked_at": "2026-11-28T20:02:30.755Z",
+    "usage": 9,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-11-28T20:12:21.931Z",
+    "next_check_at": "2026-11-28T20:17:30.755Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -30,7 +30,7 @@
     "platform_quota_usage": 8,
     "instagram_remaining": 4,
     "reserved_story_slots": 0,
-    "next_feed_eligible_at": "2026-11-28T19:56:41.529Z",
+    "next_feed_eligible_at": "2026-11-28T21:32:42.586Z",
     "next_budget_eligible_at": null,
     "feed_allowed": true,
     "story_allowed": true
@@ -45,17 +45,26 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-11-28T19:47:19.096Z",
+    "checked_at": "2026-11-28T20:02:29.680Z",
     "usage": 11,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-11-28T20:02:19.096Z",
+    "next_check_at": "2026-11-28T20:17:29.680Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-11-28T20:06:41.389Z",
-  "publications": [],
+  "publications": [
+    {
+      "file": "2250-ari-apologizes-to-money-bagg-yo.json",
+      "id": "2250-ari-apologizes-to-money-bagg-yo",
+      "platform": "instagram",
+      "status": "published",
+      "media_id": "18066276209555547",
+      "content_type": "video"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

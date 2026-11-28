@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T18:26:42.386Z",
+  "checked_at": "2026-11-28T18:31:31.444Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-11-28T18:26:29.176Z",
+    "checked_at": "2026-11-28T18:31:29.775Z",
     "usage": 7,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-11-28T18:41:29.176Z",
+    "next_check_at": "2026-11-28T18:46:29.775Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,17 +26,17 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 6,
-    "platform_quota_usage": 6,
-    "instagram_remaining": 6,
-    "reserved_story_slots": 0,
+    "instagram_usage": 7,
+    "platform_quota_usage": 7,
+    "instagram_remaining": 5,
+    "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-11-28T19:56:41.529Z",
     "next_budget_eligible_at": null,
-    "feed_allowed": true,
+    "feed_allowed": false,
     "story_allowed": true
   },
   "instagram_steps": 1,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,26 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-11-28T18:16:18.415Z",
+    "checked_at": "2026-11-28T18:31:27.870Z",
     "usage": 11,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-11-28T18:31:18.415Z",
+    "next_check_at": "2026-11-28T18:46:27.870Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-11-28T18:30:44.113Z",
-  "publications": [
-    {
-      "file": "2249-family-can-wait-gta6.json",
-      "id": "2249-family-can-wait-gta6",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "17982564192138017",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

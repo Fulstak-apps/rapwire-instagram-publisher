@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T19:16:54.955Z",
+  "checked_at": "2026-11-28T19:22:00.628Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -29,13 +29,13 @@
     "instagram_usage": 8,
     "platform_quota_usage": 8,
     "instagram_remaining": 4,
-    "reserved_story_slots": 0,
+    "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-11-28T19:56:41.529Z",
     "next_budget_eligible_at": null,
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -56,6 +56,14 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-11-28T20:06:41.389Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2248-ll-cool-j-says-he-knocked-jamie-foxx-out-cold-while-filming-any-.json",
+      "id": "2248-ll-cool-j-says-he-knocked-jamie-foxx-out-cold-while-filming-any-",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "instagram_story: ERROR; media refresh required after 3 failed containers"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

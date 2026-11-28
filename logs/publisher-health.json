@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T17:10:36.625Z",
+  "checked_at": "2026-11-28T17:15:42.088Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -29,13 +29,13 @@
     "instagram_usage": 6,
     "platform_quota_usage": 6,
     "instagram_remaining": 6,
-    "reserved_story_slots": 0,
+    "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-11-28T18:20:41.985Z",
     "next_budget_eligible_at": null,
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-11-28T17:00:36.102Z",
-    "usage": 12,
+    "checked_at": "2026-11-28T17:15:40.593Z",
+    "usage": 11,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-11-28T17:15:36.102Z",
+    "next_check_at": "2026-11-28T17:30:40.593Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-11-28T18:30:44.113Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2248-ll-cool-j-says-he-knocked-jamie-foxx-out-cold-while-filming-any-.json",
+      "id": "2248-ll-cool-j-says-he-knocked-jamie-foxx-out-cold-while-filming-any-",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "instagram_story: ERROR; retry after 2026-11-28T17:45:40.775Z: Error: Media upload has failed with error code 2207032"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

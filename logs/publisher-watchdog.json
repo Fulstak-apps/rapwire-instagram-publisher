@@ -1,9 +1,9 @@
 {
-  "reserve_count": 44,
-  "reserve_hours": 22,
+  "reserve_count": 43,
+  "reserve_hours": 21.5,
   "reserve_low": false,
   "queue_empty": false,
-  "overdue": false,
+  "overdue": true,
   "cap_held": false,
   "health_stale": false,
   "processing": [],
@@ -12,8 +12,6 @@
   "threads_video_overdue": true,
   "threads_blocked": false,
   "ready": [
-    "2245-this-week-was-the-18th-year-anniversary-of-kanye-west-s-808s-hea",
-    "2246-this-is-a-top-10-jid-song-got-the-story-behind-one-of-s-best-ver",
     "2247-eating-on-thanksgiving-and-the-instrumental-lists-some-of-his-fa",
     "2248-ll-cool-j-says-he-knocked-jamie-foxx-out-cold-while-filming-any-",
     "2249-family-can-wait-gta6",
@@ -55,10 +53,11 @@
     "2285-moneybagg-yo-handed-out-turkeys-and-fresh-produce-to-200-memphis",
     "2286-mickey-factz-gives-conway-the-machine-his-flowers-as-this-week-s",
     "2287-wu-tang-clan-brought-c-r-e-a-m-to-the-nfl-thanksgiving-day-halft",
+    "2288-ray-j-is-finished-after-princess-caught-him-with-celina-powell-n",
     "rapwire-carousel-2026-11-27-0800"
   ],
   "dispatch": true,
   "reason": "missed_threads_video_window",
-  "checked_at": "2026-11-28T04:54:38.667Z",
+  "checked_at": "2026-11-28T13:44:06.671Z",
   "deferred": []
 }

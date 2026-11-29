@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T22:24:43.470Z",
+  "checked_at": "2026-11-29T22:47:32.116Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-11-29T22:24:42.098Z",
-    "usage": 11,
+    "checked_at": "2026-11-29T22:47:22.199Z",
+    "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-11-29T22:39:42.098Z",
+    "next_check_at": "2026-11-29T23:02:22.199Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-11-29T22:12:53.678Z",
+    "checked_at": "2026-11-29T22:47:20.802Z",
     "usage": 14,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-11-29T22:27:53.678Z",
+    "next_check_at": "2026-11-29T23:02:20.802Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-11-29T23:48:03.598Z",
-  "publications": [],
+  "publications": [
+    {
+      "file": "2273-peak-the-weeknd-s-new-song-my-only-vice-with-justice-could-be-dr.json",
+      "id": "2273-peak-the-weeknd-s-new-song-my-only-vice-with-justice-could-be-dr",
+      "platform": "instagram_story",
+      "status": "published",
+      "media_id": "17959569438323666"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

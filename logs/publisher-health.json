@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T17:00:40.833Z",
+  "checked_at": "2026-11-29T17:05:19.149Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -26,16 +26,16 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 11,
-    "platform_quota_usage": 11,
-    "instagram_remaining": 1,
-    "reserved_story_slots": 0,
+    "instagram_usage": 12,
+    "platform_quota_usage": 12,
+    "instagram_remaining": 0,
+    "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-11-29T18:30:39.502Z",
-    "next_budget_eligible_at": null,
-    "feed_allowed": true,
-    "story_allowed": true
+    "next_budget_eligible_at": "2026-11-29T18:26:41.529Z",
+    "feed_allowed": false,
+    "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,16 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-11-29T18:25:23.864Z",
-  "publications": [
-    {
-      "file": "2256-meekmill-is-making-it-clear-that-his-vision-goes-beyond-just-col.json",
-      "id": "2256-meekmill-is-making-it-clear-that-his-vision-goes-beyond-just-col",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18198417958396311",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

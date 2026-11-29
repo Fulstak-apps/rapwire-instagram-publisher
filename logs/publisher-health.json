@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T05:38:47.963Z",
+  "checked_at": "2026-11-29T05:43:59.843Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-11-29T05:38:46.997Z",
-    "usage": 10,
+    "usage": 11,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-11-29T05:53:46.997Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-11-29T05:38:08.551Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-11-29T07:13:59.428Z",
+  "publications": [
+    {
+      "file": "2256-meekmill-is-making-it-clear-that-his-vision-goes-beyond-just-col.json",
+      "id": "2256-meekmill-is-making-it-clear-that-his-vision-goes-beyond-just-col",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18121914050054158"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T13:43:42.965Z",
+  "checked_at": "2026-11-29T13:48:28.612Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-11-29T13:33:19.173Z",
+    "checked_at": "2026-11-29T13:48:27.935Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-11-29T13:48:19.173Z",
+    "next_check_at": "2026-11-29T14:03:27.935Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-11-29T13:33:19.422Z",
-    "usage": 15,
+    "checked_at": "2026-11-29T13:48:28.321Z",
+    "usage": 14,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-11-29T13:48:19.422Z",
+    "next_check_at": "2026-11-29T14:03:28.321Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-11-29T15:13:42.727Z",
-  "publications": [
-    {
-      "file": "2261-ray-j-is-finished-after-princess-caught-him-with-celina-powell-n.json",
-      "id": "2261-ray-j-is-finished-after-princess-caught-him-with-celina-powell-n",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18189911200427332"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

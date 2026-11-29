@@ -148,9 +148,17 @@
   "threads_text": "Nicki Minaj’s new counsel, D’Angelo’s GTA VI radio track, GTA VI’s eight Game Awards nominations, Yasiin Bey’s Blue Note LA run and PJ Sin Suela’s Puerto Rico protest appearance.\n\n@Rapwire247",
   "threads_story_note": "Carousel copy mirrors the public caption; retry-safe until both platform IDs and permalinks are recorded.",
   "threads_story_status": "pending",
-  "last_publish_attempt": null,
-  "publish_attempts": 0,
-  "publish_blocked": null,
+  "last_publish_attempt": {
+    "workflow_run_id": "46320907890",
+    "attempted_at": "2026-11-29T23:01:18Z",
+    "status": "cadence_hold",
+    "instagram": "0 feed slots available; next feed no earlier than 2026-11-29T23:48:19.328Z",
+    "threads": "90-minute video publishing cadence held; quota 14/250",
+    "confirmed_publications": 0,
+    "retry_safe": true
+  },
+  "publish_attempts": 1,
+  "publish_blocked": "cadence_hold",
   "retry_safe": true,
   "layout_template": "rapwire-unified-v3"
 }

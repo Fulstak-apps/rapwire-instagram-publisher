@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T04:02:51.353Z",
+  "checked_at": "2026-11-29T04:08:08.826Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-11-29T03:52:42.485Z",
-    "usage": 10,
+    "checked_at": "2026-11-29T04:08:02.264Z",
+    "usage": 11,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-11-29T04:07:42.485Z",
+    "next_check_at": "2026-11-29T04:23:02.264Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-11-29T04:02:14.642Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-11-29T05:38:08.551Z",
+  "publications": [
+    {
+      "file": "2255-kaicenat-was-spotted-celebrating-thanksgiving-alongside-his-girl.json",
+      "id": "2255-kaicenat-was-spotted-celebrating-thanksgiving-alongside-his-girl",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "17927935743444436"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T00:05:39.137Z",
+  "checked_at": "2026-11-29T00:10:21.284Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-11-29T00:05:18.189Z",
+    "checked_at": "2026-11-29T00:10:20.357Z",
     "usage": 9,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-11-29T00:20:18.189Z",
+    "next_check_at": "2026-11-29T00:25:20.357Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,17 +26,17 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 8,
-    "platform_quota_usage": 8,
-    "instagram_remaining": 4,
-    "reserved_story_slots": 0,
+    "instagram_usage": 9,
+    "platform_quota_usage": 9,
+    "instagram_remaining": 3,
+    "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-11-29T01:35:29.082Z",
     "next_budget_eligible_at": null,
-    "feed_allowed": true,
+    "feed_allowed": false,
     "story_allowed": true
   },
   "instagram_steps": 1,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,23 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-11-29T01:35:38.288Z",
-  "publications": [
-    {
-      "file": "2252-ohgeesy-spreads-love-on-thanksgiving-by-giving-back-to-the-commu.json",
-      "id": "2252-ohgeesy-spreads-love-on-thanksgiving-by-giving-back-to-the-commu",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18131959045858199",
-      "content_type": "video"
-    },
-    {
-      "file": "2253-adrien-broner-is-going-viral-for-showing-off-the-dish-he-spent-a.json",
-      "id": "2253-adrien-broner-is-going-viral-for-showing-off-the-dish-he-spent-a",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18341241346261453"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

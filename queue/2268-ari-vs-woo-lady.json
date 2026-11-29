@@ -1,6 +1,6 @@
 {
   "id": "2268-ari-vs-woo-lady",
-  "status": "ready",
+  "status": "paused",
   "publish_priority": 50,
   "date": "2026-11-27",
   "timezone": "America/Detroit",
@@ -42,5 +42,6 @@
   "source_caption_text": "Ari Vs woo lady",
   "caption_checked_at": "2026-11-27T21:11:30.357Z",
   "media_capture_evidence": "unique-complete-stream-duration-dimensions-v1",
-  "source_video_duration": 126.23333333333333
+  "source_video_duration": 126.23333333333333,
+  "stale_reason": "Unparseable source publication date; held to prevent stale news from publishing."
 }

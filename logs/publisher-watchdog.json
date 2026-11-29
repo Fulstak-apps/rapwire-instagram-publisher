@@ -1,25 +1,19 @@
 {
-  "reserve_count": 49,
-  "reserve_hours": 24.5,
+  "reserve_count": 47,
+  "reserve_hours": 23.5,
   "reserve_low": false,
   "queue_empty": false,
   "overdue": true,
-  "cap_held": true,
+  "cap_held": false,
   "health_stale": false,
-  "processing": [],
+  "processing": [
+    "2263-you-can-now-help-fight-for-ginuwine-s-masters-dropped-a-new-web-"
+  ],
   "blocked": false,
   "threads_pending": true,
   "threads_video_overdue": false,
   "threads_blocked": false,
   "ready": [
-    "2255-kaicenat-was-spotted-celebrating-thanksgiving-alongside-his-girl",
-    "2256-meekmill-is-making-it-clear-that-his-vision-goes-beyond-just-col",
-    "2257-bro-was-not-letting-her-go-hungry-tyler-the-creator-s-wusyaname-",
-    "2258-ray-j-is-finished-after-princess-caught-him-with-celina-powell-n",
-    "2259-a-piece-of-streetwear-history-is-making-a-comeback-today-chief-k",
-    "2260-tupac-goes-off-on-mobb-deep-in-an-interview-with-angie-martinez-",
-    "2261-ray-j-is-finished-after-princess-caught-him-with-celina-powell-n",
-    "2262-don-toliver-x-tame-impala-is-really-happening-don-toliver-just-p",
     "2263-you-can-now-help-fight-for-ginuwine-s-masters-dropped-a-new-web-",
     "2264-a-30-day-bible-study-challenge-sparked-fivio-foreign-s-spiritual",
     "2265-this-is-insane-released-a-limited-edition-collectible-statue-wit",
@@ -60,10 +54,16 @@
     "2300-arifletcher-is-making-it-clear-that-when-it-comes-to-her-relatio",
     "2301-a-boogie-sold-out-show-in-toronto-going-crazy",
     "2302-belly-gang-kush-got-atlanta-behind-him-he-walkin-round-like-he-p",
-    "rapwire-carousel-2026-11-27-0800"
+    "2303-kodak-black-shows-love-to-his-florida-hometown-by-randomly-pulli",
+    "2304-lil-uzi-vert-just-previewed-new-music-on-instagram-and-it-s-alre",
+    "2305-sexy-redd-gets-gifted-a-chanel-bag-from-drake",
+    "2306-is-up-now-explains-why-the-la-artist-is-someone-you-gotta-hear-a",
+    "2307-big-gipp-one-of-tupac-s-close-friends-says-drake-is-this-generat",
+    "2308-kodak-black-randomly-pulled-up-to-a-drive-thru-late-at-night-had",
+    "rapwire-carousel-2026-11-29-0800"
   ],
-  "dispatch": false,
-  "reason": "cap_held",
-  "checked_at": "2026-11-29T10:37:07.057Z",
+  "dispatch": true,
+  "reason": "stalled_container",
+  "checked_at": "2026-11-29T18:50:42.546Z",
   "deferred": []
 }

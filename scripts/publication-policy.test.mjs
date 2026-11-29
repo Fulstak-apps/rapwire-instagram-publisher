@@ -12,10 +12,10 @@ test('90-minute boundary uses the feed time, not the more recent Story time', ()
 test('persisted feed timestamp survives missing queue history', () => {
   assert.equal(publicationPolicy([],{now,lastFeedPublishedAt:new Date(now-10*60000).toISOString()}).feed_allowed,false);
 });
-test('reserve both the new Story and unfinished older Stories before starting another feed', () => {
+test('does not reserve a future Story when the only remaining slot can keep feeds moving', () => {
   const pending={...feed,instagram_story_media_id:undefined,instagram_story_status:'pending'};
   const due=now+60*60000+1;
-  assert.equal(publicationPolicy([...publications(10,now-300*60000),pending],{now:due,quota:{usage:10,total:100}}).feed_allowed,false);
+  assert.equal(publicationPolicy([...publications(10,now-300*60000),pending],{now:due,quota:{usage:10,total:100}}).feed_allowed,true);
   assert.equal(publicationPolicy([...publications(8,now-300*60000),pending],{now:due,quota:{usage:8,total:100}}).feed_allowed,true);
 });
 test('JSON source manifests do not reserve or enter the Instagram Story lane', () => {
@@ -35,9 +35,11 @@ test('expired historical videos cannot enter or reserve the Story lane', () => {
   assert.equal(isCurrentStoryCandidate(old,now),false);
   assert.equal(publicationPolicy([old],{now,quota:{usage:0,total:100}}).reserved_story_slots,0);
 });
-test('one remaining slot can finish a Story but cannot start another video/Story pair', () => {
-  const p=publicationPolicy(publications(11),{now,quota:{usage:11,total:100}});
-  assert.equal(p.story_allowed,true); assert.equal(p.feed_allowed,false);
+test('one remaining slot can publish a Reel without stranding an older Story', () => {
+  const p=publicationPolicy(publications(11,now-2*60*60000),{now,quota:{usage:11,total:100}});
+  assert.equal(p.story_allowed,true); assert.equal(p.feed_allowed,true);
+  const olderStory={status:'published',content_type:'video',video:'media/older.mp4',instagram_media_id:'older',published_at:new Date(now-2*60*60000).toISOString()};
+  assert.equal(publicationPolicy([...publications(10,now-2*60*60000),olderStory],{now,quota:{usage:11,total:100}}).feed_allowed,false);
   assert.equal(publicationPolicy(publications(12),{now,quota:{usage:12,total:100}}).story_allowed,false);
 });
 test('lower platform limits reduce our budget; duplicate IDs are counted once', () => {

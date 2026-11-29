@@ -103,7 +103,12 @@ export function publicationPolicy(records, { quota = {}, lastFeedPublishedAt, po
   // The publisher can finish only one older Story per run. Reserving every
   // historical candidate creates an impossible requirement after downtime.
   const reservedStorySlots = Math.min(1, pendingStories.size);
-  const neededForFeed = 1 + (includeStories ? 1 : 0) + reservedStorySlots;
+  // A fresh Reel's Story is optional when the rolling budget has one slot
+  // left.  Reserving that future Story as mandatory can leave a valid ready
+  // Reel idle for many hours even though Meta still permits a publication.
+  // Always reserve an *existing* unfinished Story first; a later slot can
+  // carry the new Reel's Story.
+  const neededForFeed = 1 + reservedStorySlots;
   return {
     feed_interval_minutes: FEED_INTERVAL_MS / 60000,
     instagram_daily_cap: cap,

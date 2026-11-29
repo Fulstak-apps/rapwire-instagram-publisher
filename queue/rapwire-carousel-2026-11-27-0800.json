@@ -1,7 +1,7 @@
 {
   "id": "rapwire-carousel-2026-11-27-0800",
   "type": "original_editorial_carousel",
-  "status": "ready",
+  "status": "paused",
   "date": "2026-11-27",
   "timezone": "America/Los_Angeles",
   "scheduled_local_time": "2026-11-27 08:00:00 America/Los_Angeles",
@@ -12,7 +12,7 @@
   "carousel_page_count": 5,
   "headline": "RapWire 24/7: GTA VI record, launch patch, Houston rap, Tupac tapes and Denzel Curry",
   "body": "RapWire's Nov. 27 morning carousel covers GTA VI's day-one sales record, Rockstar's first launch patch, Houston rap's streaming surge, Angie Martinez's Tupac interview event and Denzel Curry's DWNPLY role. Each slide pairs current verification with original late-1980s editorial-comic art, readable headline/deck layers, a visible actual subject and the official transparent RapWire mark.",
-  "caption": "1) Grand Theft Auto VI just posted an estimated $3.79 billion in worldwide day-one retail sales after moving 32.5 million units before launch. Rockstar calls it the biggest entertainment launch across any medium, while the estimate is based on the company's Nov. 19 results. @rockstargames\n2) Rockstar's Nov. 23 launch update fixes crashes, broken autosaves, story-progress phone calls, stuck Wanted Levels and weather that stopped changing. It is an early quality-of-life pass for a game whose bugs could otherwise interrupt missions or erase progress. @rockstargames\n3) Houston's sound is getting another national moment. Spotify data shows U.S. Texas-rap streams climbed 125% from September 2021 to September 2026, while Mike Jones' “Still Tippin'” and “Back Then” are in GTA VI's radio mix and are driving fresh attention. The five-year rise predates GTA VI, so the game is an amplifier—not the sole cause. @where_mikejones\n4) Netflix premieres The Tupac Tapes with Angie Martinez on Nov. 27, a four-part video podcast built around unreleased portions of her 1996 interview with Tupac Shakur. Martinez held the material for nearly three decades, and the series adds voices reflecting on the rapper's life and legacy. @angiemartinez\n5) Rockstar's official credits confirm Denzel Curry voices DWNPLY, an in-game rival rapper in GTA VI. The same credits list three DWNPLY songs—“Bulletproof Ski Mask,” “Pax” and “Politik”—turning the role into a music-and-performance crossover, not just a cameo. @denzelcurry @rockstargames\n\n@Rapwire247",
+  "caption": "1) Grand Theft Auto VI just posted an estimated $3.79 billion in worldwide day-one retail sales after moving 32.5 million units before launch. Rockstar calls it the biggest entertainment launch across any medium, while the estimate is based on the company's Nov. 19 results. @rockstargames\n2) Rockstar's Nov. 23 launch update fixes crashes, broken autosaves, story-progress phone calls, stuck Wanted Levels and weather that stopped changing. It is an early quality-of-life pass for a game whose bugs could otherwise interrupt missions or erase progress. @rockstargames\n3) Houston's sound is getting another national moment. Spotify data shows U.S. Texas-rap streams climbed 125% from September 2021 to September 2026, while Mike Jones' \u201cStill Tippin'\u201d and \u201cBack Then\u201d are in GTA VI's radio mix and are driving fresh attention. The five-year rise predates GTA VI, so the game is an amplifier\u2014not the sole cause. @where_mikejones\n4) Netflix premieres The Tupac Tapes with Angie Martinez on Nov. 27, a four-part video podcast built around unreleased portions of her 1996 interview with Tupac Shakur. Martinez held the material for nearly three decades, and the series adds voices reflecting on the rapper's life and legacy. @angiemartinez\n5) Rockstar's official credits confirm Denzel Curry voices DWNPLY, an in-game rival rapper in GTA VI. The same credits list three DWNPLY songs\u2014\u201cBulletproof Ski Mask,\u201d \u201cPax\u201d and \u201cPolitik\u201d\u2014turning the role into a music-and-performance crossover, not just a cameo. @denzelcurry @rockstargames\n\n@Rapwire247",
   "caption_numbered_1_to_5": true,
   "caption_ends_only_with_rapwire247": true,
   "caption_has_no_ai_word": true,
@@ -81,7 +81,7 @@
   "source_manifest": "queue/rapwire-carousel-2026-11-27-0800-source-manifest.json",
   "render_report_file": "queue/rapwire-carousel-2026-11-27-0800-render-report.json",
   "checksums_file": "queue/rapwire-carousel-2026-11-27-0800-checksums.txt",
-  "render_report_summary": "All five 1080x1350 PNGs passed full-resolution inspection: 104–108px headlines, 42px decks, visible actual subjects, 180px headroom, no opaque top banner or backing panel, original editorial art and the official transparent bottom-left logo.",
+  "render_report_summary": "All five 1080x1350 PNGs passed full-resolution inspection: 104\u2013108px headlines, 42px decks, visible actual subjects, 180px headroom, no opaque top banner or backing panel, original editorial art and the official transparent bottom-left logo.",
   "source_urls": [
     "https://apnews.com/article/grand-theft-auto-gta-vice-city-playstation-15c69f76548ab5659bc3fe44a69756d8",
     "https://taketwointeractivesoftwareinc.gcs-web.com/static-files/3a79aae6-5ca4-465c-851a-3a90d83e39f3",
@@ -172,5 +172,6 @@
   "publish_blocked": "cadence_hold",
   "retry_safe": true,
   "layout_template": "rapwire-unified-v3",
-  "rendered_body_text": "RapWire's Nov. 27 morning carousel covers GTA VI's day-one sales record, Rockstar's first launch patch, Houston rap's streaming surge, Angie Martinez's Tupac interview event and Denzel Curry's DWNPLY role. Each slide pairs current verification with original late-1980s editorial-comic art, readable headline/deck layers, a visible actual subject and the official transparent RapWire mark."
+  "rendered_body_text": "RapWire's Nov. 27 morning carousel covers GTA VI's day-one sales record, Rockstar's first launch patch, Houston rap's streaming surge, Angie Martinez's Tupac interview event and Denzel Curry's DWNPLY role. Each slide pairs current verification with original late-1980s editorial-comic art, readable headline/deck layers, a visible actual subject and the official transparent RapWire mark.",
+  "stale_reason": "Unparseable source publication date; held to prevent stale news from publishing."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T07:14:44.764Z",
+  "checked_at": "2026-11-29T07:19:54.583Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-11-29T07:09:47.508Z",
-    "usage": 10,
+    "usage": 11,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-11-29T07:24:47.508Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-11-29T07:13:59.428Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-11-29T08:49:53.861Z",
+  "publications": [
+    {
+      "file": "2257-bro-was-not-letting-her-go-hungry-tyler-the-creator-s-wusyaname-.json",
+      "id": "2257-bro-was-not-letting-her-go-hungry-tyler-the-creator-s-wusyaname-",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18091340879308206"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

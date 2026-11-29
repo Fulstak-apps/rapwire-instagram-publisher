@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T03:07:19.566Z",
+  "checked_at": "2026-11-29T03:12:34.305Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-11-29T03:07:18.511Z",
-    "usage": 11,
+    "checked_at": "2026-11-29T03:12:22.037Z",
+    "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-11-29T03:22:18.511Z",
+    "next_check_at": "2026-11-29T03:27:22.037Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -55,7 +55,15 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-11-29T04:02:14.642Z",
-  "publications": [],
+  "publications": [
+    {
+      "file": "2253-adrien-broner-is-going-viral-for-showing-off-the-dish-he-spent-a.json",
+      "id": "2253-adrien-broner-is-going-viral-for-showing-off-the-dish-he-spent-a",
+      "platform": "instagram_story",
+      "status": "published",
+      "media_id": "18475350748190660"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

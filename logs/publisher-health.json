@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T18:56:50.340Z",
+  "checked_at": "2026-11-30T19:01:52.117Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -27,7 +27,7 @@
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
     "instagram_usage": 10,
-    "platform_quota_usage": 11,
+    "platform_quota_usage": 10,
     "instagram_remaining": 2,
     "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-11-30T18:37:47.573Z",
@@ -56,6 +56,14 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-11-30T19:58:21.212Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2288-ray-j-is-finished-after-princess-caught-him-with-celina-powell-n.json",
+      "id": "2288-ray-j-is-finished-after-princess-caught-him-with-celina-powell-n",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "instagram_story: ERROR; retry after 2026-11-30T20:01:51.519Z: Error: Media upload has failed with error code 2207032"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

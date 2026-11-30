@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T01:31:43.464Z",
+  "checked_at": "2026-11-30T01:32:48.157Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -8,7 +8,7 @@
     "available": true,
     "error": null
   },
-  "instagram_cooldown_until": null,
+  "instagram_cooldown_until": "2026-09-02T05:15:00Z",
   "instagram_publishing_quota": {
     "checked_at": "2026-11-30T01:21:30.025Z",
     "usage": 12,
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,15 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-11-30T03:01:43.079Z",
-  "publications": [
-    {
-      "file": "2278-belly-gang-kushington-reflects-on-his-bond-with-fellow-2026-xxl-.json",
-      "id": "2278-belly-gang-kushington-reflects-on-his-bond-with-fellow-2026-xxl-",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18172656373468690"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

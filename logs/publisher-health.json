@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T19:07:03.208Z",
+  "checked_at": "2026-11-30T19:12:01.657Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-11-30T19:06:52.373Z",
+    "checked_at": "2026-11-30T19:12:00.139Z",
     "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-11-30T19:21:52.373Z",
+    "next_check_at": "2026-11-30T19:27:00.139Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,13 +26,13 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 10,
-    "platform_quota_usage": 10,
-    "instagram_remaining": 2,
-    "reserved_story_slots": 0,
+    "instagram_usage": 11,
+    "platform_quota_usage": 11,
+    "instagram_remaining": 1,
+    "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-11-30T20:37:02.758Z",
     "next_budget_eligible_at": null,
-    "feed_allowed": true,
+    "feed_allowed": false,
     "story_allowed": true
   },
   "instagram_steps": 1,
@@ -45,26 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-11-30T18:56:48.444Z",
+    "checked_at": "2026-11-30T19:11:59.004Z",
     "usage": 11,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-11-30T19:11:48.444Z",
+    "next_check_at": "2026-11-30T19:26:59.004Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-11-30T19:58:21.212Z",
-  "publications": [
-    {
-      "file": "2298-what-devin-brown-just-confessed-could-set-yella-beezy-free-new-b.json",
-      "id": "2298-what-devin-brown-just-confessed-could-set-yella-beezy-free-new-b",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "17978945802180492",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T03:02:27.638Z",
+  "checked_at": "2026-11-30T03:07:46.329Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-11-30T02:52:20.139Z",
+    "checked_at": "2026-11-30T03:07:39.654Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-11-30T03:07:20.139Z",
+    "next_check_at": "2026-11-30T03:22:39.654Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-11-30T02:52:18.996Z",
-    "usage": 14,
+    "checked_at": "2026-11-30T03:07:40.056Z",
+    "usage": 15,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-11-30T03:07:18.996Z",
+    "next_check_at": "2026-11-30T03:22:40.056Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-11-30T03:01:43.079Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-11-30T04:37:46.058Z",
+  "publications": [
+    {
+      "file": "2283-high-school-student-goes-viral-after-playing-stockton-rapper-ebk.json",
+      "id": "2283-high-school-student-goes-viral-after-playing-stockton-rapper-ebk",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18064741631542145"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -857,6 +857,9 @@ const readyEditorialCarousel = queueRecords.some(({ item }) => item.status === "
   && item.text_overflow_checked === true && item.rendered_body_text === item.body
   && item.content_claim_checked === true && item.editorial_substance_checked === true
   && item.source_policy_checked === true && item.rap_relevance_checked === true
+  // A carousel that will fail its final copy contract must not block every
+  // valid video from the feed lane. The full loop applies this same gate.
+  && contentPromiseIsKept(item)
   && carouselEditorialIssues(item).length === 0
   && !(Date.parse(item.instagram_retry_at || "") > Date.now())
   && (!item.publish_after || Date.parse(item.publish_after) <= Date.now()));

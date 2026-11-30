@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T00:05:47.834Z",
+  "checked_at": "2026-11-30T00:11:05.470Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-11-30T00:05:46.392Z",
-    "usage": 11,
+    "checked_at": "2026-11-30T00:10:52.202Z",
+    "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-11-30T00:20:46.392Z",
+    "next_check_at": "2026-11-30T00:25:52.202Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -27,10 +27,10 @@
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
     "instagram_usage": 11,
-    "platform_quota_usage": 12,
+    "platform_quota_usage": 11,
     "instagram_remaining": 1,
     "reserved_story_slots": 0,
-    "next_feed_eligible_at": "2026-11-29T23:48:19.328Z",
+    "next_feed_eligible_at": "2026-11-30T01:41:04.756Z",
     "next_budget_eligible_at": null,
     "feed_allowed": true,
     "story_allowed": true
@@ -55,7 +55,16 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-11-30T01:25:44.165Z",
-  "publications": [],
+  "publications": [
+    {
+      "file": "2275-blueface-sister-wives-ratio-tattoo-his-name.json",
+      "id": "2275-blueface-sister-wives-ratio-tattoo-his-name",
+      "platform": "instagram",
+      "status": "published",
+      "media_id": "18165528811496238",
+      "content_type": "video"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T02:52:31.786Z",
+  "checked_at": "2026-11-30T02:57:24.463Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -26,16 +26,16 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 11,
-    "platform_quota_usage": 11,
-    "instagram_remaining": 1,
-    "reserved_story_slots": 0,
+    "instagram_usage": 12,
+    "platform_quota_usage": 12,
+    "instagram_remaining": 0,
+    "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-11-30T04:22:31.153Z",
-    "next_budget_eligible_at": null,
-    "feed_allowed": true,
-    "story_allowed": true
+    "next_budget_eligible_at": "2026-11-30T03:12:32.531Z",
+    "feed_allowed": false,
+    "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,16 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-11-30T03:01:43.079Z",
-  "publications": [
-    {
-      "file": "2282-playboi-carti-travis-scott-doja-cat-cardi-b-or-nicki-minaj-we-ha.json",
-      "id": "2282-playboi-carti-travis-scott-doja-cat-cardi-b-or-nicki-minaj-we-ha",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18575964232074324",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

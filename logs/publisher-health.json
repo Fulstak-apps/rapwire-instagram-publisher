@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T00:21:04.863Z",
+  "checked_at": "2026-11-30T00:25:55.684Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -26,16 +26,16 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 11,
-    "platform_quota_usage": 11,
-    "instagram_remaining": 1,
-    "reserved_story_slots": 1,
+    "instagram_usage": 12,
+    "platform_quota_usage": 12,
+    "instagram_remaining": 0,
+    "reserved_story_slots": 0,
     "next_feed_eligible_at": "2026-11-30T01:41:04.756Z",
-    "next_budget_eligible_at": null,
+    "next_budget_eligible_at": "2026-11-30T02:32:06.911Z",
     "feed_allowed": false,
-    "story_allowed": true
+    "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,15 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-11-30T01:25:44.165Z",
-  "publications": [
-    {
-      "file": "2275-blueface-sister-wives-ratio-tattoo-his-name.json",
-      "id": "2275-blueface-sister-wives-ratio-tattoo-his-name",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "18088022099713621"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

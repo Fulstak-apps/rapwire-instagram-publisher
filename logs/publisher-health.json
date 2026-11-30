@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T18:43:29.374Z",
+  "checked_at": "2026-11-30T18:56:50.340Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-11-30T18:43:23.948Z",
-    "usage": 11,
+    "checked_at": "2026-11-30T18:56:49.237Z",
+    "usage": 10,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-11-30T18:58:23.948Z",
+    "next_check_at": "2026-11-30T19:11:49.237Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,13 +26,13 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 11,
+    "instagram_usage": 10,
     "platform_quota_usage": 11,
-    "instagram_remaining": 1,
+    "instagram_remaining": 2,
     "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-11-30T18:37:47.573Z",
     "next_budget_eligible_at": null,
-    "feed_allowed": false,
+    "feed_allowed": true,
     "story_allowed": true
   },
   "instagram_steps": 1,
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-11-30T18:33:14.397Z",
+    "checked_at": "2026-11-30T18:56:48.444Z",
     "usage": 11,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-11-30T18:48:14.397Z",
+    "next_check_at": "2026-11-30T19:11:48.444Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-11-30T19:58:21.212Z",
   "publications": [],
-  "failures": [
-    {
-      "file": "2288-ray-j-is-finished-after-princess-caught-him-with-celina-powell-n.json",
-      "id": "2288-ray-j-is-finished-after-princess-caught-him-with-celina-powell-n",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"A1mlfUruI-c8L-p8ujcLfaY\"}}"
-    }
-  ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

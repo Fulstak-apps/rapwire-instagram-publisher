@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T20:43:20.416Z",
+  "checked_at": "2026-11-30T20:48:33.229Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-11-30T20:38:26.019Z",
-    "usage": 10,
+    "checked_at": "2026-11-30T20:48:23.609Z",
+    "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-11-30T20:53:26.019Z",
+    "next_check_at": "2026-11-30T21:03:23.609Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -30,7 +30,7 @@
     "platform_quota_usage": 10,
     "instagram_remaining": 2,
     "reserved_story_slots": 1,
-    "next_feed_eligible_at": "2026-11-30T20:37:02.758Z",
+    "next_feed_eligible_at": "2026-11-30T22:18:32.713Z",
     "next_budget_eligible_at": null,
     "feed_allowed": true,
     "story_allowed": true
@@ -55,15 +55,16 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-11-30T21:58:17.261Z",
-  "publications": [],
-  "failures": [
+  "publications": [
     {
-      "file": "2288-ray-j-is-finished-after-princess-caught-him-with-celina-powell-n.json",
-      "id": "2288-ray-j-is-finished-after-princess-caught-him-with-celina-powell-n",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "instagram_story: ERROR; media refresh required after 3 failed containers"
+      "file": "2299-wakaflocka-is-making-it-clear-that-he-s-thinking-bigger-than-mus.json",
+      "id": "2299-wakaflocka-is-making-it-clear-that-he-s-thinking-bigger-than-mus",
+      "platform": "instagram",
+      "status": "published",
+      "media_id": "18110140733365138",
+      "content_type": "video"
     }
   ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

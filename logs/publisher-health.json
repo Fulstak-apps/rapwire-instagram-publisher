@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T22:51:35.689Z",
+  "checked_at": "2026-11-30T22:56:54.217Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-11-30T22:51:33.648Z",
-    "usage": 11,
+    "checked_at": "2026-11-30T22:56:39.247Z",
+    "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-11-30T23:06:33.648Z",
+    "next_check_at": "2026-11-30T23:11:39.247Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -27,7 +27,7 @@
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
     "instagram_usage": 11,
-    "platform_quota_usage": 12,
+    "platform_quota_usage": 11,
     "instagram_remaining": 1,
     "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-12-01T00:01:30.590Z",
@@ -55,7 +55,15 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-11-30T23:36:10.917Z",
-  "publications": [],
+  "publications": [
+    {
+      "file": "2300-arifletcher-is-making-it-clear-that-when-it-comes-to-her-relatio.json",
+      "id": "2300-arifletcher-is-making-it-clear-that-when-it-comes-to-her-relatio",
+      "platform": "instagram_story",
+      "status": "published",
+      "media_id": "17895192996617941"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

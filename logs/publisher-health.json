@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T22:16:18.546Z",
+  "checked_at": "2026-11-30T22:21:16.082Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -26,16 +26,16 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 12,
+    "instagram_usage": 11,
     "platform_quota_usage": 12,
-    "instagram_remaining": 0,
+    "instagram_remaining": 1,
     "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-11-30T22:18:32.713Z",
-    "next_budget_eligible_at": "2026-11-30T22:18:19.328Z",
+    "next_budget_eligible_at": null,
     "feed_allowed": false,
-    "story_allowed": false
+    "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -56,6 +56,14 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-11-30T23:36:10.917Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2298-what-devin-brown-just-confessed-could-set-yella-beezy-free-new-b.json",
+      "id": "2298-what-devin-brown-just-confessed-could-set-yella-beezy-free-new-b",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "instagram_story: ERROR; retry after 2026-11-30T23:21:15.539Z: Error: Media upload has failed with error code 2207032"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

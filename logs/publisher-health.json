@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T23:35:11.822Z",
+  "checked_at": "2026-12-01T23:40:20.965Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-01T23:35:09.610Z",
+    "checked_at": "2026-12-01T23:40:16.644Z",
     "usage": 9,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-01T23:50:09.610Z",
+    "next_check_at": "2026-12-01T23:55:16.644Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-01T23:35:08.701Z",
-    "usage": 11,
+    "usage": 12,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-01T23:50:08.701Z",
@@ -54,8 +54,24 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-01T21:59:59.965Z",
-  "publications": [],
-  "failures": [],
+  "threads_next_eligible_at": "2026-12-02T01:10:14.854Z",
+  "publications": [
+    {
+      "file": "2320-2002-had-some-heat-both-had-1-hits-in-02-so-took-a-couple-of-the.json",
+      "id": "2320-2002-had-some-heat-both-had-1-hits-in-02-so-took-a-couple-of-the",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18117261941155793"
+    }
+  ],
+  "failures": [
+    {
+      "file": "2314-tupac-says-everything-in-hit-em-up-is-true-in-his-lost-1996-inte.json",
+      "id": "2314-tupac-says-everything-in-hit-em-up-is-true-in-his-lost-1996-inte",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"ALMS7tVBcOdKxFcEkosAW1R\"}}"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

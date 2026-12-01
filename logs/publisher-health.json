@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T09:13:04.236Z",
+  "checked_at": "2026-12-01T09:18:27.263Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-01T09:02:57.477Z",
-    "usage": 11,
+    "checked_at": "2026-12-01T09:18:19.603Z",
+    "usage": 12,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-01T09:17:57.477Z",
+    "next_check_at": "2026-12-01T09:33:19.603Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-01T09:12:08.306Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-01T10:48:26.986Z",
+  "publications": [
+    {
+      "file": "2307-big-gipp-one-of-tupac-s-close-friends-says-drake-is-this-generat.json",
+      "id": "2307-big-gipp-one-of-tupac-s-close-friends-says-drake-is-this-generat",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18443506288181225"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

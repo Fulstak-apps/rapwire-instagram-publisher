@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T01:58:35.431Z",
+  "checked_at": "2026-12-01T02:03:59.383Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-01T01:58:33.410Z",
-    "usage": 11,
+    "checked_at": "2026-12-01T02:03:47.288Z",
+    "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-01T02:13:33.410Z",
+    "next_check_at": "2026-12-01T02:18:47.288Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -30,7 +30,7 @@
     "platform_quota_usage": 11,
     "instagram_remaining": 1,
     "reserved_story_slots": 0,
-    "next_feed_eligible_at": "2026-12-01T01:57:48.158Z",
+    "next_feed_eligible_at": "2026-12-01T03:33:58.651Z",
     "next_budget_eligible_at": null,
     "feed_allowed": true,
     "story_allowed": true
@@ -45,17 +45,26 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-01T01:48:21.534Z",
+    "checked_at": "2026-12-01T02:03:45.580Z",
     "usage": 11,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-01T02:03:21.534Z",
+    "next_check_at": "2026-12-01T02:18:45.580Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-01T02:48:19.233Z",
-  "publications": [],
+  "publications": [
+    {
+      "file": "2302-belly-gang-kush-got-atlanta-behind-him-he-walkin-round-like-he-p.json",
+      "id": "2302-belly-gang-kush-got-atlanta-behind-him-he-walkin-round-like-he-p",
+      "platform": "instagram",
+      "status": "published",
+      "media_id": "17961352902316947",
+      "content_type": "video"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

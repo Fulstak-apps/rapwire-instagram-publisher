@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T00:27:48.873Z",
+  "checked_at": "2026-12-01T00:32:40.653Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -26,13 +26,13 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 10,
-    "platform_quota_usage": 10,
-    "instagram_remaining": 2,
-    "reserved_story_slots": 0,
+    "instagram_usage": 11,
+    "platform_quota_usage": 11,
+    "instagram_remaining": 1,
+    "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-12-01T01:57:48.158Z",
     "next_budget_eligible_at": null,
-    "feed_allowed": true,
+    "feed_allowed": false,
     "story_allowed": true
   },
   "instagram_steps": 1,
@@ -45,26 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-01T00:17:28.355Z",
+    "checked_at": "2026-12-01T00:32:39.569Z",
     "usage": 11,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-01T00:32:28.355Z",
+    "next_check_at": "2026-12-01T00:47:39.569Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-01T01:12:23.782Z",
-  "publications": [
+  "publications": [],
+  "failures": [
     {
-      "file": "2301-a-boogie-sold-out-show-in-toronto-going-crazy.json",
-      "id": "2301-a-boogie-sold-out-show-in-toronto-going-crazy",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18102874238415398",
-      "content_type": "video"
+      "file": "2298-what-devin-brown-just-confessed-could-set-yella-beezy-free-new-b.json",
+      "id": "2298-what-devin-brown-just-confessed-could-set-yella-beezy-free-new-b",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "instagram_story: ERROR; media refresh required after 3 failed containers"
     }
   ],
-  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

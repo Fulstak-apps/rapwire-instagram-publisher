@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T17:12:05.982Z",
+  "checked_at": "2026-12-01T17:12:49.698Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -8,7 +8,7 @@
     "available": true,
     "error": null
   },
-  "instagram_cooldown_until": null,
+  "instagram_cooldown_until": "2026-09-02T05:15:00Z",
   "instagram_publishing_quota": {
     "checked_at": "2026-12-01T17:11:52.256Z",
     "usage": 12,
@@ -26,16 +26,16 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 11,
-    "platform_quota_usage": 11,
-    "instagram_remaining": 1,
-    "reserved_story_slots": 0,
+    "instagram_usage": 12,
+    "platform_quota_usage": 12,
+    "instagram_remaining": 0,
+    "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-12-01T18:42:04.888Z",
-    "next_budget_eligible_at": null,
-    "feed_allowed": true,
-    "story_allowed": true
+    "next_budget_eligible_at": "2026-12-01T17:16:55.424Z",
+    "feed_allowed": false,
+    "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,16 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-01T18:36:51.823Z",
-  "publications": [
-    {
-      "file": "2304-lil-uzi-vert-just-previewed-new-music-on-instagram-and-it-s-alre.json",
-      "id": "2304-lil-uzi-vert-just-previewed-new-music-on-instagram-and-it-s-alre",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18083751509459775",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

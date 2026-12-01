@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T06:01:00.547Z",
+  "checked_at": "2026-12-01T06:06:12.635Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-01T06:00:59.709Z",
-    "usage": 11,
+    "usage": 12,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-01T06:15:59.709Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-01T06:00:08.673Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-01T07:36:12.210Z",
+  "publications": [
+    {
+      "file": "2305-sexy-redd-gets-gifted-a-chanel-bag-from-drake.json",
+      "id": "2305-sexy-redd-gets-gifted-a-chanel-bag-from-drake",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18169822027491965"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

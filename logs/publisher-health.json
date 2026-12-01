@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T02:49:01.111Z",
+  "checked_at": "2026-12-01T02:54:18.629Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-01T02:39:08.641Z",
-    "usage": 12,
+    "checked_at": "2026-12-01T02:54:17.222Z",
+    "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-01T02:54:08.641Z",
+    "next_check_at": "2026-12-01T03:09:17.222Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,16 +26,16 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 12,
+    "instagram_usage": 11,
     "platform_quota_usage": 12,
-    "instagram_remaining": 0,
+    "instagram_remaining": 1,
     "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-12-01T03:33:58.651Z",
-    "next_budget_eligible_at": "2026-12-01T02:52:31.153Z",
+    "next_budget_eligible_at": null,
     "feed_allowed": false,
-    "story_allowed": false
+    "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-01T02:39:09.048Z",
-    "usage": 11,
+    "usage": 12,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-01T02:54:09.048Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-01T02:48:19.233Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-01T04:24:14.745Z",
+  "publications": [
+    {
+      "file": "2303-kodak-black-shows-love-to-his-florida-hometown-by-randomly-pulli.json",
+      "id": "2303-kodak-black-shows-love-to-his-florida-hometown-by-randomly-pulli",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18085648271340947"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

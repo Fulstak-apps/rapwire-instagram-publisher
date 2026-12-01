@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T21:50:34.953Z",
+  "checked_at": "2026-12-01T21:55:56.128Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -29,13 +29,13 @@
     "instagram_usage": 11,
     "platform_quota_usage": 11,
     "instagram_remaining": 1,
-    "reserved_story_slots": 1,
+    "reserved_story_slots": 0,
     "next_feed_eligible_at": "2026-12-01T22:35:11.015Z",
     "next_budget_eligible_at": null,
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -56,14 +56,6 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-01T21:59:59.965Z",
   "publications": [],
-  "failures": [
-    {
-      "file": "2314-tupac-says-everything-in-hit-em-up-is-true-in-his-lost-1996-inte.json",
-      "id": "2314-tupac-says-everything-in-hit-em-up-is-true-in-his-lost-1996-inte",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "instagram_story: ERROR; retry after 2026-12-01T22:20:34.207Z: Error: Media upload has failed with error code 2207032"
-    }
-  ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

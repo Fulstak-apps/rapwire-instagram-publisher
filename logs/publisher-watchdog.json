@@ -4,7 +4,7 @@
   "reserve_low": false,
   "queue_empty": false,
   "overdue": true,
-  "cap_held": false,
+  "cap_held": true,
   "health_stale": false,
   "processing": [],
   "blocked": false,
@@ -12,10 +12,6 @@
   "threads_video_overdue": false,
   "threads_blocked": false,
   "ready": [
-    "2300-arifletcher-is-making-it-clear-that-when-it-comes-to-her-relatio",
-    "2301-a-boogie-sold-out-show-in-toronto-going-crazy",
-    "2302-belly-gang-kush-got-atlanta-behind-him-he-walkin-round-like-he-p",
-    "2303-kodak-black-shows-love-to-his-florida-hometown-by-randomly-pulli",
     "2304-lil-uzi-vert-just-previewed-new-music-on-instagram-and-it-s-alre",
     "2305-sexy-redd-gets-gifted-a-chanel-bag-from-drake",
     "2306-is-up-now-explains-why-the-la-artist-is-someone-you-gotta-hear-a",
@@ -60,11 +56,15 @@
     "2345-gta-6-is-already-taking-over-the-internet-but-this-time-it-s-not",
     "2346-new-mixing-update-on-ye-s-out-of-my-mind-greenscreen",
     "2347-a-24-year-old-dad-from-georgia-is-facing-backlash-after-playing-",
+    "2348-newly-released-bodycam-shows-lil-baby-trying-to-get-the-cops-to-",
+    "2349-ye-and-mike-dean-are-back-in-business-via",
+    "2350-a-bizarre-series-of-alleged-crimes-in-washington-d-c-on-thanksgi",
+    "2351-fans-are-questioning-everything-after-new-claims-surrounding-chr",
     "rapwire-carousel-2026-11-29-0800",
     "rapwire-carousel-2026-11-29-1400"
   ],
-  "dispatch": true,
-  "reason": "missed_feed_window",
-  "checked_at": "2026-11-30T22:24:53.692Z",
+  "dispatch": false,
+  "reason": "cap_held",
+  "checked_at": "2026-12-01T11:00:00.764Z",
   "deferred": []
 }

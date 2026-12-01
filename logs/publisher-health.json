@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T18:48:06.767Z",
+  "checked_at": "2026-12-01T18:53:03.334Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -26,16 +26,16 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 11,
-    "platform_quota_usage": 11,
-    "instagram_remaining": 1,
-    "reserved_story_slots": 0,
+    "instagram_usage": 12,
+    "platform_quota_usage": 12,
+    "instagram_remaining": 0,
+    "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-12-01T20:18:06.223Z",
-    "next_budget_eligible_at": null,
-    "feed_allowed": true,
-    "story_allowed": true
+    "next_budget_eligible_at": "2026-12-01T19:07:02.758Z",
+    "feed_allowed": false,
+    "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,26 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-01T18:37:49.946Z",
+    "checked_at": "2026-12-01T18:53:02.910Z",
     "usage": 12,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-01T18:52:49.946Z",
+    "next_check_at": "2026-12-01T19:08:02.910Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-01T20:13:00.446Z",
-  "publications": [
-    {
-      "file": "2309-angie-martinez-says-tupac-offered-her-a-gun-twice-during-their-1.json",
-      "id": "2309-angie-martinez-says-tupac-offered-her-a-gun-twice-during-their-1",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "17915573886484194",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

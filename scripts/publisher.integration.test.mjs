@@ -118,6 +118,14 @@ test('bad caption in-flight Threads item cannot block validated ready video', t 
   assert.equal(r.item.threads_container_id,'new-threads-container');
   assert.equal(r.report.threads_steps,1);
 });
+test('duplicate copy cannot strand a resumable Threads container', t => {
+  const r=run(t,{...item,status:'ready',instagram_media_id:undefined,threads_container_id:'saved-thread'},null,
+    `if(!String(url).startsWith('https://graph.threads.net/')) throw new Error('Instagram must remain held'); if(options.method==='POST') return new Response(JSON.stringify({id:'thread-live'})); if(String(url).includes('/saved-thread?')) return new Response(JSON.stringify({status:'FINISHED'})); return new Response(JSON.stringify({id:'thread-live',permalink:'https://www.threads.net/@rapwire247/post/verified'}));`,0,
+    {usage:50,total:100,blocked:true,next_check_at:new Date(Date.now()+3600000).toISOString()},50,100,
+    [{...item,id:'duplicate',status:'published',threads_media_id:'old-thread',threads_status:'published',threads_published_at:new Date(Date.now()-7200000).toISOString()}]);
+  assert.equal(r.item.threads_media_id,'thread-live');
+  assert.equal(r.report.threads_steps,1);
+});
 test('authorized recovery really publishes one feed above internal cap but below platform ceiling', t => {
   const r=run(t,{...item,status:'ready',instagram_media_id:undefined,instagram_container_id:'recovery-container',threads_media_id:'thread',threads_status:'published'},null,
     `if(options.method==='POST') return new Response(JSON.stringify({id:'recovery-live'})); if(String(url).includes('/recovery-container?')) return new Response(JSON.stringify({status_code:'FINISHED'})); return new Response(JSON.stringify({id:'recovery-live',permalink:'https://www.instagram.com/p/recovered/'}));`,0,

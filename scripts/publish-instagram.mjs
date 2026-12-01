@@ -999,7 +999,11 @@ for (const file of files) {
         continue;
       }
     }
-    if (publishedCaptionFingerprints.has(captionFingerprint(item.body))) {
+    // Deduplication applies before creating a *new* post. Once Threads has a
+    // saved container, it must be resumed even if another account/source used
+    // the same caption; otherwise that in-flight post can block the whole
+    // Threads lane indefinitely.
+    if (publishedCaptionFingerprints.has(captionFingerprint(item.body)) && threadsInFlightId !== item.id) {
       await logAttempt({ file, id: item.id, platform: "instagram", status: "skipped", reason: "duplicate_recent_caption" });
       continue;
     }

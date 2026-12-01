@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T07:36:59.845Z",
+  "checked_at": "2026-12-01T07:42:08.603Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-01T07:26:53.970Z",
+    "checked_at": "2026-12-01T07:42:01.989Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-01T07:41:53.970Z",
+    "next_check_at": "2026-12-01T07:57:01.989Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-01T07:31:59.114Z",
-    "usage": 11,
+    "usage": 12,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-01T07:46:59.114Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-01T07:36:12.210Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-01T09:12:08.306Z",
+  "publications": [
+    {
+      "file": "2306-is-up-now-explains-why-the-la-artist-is-someone-you-gotta-hear-a.json",
+      "id": "2306-is-up-now-explains-why-the-la-artist-is-someone-you-gotta-hear-a",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "17978622903176945"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

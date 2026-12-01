@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T21:25:18.783Z",
+  "checked_at": "2026-12-01T21:30:19.019Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-01T21:20:11.288Z",
-    "usage": 12,
+    "checked_at": "2026-12-01T21:30:18.278Z",
+    "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-01T21:35:11.288Z",
+    "next_check_at": "2026-12-01T21:45:18.278Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -56,14 +56,6 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-01T21:59:59.965Z",
   "publications": [],
-  "failures": [
-    {
-      "file": "2304-lil-uzi-vert-just-previewed-new-music-on-instagram-and-it-s-alre.json",
-      "id": "2304-lil-uzi-vert-just-previewed-new-music-on-instagram-and-it-s-alre",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "instagram_story: ERROR; media refresh required after 3 failed containers"
-    }
-  ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T04:23:18.274Z",
+  "checked_at": "2026-12-02T04:28:26.045Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-02T04:18:03.324Z",
-    "usage": 11,
+    "usage": 12,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-02T04:33:03.324Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-02T04:22:12.034Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-02T05:58:25.644Z",
+  "publications": [
+    {
+      "file": "2328-fan-notice-blueface-s-new-dog-is-already-acting-like-him-aye-chi.json",
+      "id": "2328-fan-notice-blueface-s-new-dog-is-already-acting-like-him-aye-chi",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "17906115396376940"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T01:01:15.106Z",
+  "checked_at": "2026-12-02T01:05:56.570Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -58,11 +58,11 @@
   "publications": [],
   "failures": [
     {
-      "file": "2314-tupac-says-everything-in-hit-em-up-is-true-in-his-lost-1996-inte.json",
-      "id": "2314-tupac-says-everything-in-hit-em-up-is-true-in-his-lost-1996-inte",
+      "file": "2320-2002-had-some-heat-both-had-1-hits-in-02-so-took-a-couple-of-the.json",
+      "id": "2320-2002-had-some-heat-both-had-1-hits-in-02-so-took-a-couple-of-the",
       "platform": "instagram_story",
       "status": "failed",
-      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"Awbe7gllCnWXX2GFYlkVkQq\"}}"
+      "error": "instagram_story: ERROR; retry after 2026-12-02T02:05:56.045Z: Error: Media upload has failed with error code 2207032"
     }
   ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T06:14:33.059Z",
+  "checked_at": "2026-12-02T06:19:31.085Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-02T06:14:21.995Z",
+    "checked_at": "2026-12-02T06:19:29.743Z",
     "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-02T06:29:21.995Z",
+    "next_check_at": "2026-12-02T06:34:29.743Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,13 +26,13 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 10,
-    "platform_quota_usage": 10,
-    "instagram_remaining": 2,
-    "reserved_story_slots": 0,
+    "instagram_usage": 11,
+    "platform_quota_usage": 11,
+    "instagram_remaining": 1,
+    "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-12-02T07:44:32.368Z",
     "next_budget_eligible_at": null,
-    "feed_allowed": true,
+    "feed_allowed": false,
     "story_allowed": true
   },
   "instagram_steps": 1,
@@ -45,26 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-02T06:04:13.592Z",
-    "usage": 12,
+    "checked_at": "2026-12-02T06:19:28.592Z",
+    "usage": 11,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-02T06:19:13.592Z",
+    "next_check_at": "2026-12-02T06:34:28.592Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-02T07:34:21.401Z",
-  "publications": [
-    {
-      "file": "2329-adrien-broner-checked-his-cameraman-for-talking-on-set-and-told-.json",
-      "id": "2329-adrien-broner-checked-his-cameraman-for-talking-on-set-and-told-",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18133718263841027",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

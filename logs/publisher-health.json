@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T20:59:07.848Z",
+  "checked_at": "2026-12-02T21:04:17.272Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-02T20:54:05.310Z",
-    "usage": 10,
+    "usage": 11,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-02T21:09:05.310Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-02T20:58:17.288Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-02T22:34:16.879Z",
+  "publications": [
+    {
+      "file": "2343-mike-dean-just-shared-a-video-of-him-working-on-ye-s-out-of-my-m.json",
+      "id": "2343-mike-dean-just-shared-a-video-of-him-working-on-ye-s-out-of-my-m",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "17928510945449139"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T22:40:20.176Z",
+  "checked_at": "2026-12-02T22:45:41.212Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-02T22:40:19.057Z",
-    "usage": 11,
+    "usage": 12,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-02T22:55:19.057Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-02T22:34:16.879Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-03T00:15:40.517Z",
+  "publications": [
+    {
+      "file": "2349-ye-and-mike-dean-are-back-in-business-via.json",
+      "id": "2349-ye-and-mike-dean-are-back-in-business-via",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18040721741850231"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

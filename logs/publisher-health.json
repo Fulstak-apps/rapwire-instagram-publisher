@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T02:21:49.577Z",
+  "checked_at": "2026-12-02T02:26:52.613Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -56,6 +56,14 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-02T02:46:16.681Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2320-2002-had-some-heat-both-had-1-hits-in-02-so-took-a-couple-of-the.json",
+      "id": "2320-2002-had-some-heat-both-had-1-hits-in-02-so-took-a-couple-of-the",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "instagram_story: ERROR; media refresh required after 3 failed containers"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

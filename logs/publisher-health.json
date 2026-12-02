@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T19:23:03.662Z",
+  "checked_at": "2026-12-02T19:28:28.360Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-02T19:23:01.301Z",
-    "usage": 11,
+    "checked_at": "2026-12-02T19:28:18.541Z",
+    "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-02T19:38:01.301Z",
+    "next_check_at": "2026-12-02T19:43:18.541Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -30,7 +30,7 @@
     "platform_quota_usage": 11,
     "instagram_remaining": 1,
     "reserved_story_slots": 0,
-    "next_feed_eligible_at": "2026-12-02T18:51:52.878Z",
+    "next_feed_eligible_at": "2026-12-02T20:58:27.963Z",
     "next_budget_eligible_at": null,
     "feed_allowed": true,
     "story_allowed": true
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-02T19:17:54.780Z",
-    "usage": 10,
+    "usage": 11,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-02T19:32:54.780Z",
@@ -54,8 +54,24 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-02T19:22:08.031Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-02T20:58:17.288Z",
+  "publications": [
+    {
+      "file": "2340-car-door-vs-train-in-every-gta-game-gta6grandtheftautorockstar.json",
+      "id": "2340-car-door-vs-train-in-every-gta-game-gta6grandtheftautorockstar",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "17906331315674536"
+    },
+    {
+      "file": "2340-car-door-vs-train-in-every-gta-game-gta6grandtheftautorockstar.json",
+      "id": "2340-car-door-vs-train-in-every-gta-game-gta6grandtheftautorockstar",
+      "platform": "instagram",
+      "status": "published",
+      "media_id": "18081899948430071",
+      "content_type": "video"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

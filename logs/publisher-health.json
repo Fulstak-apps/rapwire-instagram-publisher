@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T09:11:24.360Z",
+  "checked_at": "2026-12-02T09:16:34.093Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-02T09:01:19.098Z",
+    "checked_at": "2026-12-02T09:16:27.827Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-02T09:16:19.098Z",
+    "next_check_at": "2026-12-02T09:31:27.827Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-02T09:01:19.507Z",
-    "usage": 11,
+    "checked_at": "2026-12-02T09:16:28.067Z",
+    "usage": 12,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-02T09:16:19.507Z",
+    "next_check_at": "2026-12-02T09:31:28.067Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-02T09:10:46.699Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-02T10:46:33.728Z",
+  "publications": [
+    {
+      "file": "2331-don-t-miss-out-on-cyber-monday-70-off-sneakers-apparel-collectib.json",
+      "id": "2331-don-t-miss-out-on-cyber-monday-70-off-sneakers-apparel-collectib",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18102913808410285"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

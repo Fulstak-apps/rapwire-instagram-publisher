@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T01:11:15.944Z",
+  "checked_at": "2026-12-02T01:16:17.178Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-02T01:01:10.169Z",
+    "checked_at": "2026-12-02T01:16:08.306Z",
     "usage": 9,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-02T01:16:10.170Z",
+    "next_check_at": "2026-12-02T01:31:08.306Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -32,7 +32,7 @@
     "reserved_story_slots": 0,
     "next_feed_eligible_at": "2026-12-02T01:15:23.957Z",
     "next_budget_eligible_at": null,
-    "feed_allowed": false,
+    "feed_allowed": true,
     "story_allowed": true
   },
   "instagram_steps": 1,
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-02T01:11:14.570Z",
-    "usage": 11,
+    "usage": 12,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-02T01:26:14.570Z",
@@ -54,16 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-02T01:10:14.854Z",
-  "publications": [],
-  "failures": [
+  "threads_next_eligible_at": "2026-12-02T02:46:16.681Z",
+  "publications": [
     {
-      "file": "2314-tupac-says-everything-in-hit-em-up-is-true-in-his-lost-1996-inte.json",
-      "id": "2314-tupac-says-everything-in-hit-em-up-is-true-in-his-lost-1996-inte",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "instagram_story: ERROR; media refresh required after 3 failed containers"
+      "file": "2324-early-2000s-had-some-heat-both-had-multiple-1-hits-so-took-a-cou.json",
+      "id": "2324-early-2000s-had-some-heat-both-had-multiple-1-hits-so-took-a-cou",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18021592421955646"
     }
   ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

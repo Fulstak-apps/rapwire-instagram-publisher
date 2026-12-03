@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T09:52:36.579Z",
+  "checked_at": "2026-12-03T09:57:45.964Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-03T09:42:26.565Z",
-    "usage": 11,
+    "checked_at": "2026-12-03T09:57:39.431Z",
+    "usage": 12,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-03T09:57:26.565Z",
+    "next_check_at": "2026-12-03T10:12:39.431Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-03T09:51:44.572Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-03T11:27:45.640Z",
+  "publications": [
+    {
+      "file": "2356-young-thug-says-today-s-rappers-are-better-because-they-grew-up-.json",
+      "id": "2356-young-thug-says-today-s-rappers-are-better-because-they-grew-up-",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "17958686313301580"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

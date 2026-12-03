@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T18:59:28.496Z",
+  "checked_at": "2026-12-03T19:04:54.675Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-03T18:53:53.989Z",
-    "usage": 12,
+    "checked_at": "2026-12-03T19:04:53.210Z",
+    "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-03T19:08:53.989Z",
+    "next_check_at": "2026-12-03T19:19:53.210Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -56,14 +56,6 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-03T19:28:07.279Z",
   "publications": [],
-  "failures": [
-    {
-      "file": "2353-finesse2x-wanna-know-what-rappers-getting-tummy-tucks.json",
-      "id": "2353-finesse2x-wanna-know-what-rappers-getting-tummy-tucks",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "instagram_story: ERROR; media refresh required after 3 failed containers"
-    }
-  ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

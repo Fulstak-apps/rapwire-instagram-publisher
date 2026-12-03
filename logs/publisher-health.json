@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T01:27:13.216Z",
+  "checked_at": "2026-12-03T01:32:26.029Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-03T01:27:11.914Z",
-    "usage": 11,
+    "checked_at": "2026-12-03T01:32:16.995Z",
+    "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-03T01:42:11.914Z",
+    "next_check_at": "2026-12-03T01:47:16.995Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -55,7 +55,15 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-03T01:51:54.734Z",
-  "publications": [],
+  "publications": [
+    {
+      "file": "2349-ye-and-mike-dean-are-back-in-business-via.json",
+      "id": "2349-ye-and-mike-dean-are-back-in-business-via",
+      "platform": "instagram_story",
+      "status": "published",
+      "media_id": "18113616128228685"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

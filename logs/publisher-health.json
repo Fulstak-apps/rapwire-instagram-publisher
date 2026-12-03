@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T01:52:29.832Z",
+  "checked_at": "2026-12-03T01:57:53.532Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-03T01:42:21.605Z",
-    "usage": 11,
+    "checked_at": "2026-12-03T01:57:45.474Z",
+    "usage": 12,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-03T01:57:21.605Z",
+    "next_check_at": "2026-12-03T02:12:45.474Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-03T01:51:54.734Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-03T03:27:53.159Z",
+  "publications": [
+    {
+      "file": "2351-fans-are-questioning-everything-after-new-claims-surrounding-chr.json",
+      "id": "2351-fans-are-questioning-everything-after-new-claims-surrounding-chr",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "17915863740590087"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

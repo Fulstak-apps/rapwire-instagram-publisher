@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T17:53:12.438Z",
+  "checked_at": "2026-12-03T17:58:07.605Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-03T17:43:29.547Z",
-    "usage": 15,
+    "usage": 16,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-03T17:58:29.547Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-03T17:52:26.525Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-03T19:28:07.279Z",
+  "publications": [
+    {
+      "file": "2361-peak-we-need-this-masterpiece-asap-gene-hackermanx0-tt.json",
+      "id": "2361-peak-we-need-this-masterpiece-asap-gene-hackermanx0-tt",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18134804113881800"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

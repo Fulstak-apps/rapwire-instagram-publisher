@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T23:18:07.803Z",
+  "checked_at": "2026-12-03T23:23:02.305Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,15 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-04T00:48:07.279Z",
-  "publications": [
-    {
-      "file": "2364-this-new-post-malone-snippet-just-teleported-us-straight-back-to.json",
-      "id": "2364-this-new-post-malone-snippet-just-teleported-us-straight-back-to",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18043713257848965"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T14:46:02.523Z",
+  "checked_at": "2026-12-03T14:51:00.618Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-03T14:35:49.873Z",
+    "checked_at": "2026-12-03T14:50:59.999Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-03T14:50:49.874Z",
+    "next_check_at": "2026-12-03T15:05:59.999Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-03T14:35:50.366Z",
+    "checked_at": "2026-12-03T14:51:00.270Z",
     "usage": 15,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-03T14:50:50.366Z",
+    "next_check_at": "2026-12-03T15:06:00.270Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-03T16:16:02.088Z",
-  "publications": [
-    {
-      "file": "2359-gta-6-players-already-found-a-glitch-that-lets-them-get-inside-m.json",
-      "id": "2359-gta-6-players-already-found-a-glitch-that-lets-them-get-inside-m",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18110825744340649"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

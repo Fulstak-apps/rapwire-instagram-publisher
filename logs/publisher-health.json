@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T04:59:30.016Z",
+  "checked_at": "2026-12-03T05:04:38.388Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -29,14 +29,14 @@
     "instagram_usage": 11,
     "platform_quota_usage": 11,
     "instagram_remaining": 1,
-    "reserved_story_slots": 0,
+    "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-12-03T06:14:47.102Z",
     "next_budget_eligible_at": null,
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 0,
-  "threads_steps": 0,
+  "instagram_steps": 1,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-03T04:49:22.522Z",
+    "checked_at": "2026-12-03T05:04:37.134Z",
     "usage": 11,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-03T05:04:22.522Z",
+    "next_check_at": "2026-12-03T05:19:37.134Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-03T05:03:40.638Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2352-this-is-an-impossible-choice-on-sound-check-was-forced-by-to-pic.json",
+      "id": "2352-this-is-an-impossible-choice-on-sound-check-was-forced-by-to-pic",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "instagram_story: ERROR; retry after 2026-12-03T05:34:38.013Z: Error: Media upload has failed with error code 2207032"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

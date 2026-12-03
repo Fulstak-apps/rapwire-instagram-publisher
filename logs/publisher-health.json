@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T06:45:45.043Z",
+  "checked_at": "2026-12-03T06:50:42.514Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -29,14 +29,14 @@
     "instagram_usage": 10,
     "platform_quota_usage": 10,
     "instagram_remaining": 2,
-    "reserved_story_slots": 1,
+    "reserved_story_slots": 0,
     "next_feed_eligible_at": "2026-12-03T07:50:39.569Z",
     "next_budget_eligible_at": null,
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 1,
-  "threads_steps": 1,
+  "instagram_steps": 0,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,23 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-03T08:15:44.066Z",
-  "publications": [
-    {
-      "file": "2354-why-le-bebe-freak-out-at-lil-top-coming-on-the-aux-like-dis.json",
-      "id": "2354-why-le-bebe-freak-out-at-lil-top-coming-on-the-aux-like-dis",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18113720669574645"
-    }
-  ],
-  "failures": [
-    {
-      "file": "2353-finesse2x-wanna-know-what-rappers-getting-tummy-tucks.json",
-      "id": "2353-finesse2x-wanna-know-what-rappers-getting-tummy-tucks",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "instagram_story: ERROR; retry after 2026-12-03T07:15:44.682Z: Error: Media upload has failed with error code 2207032"
-    }
-  ],
+  "publications": [],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

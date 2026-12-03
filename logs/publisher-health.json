@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T16:17:06.512Z",
+  "checked_at": "2026-12-03T16:22:26.794Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-03T16:07:01.351Z",
+    "checked_at": "2026-12-03T16:22:18.793Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-03T16:22:01.351Z",
+    "next_check_at": "2026-12-03T16:37:18.793Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-03T16:07:01.669Z",
+    "checked_at": "2026-12-03T16:22:19.269Z",
     "usage": 15,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-03T16:22:01.669Z",
+    "next_check_at": "2026-12-03T16:37:19.269Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-03T16:16:02.088Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-03T17:52:26.525Z",
+  "publications": [
+    {
+      "file": "2360-lil-durk-first-interview-shouldn-t-be-with-hiphop-media-it-shoul.json",
+      "id": "2360-lil-durk-first-interview-shouldn-t-be-with-hiphop-media-it-shoul",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "17995948722118598"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

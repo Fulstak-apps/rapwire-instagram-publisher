@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T06:25:26.505Z",
+  "checked_at": "2026-12-03T06:30:36.741Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-03T06:25:25.550Z",
+    "checked_at": "2026-12-03T06:30:27.643Z",
     "usage": 10,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-03T06:40:25.550Z",
+    "next_check_at": "2026-12-03T06:45:27.643Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -27,7 +27,7 @@
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
     "instagram_usage": 10,
-    "platform_quota_usage": 11,
+    "platform_quota_usage": 10,
     "instagram_remaining": 2,
     "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-12-03T07:50:39.569Z",
@@ -56,6 +56,14 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-03T06:38:12.029Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2353-finesse2x-wanna-know-what-rappers-getting-tummy-tucks.json",
+      "id": "2353-finesse2x-wanna-know-what-rappers-getting-tummy-tucks",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AM5veHHJjlC5TN_lqYbOsao\"}}"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T13:04:44.200Z",
+  "checked_at": "2026-12-03T13:09:58.290Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-03T13:04:43.179Z",
-    "usage": 13,
+    "usage": 14,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-03T13:19:43.179Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-03T13:03:47.110Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-03T14:39:56.874Z",
+  "publications": [
+    {
+      "file": "2358-durk-bond-granted-conditionally-why-hasn-t-he-been-released.json",
+      "id": "2358-durk-bond-granted-conditionally-why-hasn-t-he-been-released",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18150326164569250"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

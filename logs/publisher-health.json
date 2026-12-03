@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T11:28:50.496Z",
+  "checked_at": "2026-12-03T11:33:47.726Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-03T11:28:49.365Z",
-    "usage": 12,
+    "usage": 13,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-03T11:43:49.365Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-03T11:27:45.640Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-03T13:03:47.110Z",
+  "publications": [
+    {
+      "file": "2357-lil-zay-osama-thinks-he-s-going-to-be-killed-in-jail-before-his-.json",
+      "id": "2357-lil-zay-osama-thinks-he-s-going-to-be-killed-in-jail-before-his-",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18347377162277943"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

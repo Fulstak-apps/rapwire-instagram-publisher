@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T08:25:30.809Z",
+  "checked_at": "2026-12-04T08:30:16.325Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -8,13 +8,13 @@
     "available": true,
     "error": null
   },
-  "instagram_cooldown_until": "2026-09-02T05:15:00Z",
+  "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-04T08:24:49.747Z",
-    "usage": 11,
+    "checked_at": "2026-12-04T08:30:03.638Z",
+    "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-04T08:39:49.747Z",
+    "next_check_at": "2026-12-04T08:45:03.638Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-04T08:14:51.536Z",
-    "usage": 15,
+    "checked_at": "2026-12-04T08:30:01.805Z",
+    "usage": 14,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-04T08:29:51.536Z",
+    "next_check_at": "2026-12-04T08:45:01.805Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-04T09:24:48.668Z",
-  "publications": [],
+  "publications": [
+    {
+      "file": "2378-latto-is-reflecting-on-an-unforgettable-chapter-as-she-officiall.json",
+      "id": "2378-latto-is-reflecting-on-an-unforgettable-chapter-as-she-officiall",
+      "platform": "instagram_story",
+      "status": "published",
+      "media_id": "17978607546176242"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T03:06:24.903Z",
+  "checked_at": "2026-12-04T03:11:25.803Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-04T03:01:22.152Z",
-    "usage": 12,
+    "checked_at": "2026-12-04T03:11:24.269Z",
+    "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-04T03:16:22.152Z",
+    "next_check_at": "2026-12-04T03:26:24.269Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,17 +26,17 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 12,
+    "instagram_usage": 11,
     "platform_quota_usage": 12,
-    "instagram_remaining": 0,
+    "instagram_remaining": 1,
     "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-12-04T03:25:54.710Z",
-    "next_budget_eligible_at": "2026-12-04T03:08:44.326Z",
+    "next_budget_eligible_at": null,
     "feed_allowed": false,
-    "story_allowed": false
+    "story_allowed": true
   },
-  "instagram_steps": 0,
-  "threads_steps": 1,
+  "instagram_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,15 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-04T04:36:24.602Z",
-  "publications": [
-    {
-      "file": "2375-this-is-messed-up-on-sound-check-made-and-pick-between-their-own.json",
-      "id": "2375-this-is-messed-up-on-sound-check-made-and-pick-between-their-own",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18162578560513489"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

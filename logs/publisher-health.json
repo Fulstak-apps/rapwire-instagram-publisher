@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T07:49:26.339Z",
+  "checked_at": "2026-12-04T07:54:49.032Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-04T07:34:26.331Z",
+    "checked_at": "2026-12-04T07:54:40.714Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-04T07:49:26.331Z",
+    "next_check_at": "2026-12-04T08:09:40.714Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-04T07:34:26.897Z",
-    "usage": 14,
+    "checked_at": "2026-12-04T07:54:41.104Z",
+    "usage": 15,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-04T07:49:26.897Z",
+    "next_check_at": "2026-12-04T08:09:41.104Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-04T07:48:32.209Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-04T09:24:48.668Z",
+  "publications": [
+    {
+      "file": "2379-bro-realized-he-was-caught-in-4k-via-x-meovvvss-migos-bad-and-bo.json",
+      "id": "2379-bro-realized-he-was-caught-in-4k-via-x-meovvvss-migos-bad-and-bo",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18141048869481979"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

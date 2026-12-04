@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T09:30:38.055Z",
+  "checked_at": "2026-12-04T09:35:32.516Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-04T09:20:26.982Z",
+    "checked_at": "2026-12-04T09:35:31.680Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-04T09:35:26.982Z",
+    "next_check_at": "2026-12-04T09:50:31.680Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-04T09:20:27.284Z",
+    "checked_at": "2026-12-04T09:35:32.251Z",
     "usage": 15,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-04T09:35:27.284Z",
+    "next_check_at": "2026-12-04T09:50:32.251Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-04T11:00:37.295Z",
-  "publications": [
-    {
-      "file": "2380-car-crashes-into-trippie-redd-s-tour-bus-trippie-redd-born-micha.json",
-      "id": "2380-car-crashes-into-trippie-redd-s-tour-bus-trippie-redd-born-micha",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18073920545795566"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T23:59:22.694Z",
+  "checked_at": "2026-12-04T00:04:33.260Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-03T23:59:18.170Z",
+    "checked_at": "2026-12-04T00:04:31.950Z",
     "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-04T00:14:18.170Z",
+    "next_check_at": "2026-12-04T00:19:31.950Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-03T23:48:17.888Z",
+    "checked_at": "2026-12-04T00:04:30.886Z",
     "usage": 15,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-04T00:03:17.888Z",
+    "next_check_at": "2026-12-04T00:19:30.886Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-04T00:48:07.279Z",
   "publications": [],
-  "failures": [
-    {
-      "file": "2358-durk-bond-granted-conditionally-why-hasn-t-he-been-released.json",
-      "id": "2358-durk-bond-granted-conditionally-why-hasn-t-he-been-released",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AgxlOzTRyePp6jqonvfQ3Bq\"}}"
-    }
-  ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T03:01:23.444Z",
+  "checked_at": "2026-12-04T03:06:24.903Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-04T02:51:09.739Z",
-    "usage": 14,
+    "checked_at": "2026-12-04T03:06:17.320Z",
+    "usage": 15,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-04T03:06:09.739Z",
+    "next_check_at": "2026-12-04T03:21:17.320Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-04T03:00:28.558Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-04T04:36:24.602Z",
+  "publications": [
+    {
+      "file": "2375-this-is-messed-up-on-sound-check-made-and-pick-between-their-own.json",
+      "id": "2375-this-is-messed-up-on-sound-check-made-and-pick-between-their-own",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18162578560513489"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

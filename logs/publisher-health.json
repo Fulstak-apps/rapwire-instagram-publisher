@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T03:11:25.803Z",
+  "checked_at": "2026-12-04T03:16:44.383Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-04T03:11:24.269Z",
-    "usage": 11,
+    "checked_at": "2026-12-04T03:16:33.447Z",
+    "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-04T03:26:24.269Z",
+    "next_check_at": "2026-12-04T03:31:33.447Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -27,7 +27,7 @@
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
     "instagram_usage": 11,
-    "platform_quota_usage": 12,
+    "platform_quota_usage": 11,
     "instagram_remaining": 1,
     "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-12-04T03:25:54.710Z",
@@ -55,7 +55,15 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-04T04:36:24.602Z",
-  "publications": [],
+  "publications": [
+    {
+      "file": "2373-drake-is-adding-fuel-to-the-fortnite-rumors-drizzy-surprised-str.json",
+      "id": "2373-drake-is-adding-fuel-to-the-fortnite-rumors-drizzy-surprised-str",
+      "platform": "instagram_story",
+      "status": "published",
+      "media_id": "18093172118248785"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

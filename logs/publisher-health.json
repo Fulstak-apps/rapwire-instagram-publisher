@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T04:52:42.693Z",
+  "checked_at": "2026-12-04T04:57:30.911Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -26,16 +26,16 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 11,
-    "platform_quota_usage": 11,
-    "instagram_remaining": 1,
-    "reserved_story_slots": 1,
+    "instagram_usage": 12,
+    "platform_quota_usage": 12,
+    "instagram_remaining": 0,
+    "reserved_story_slots": 0,
     "next_feed_eligible_at": "2026-12-04T05:01:56.767Z",
-    "next_budget_eligible_at": null,
+    "next_budget_eligible_at": "2026-12-04T06:20:39.569Z",
     "feed_allowed": false,
-    "story_allowed": true
+    "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-04T04:42:21.928Z",
+    "checked_at": "2026-12-04T04:57:30.505Z",
     "usage": 15,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-04T04:57:21.928Z",
+    "next_check_at": "2026-12-04T05:12:30.505Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-04T06:12:29.280Z",
-  "publications": [
-    {
-      "file": "2376-this-has-never-happened-before-everyone-is-talking-about-grand-t.json",
-      "id": "2376-this-has-never-happened-before-everyone-is-talking-about-grand-t",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "18157355149546700"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

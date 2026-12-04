@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T21:58:47.099Z",
+  "checked_at": "2026-12-04T22:03:52.239Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-04T21:58:46.089Z",
-    "usage": 11,
+    "checked_at": "2026-12-04T22:03:41.615Z",
+    "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-04T22:13:46.089Z",
+    "next_check_at": "2026-12-04T22:18:41.615Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -30,7 +30,7 @@
     "platform_quota_usage": 11,
     "instagram_remaining": 1,
     "reserved_story_slots": 0,
-    "next_feed_eligible_at": "2026-12-04T21:47:18.608Z",
+    "next_feed_eligible_at": "2026-12-04T23:33:51.597Z",
     "next_budget_eligible_at": null,
     "feed_allowed": true,
     "story_allowed": true
@@ -45,17 +45,26 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-04T21:48:30.541Z",
+    "checked_at": "2026-12-04T22:03:40.569Z",
     "usage": 11,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-04T22:03:30.541Z",
+    "next_check_at": "2026-12-04T22:18:40.569Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-04T22:53:41.824Z",
-  "publications": [],
+  "publications": [
+    {
+      "file": "2390-angie-martinez-says-she-s-releasing-her-full-2-hour-1996-tupac-i.json",
+      "id": "2390-angie-martinez-says-she-s-releasing-her-full-2-hour-1996-tupac-i",
+      "platform": "instagram",
+      "status": "published",
+      "media_id": "18090033101322495",
+      "content_type": "video"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

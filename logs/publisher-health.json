@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T21:53:45.744Z",
+  "checked_at": "2026-12-04T21:58:47.099Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-04T21:43:28.925Z",
+    "checked_at": "2026-12-04T21:58:46.089Z",
     "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-04T21:58:28.925Z",
+    "next_check_at": "2026-12-04T22:13:46.089Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -29,10 +29,10 @@
     "instagram_usage": 11,
     "platform_quota_usage": 11,
     "instagram_remaining": 1,
-    "reserved_story_slots": 1,
+    "reserved_story_slots": 0,
     "next_feed_eligible_at": "2026-12-04T21:47:18.608Z",
     "next_budget_eligible_at": null,
-    "feed_allowed": false,
+    "feed_allowed": true,
     "story_allowed": true
   },
   "instagram_steps": 1,
@@ -56,14 +56,6 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-04T22:53:41.824Z",
   "publications": [],
-  "failures": [
-    {
-      "file": "2387-s-i-spy-is-out-now-video-and-all-showing-out-for-thailand.json",
-      "id": "2387-s-i-spy-is-out-now-video-and-all-showing-out-for-thailand",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "instagram_story: ERROR; retry after 2026-12-04T22:23:45.477Z: Error: Media upload has failed with error code 2207085"
-    }
-  ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

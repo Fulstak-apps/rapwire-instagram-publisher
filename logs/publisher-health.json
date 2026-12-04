@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T20:17:19.013Z",
+  "checked_at": "2026-12-04T20:22:16.329Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -26,16 +26,16 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 11,
-    "platform_quota_usage": 11,
-    "instagram_remaining": 1,
-    "reserved_story_slots": 0,
+    "instagram_usage": 12,
+    "platform_quota_usage": 12,
+    "instagram_remaining": 0,
+    "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-12-04T21:47:18.608Z",
-    "next_budget_eligible_at": null,
-    "feed_allowed": true,
-    "story_allowed": true
+    "next_budget_eligible_at": "2026-12-04T21:41:40.964Z",
+    "feed_allowed": false,
+    "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,16 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-04T21:16:22.528Z",
-  "publications": [
-    {
-      "file": "2387-s-i-spy-is-out-now-video-and-all-showing-out-for-thailand.json",
-      "id": "2387-s-i-spy-is-out-now-video-and-all-showing-out-for-thailand",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18177406660454380",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

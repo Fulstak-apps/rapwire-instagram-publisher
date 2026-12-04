@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T01:30:29.063Z",
+  "checked_at": "2026-12-04T01:35:35.072Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-04T01:20:15.623Z",
-    "usage": 12,
+    "checked_at": "2026-12-04T01:35:34.028Z",
+    "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-04T01:35:15.623Z",
+    "next_check_at": "2026-12-04T01:50:34.028Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,17 +26,17 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 12,
-    "platform_quota_usage": 12,
-    "instagram_remaining": 0,
+    "instagram_usage": 11,
+    "platform_quota_usage": 11,
+    "instagram_remaining": 1,
     "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-12-03T23:11:40.964Z",
-    "next_budget_eligible_at": "2026-12-04T01:32:25.456Z",
+    "next_budget_eligible_at": null,
     "feed_allowed": false,
-    "story_allowed": false
+    "story_allowed": true
   },
-  "instagram_steps": 0,
-  "threads_steps": 1,
+  "instagram_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-04T01:20:16.156Z",
+    "checked_at": "2026-12-04T01:35:33.064Z",
     "usage": 15,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-04T01:35:16.156Z",
+    "next_check_at": "2026-12-04T01:50:33.064Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-04T03:00:28.558Z",
-  "publications": [
-    {
-      "file": "2372-the-2000s-gave-us-some-iconic-albums-and-played-this-or-that-wit.json",
-      "id": "2372-the-2000s-gave-us-some-iconic-albums-and-played-this-or-that-wit",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "17922185814535743"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

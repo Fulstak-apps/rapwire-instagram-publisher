@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T21:48:31.105Z",
+  "checked_at": "2026-12-04T21:53:45.744Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -56,6 +56,14 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-04T22:53:41.824Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2387-s-i-spy-is-out-now-video-and-all-showing-out-for-thailand.json",
+      "id": "2387-s-i-spy-is-out-now-video-and-all-showing-out-for-thailand",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "instagram_story: ERROR; retry after 2026-12-04T22:23:45.477Z: Error: Media upload has failed with error code 2207085"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

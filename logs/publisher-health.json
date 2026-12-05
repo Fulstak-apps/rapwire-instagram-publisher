@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T22:54:28.837Z",
+  "checked_at": "2026-12-05T22:59:36.556Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-05T22:44:21.109Z",
+    "checked_at": "2026-12-05T22:59:29.741Z",
     "usage": 15,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-05T22:59:21.109Z",
+    "next_check_at": "2026-12-05T23:14:29.741Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-05T22:53:42.567Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-06T00:29:36.213Z",
+  "publications": [
+    {
+      "file": "2412-blessing-people-from-behind-bars-with-the-help-of-two-canadian-g.json",
+      "id": "2412-blessing-people-from-behind-bars-with-the-help-of-two-canadian-g",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18664464775023451"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

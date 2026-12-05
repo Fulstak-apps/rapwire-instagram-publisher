@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T03:27:29.797Z",
+  "checked_at": "2026-12-05T03:32:25.671Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-05T03:27:28.957Z",
-    "usage": 11,
+    "checked_at": "2026-12-05T03:32:20.584Z",
+    "usage": 10,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-05T03:42:28.957Z",
+    "next_check_at": "2026-12-05T03:47:20.584Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,9 +26,9 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 11,
+    "instagram_usage": 10,
     "platform_quota_usage": 11,
-    "instagram_remaining": 1,
+    "instagram_remaining": 2,
     "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-12-05T03:51:53.951Z",
     "next_budget_eligible_at": null,
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-05T03:17:14.668Z",
+    "checked_at": "2026-12-05T03:32:19.231Z",
     "usage": 11,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-05T03:32:14.668Z",
+    "next_check_at": "2026-12-05T03:47:19.231Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-05T03:41:38.975Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2398-angie-martinez-announced-that-she-s-going-to-release-her-full-tw.json",
+      "id": "2398-angie-martinez-announced-that-she-s-going-to-release-her-full-tw",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AX80_eaB9vFx1sFXJbCUqYM\"}}"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

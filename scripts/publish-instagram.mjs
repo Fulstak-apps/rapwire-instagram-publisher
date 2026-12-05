@@ -1132,13 +1132,20 @@ for (const file of files) {
 
 await compactAttemptLogIfNeeded();
 
+// Report durable queue outcomes after the run, without altering the rules
+// used to select or publish anything in this cycle. Budget eligibility can
+// be later than the feed-spacing window, particularly after a Story lands.
+const reportedDeliveryPolicy = publicationPolicy(queueRecords.map(record => record.item), {
+  quota, lastFeedPublishedAt: pacing.last_feed_published_at,
+  policyStartedAt: pacing.editorial_pacing_started_at, includeStories: publishInstagramStories
+});
 const report = {
   checked_at: new Date().toISOString(),
   instagram_auth: { available: instagramAuthAvailable, error: instagramAuthAvailable ? null : instagramAuthError },
   threads_auth: { available: threadsAuthAvailable, error: threadsAuthAvailable ? null : threadsAuthError },
   instagram_cooldown_until: instagramAvailable() ? null : cooldown.until,
   instagram_publishing_quota: quota,
-  delivery_policy: { ...deliveryPolicy, next_feed_eligible_at: pacing.last_feed_published_at ? new Date(Date.parse(pacing.last_feed_published_at) + FEED_INTERVAL_MS).toISOString() : deliveryPolicy.next_feed_eligible_at },
+  delivery_policy: reportedDeliveryPolicy,
   instagram_steps: instagramSteps, threads_steps: threadsSteps, facebook_steps: facebookSteps,
   instagram_recovery: recovery,
   threads_interval_seconds: THREADS_PUBLISH_INTERVAL_MS / 1000,
@@ -1154,7 +1161,7 @@ await fs.writeFile(pacingPath, JSON.stringify({ ...pacing, last_run_at: runStart
 const summary = `## RapWire delivery result\n\n${report.publications.length} confirmed publication(s).\n\n${quota.blocked ? `Instagram publishing quota blocked: ${quota.usage ?? "unknown"}/${quota.total ?? "unknown"}. Next capacity check ${quota.next_check_at}.\n\n` : ""}${report.instagram_cooldown_until && Date.parse(report.instagram_cooldown_until) > Date.now() ? `Instagram cooldown until ${report.instagram_cooldown_until}.\n\n` : ""}${report.publications.map(x => `- ${x.platform}: ${x.id} — media ID ${x.media_id}`).join("\n")}\n\n${report.failures.map(x => `- FAILURE ${x.platform}: ${x.id}: ${x.error}`).join("\n")}\n\n${report.note}\n`;
 console.log(summary);
 if (process.env.GITHUB_STEP_SUMMARY) await fs.appendFile(process.env.GITHUB_STEP_SUMMARY, summary);
-const policySummary = `\nFeed cadence: at least ${FEED_INTERVAL_MS / 60000} minutes between confirmed posts. Instagram budget: ${deliveryPolicy.instagram_daily_cap} feed/Story publications per rolling 24 hours; ${deliveryPolicy.instagram_remaining} available at start of run, ${deliveryPolicy.reserved_story_slots} reserved for outstanding Stories. Next feed no earlier than: ${report.delivery_policy.next_feed_eligible_at || "when capacity permits"}. Quota and processing may delay publication further.\n`;
+const policySummary = `\nFeed cadence: at least ${FEED_INTERVAL_MS / 60000} minutes between confirmed posts. Instagram budget: ${reportedDeliveryPolicy.instagram_daily_cap} feed/Story publications per rolling 24 hours; ${reportedDeliveryPolicy.instagram_remaining} slots remaining after this run, ${reportedDeliveryPolicy.reserved_story_slots} reserved for outstanding Stories. Next feed no earlier than: ${report.delivery_policy.next_feed_eligible_at || "when capacity permits"}. Quota and processing may delay publication further.\n`;
 console.log(policySummary);
 if (process.env.GITHUB_STEP_SUMMARY) await fs.appendFile(process.env.GITHUB_STEP_SUMMARY, policySummary);
 const threadsSummary = `\nThreads: ${THREADS_PUBLISH_INTERVAL_MS / 60000}-minute video publishing cadence, with separate retry checks for in-flight uploads; quota ${threadsQuota.usage ?? "unknown"}/${threadsQuota.total ?? "unknown"}. ${threadsQuota.blocked ? `Held: ${threadsQuota.reason}. Next check ${threadsQuota.next_check_at}.` : "Processing and runner availability can delay delivery."}\n`;

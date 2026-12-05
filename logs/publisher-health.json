@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T06:34:18.286Z",
+  "checked_at": "2026-12-05T06:39:16.114Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-05T06:34:13.058Z",
+    "checked_at": "2026-12-05T06:39:14.706Z",
     "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-05T06:49:13.058Z",
+    "next_check_at": "2026-12-05T06:54:14.706Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -56,14 +56,6 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-05T06:53:36.008Z",
   "publications": [],
-  "failures": [
-    {
-      "file": "2398-angie-martinez-announced-that-she-s-going-to-release-her-full-tw.json",
-      "id": "2398-angie-martinez-announced-that-she-s-going-to-release-her-full-tw",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AX2qWeGTqGbpw99CEKFDxRU\"}}"
-    }
-  ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

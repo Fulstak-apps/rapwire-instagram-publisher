@@ -1,20 +1,17 @@
 {
-  "reserve_count": 47,
-  "reserve_hours": 23.5,
+  "reserve_count": 48,
+  "reserve_hours": 24,
   "reserve_low": false,
   "queue_empty": false,
   "overdue": false,
-  "cap_held": false,
+  "cap_held": true,
   "health_stale": false,
   "processing": [],
   "blocked": false,
   "threads_pending": true,
-  "threads_video_overdue": false,
+  "threads_video_overdue": true,
   "threads_blocked": false,
   "ready": [
-    "2400-the-feds-have-been-in-houston-for-years-and-the-olympics-is-why-",
-    "2401-how-do-you-possibly-choose-had-a-tough-time-picking-between-and-",
-    "2402-chrisean-rock-goes-on-stream-while-lying-on-a-hospital-bed-and-w",
     "2403-on-a-level-in-this-episode-of-on-a-level-chops-it-up-with-lewish",
     "2404-rappers-want-to-be-ballers-and-ballers-want-to-be-rappers-but-hi",
     "2405-ishowspeed-is-setting-his-sights-on-a-future-that-goes-far-beyon",
@@ -58,10 +55,14 @@
     "2443-new-fetty-wap-feature-out-now-fetty-wap-x-x-everybody-have-fun-2",
     "2444-canada-s-wonderland-is-removing-one-of-its-oldest-attractions-th",
     "2445-ye-and-don-toliver-with-a-sick-sample-on-new-life-greenscreen",
-    "2446-this-is-fire-after-releasing-kill-the-king-earlier-this-year-is-"
+    "2446-this-is-fire-after-releasing-kill-the-king-earlier-this-year-is-",
+    "2447-mexican-rap-superstar-peysoh-was-reportedly-arrested-early-this-",
+    "2448-tyga-really-turned-into-a-gta-character-tyga-just-brought-grand-",
+    "2449-was-ye-s-feature-on-don-toliver-s-new-album-nitrous-recorded-las",
+    "2450-you-ll-be-able-to-watch-j-cole-s-biggest-concert-ever-from-the-c"
   ],
-  "dispatch": false,
-  "reason": "within_pacing_window",
-  "checked_at": "2026-12-05T03:55:14.524Z",
+  "dispatch": true,
+  "reason": "missed_threads_video_window",
+  "checked_at": "2026-12-05T12:45:23.696Z",
   "deferred": []
 }

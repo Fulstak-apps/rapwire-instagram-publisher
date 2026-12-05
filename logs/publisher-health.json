@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T18:11:44.178Z",
+  "checked_at": "2026-12-05T18:16:29.132Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,8 +35,8 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
-  "threads_steps": 1,
+  "instagram_steps": 0,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,23 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-05T19:41:43.611Z",
-  "publications": [
-    {
-      "file": "2404-rappers-want-to-be-ballers-and-ballers-want-to-be-rappers-but-hi.json",
-      "id": "2404-rappers-want-to-be-ballers-and-ballers-want-to-be-rappers-but-hi",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "17938212090145187",
-      "content_type": "video"
-    },
-    {
-      "file": "2409-blueface-posts-video-of-chrisean-and-him-arguing-after-he-allege.json",
-      "id": "2409-blueface-posts-video-of-chrisean-and-him-arguing-after-he-allege",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18064126664586472"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

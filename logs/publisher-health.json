@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T08:35:50.057Z",
+  "checked_at": "2026-12-05T08:40:31.632Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,8 +35,8 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
-  "threads_steps": 1,
+  "instagram_steps": 0,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,22 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-05T10:05:37.719Z",
-  "publications": [
-    {
-      "file": "2403-on-a-level-in-this-episode-of-on-a-level-chops-it-up-with-lewish.json",
-      "id": "2403-on-a-level-in-this-episode-of-on-a-level-chops-it-up-with-lewish",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18114221810355883"
-    },
-    {
-      "file": "2402-chrisean-rock-goes-on-stream-while-lying-on-a-hospital-bed-and-w.json",
-      "id": "2402-chrisean-rock-goes-on-stream-while-lying-on-a-hospital-bed-and-w",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "18360426667217297"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

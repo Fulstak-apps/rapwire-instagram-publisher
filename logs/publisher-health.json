@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T01:56:12.070Z",
+  "checked_at": "2026-12-05T02:01:24.893Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-05T01:56:10.803Z",
+    "checked_at": "2026-12-05T02:01:20.551Z",
     "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-05T02:11:10.803Z",
+    "next_check_at": "2026-12-05T02:16:20.551Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -27,7 +27,7 @@
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
     "instagram_usage": 11,
-    "platform_quota_usage": 12,
+    "platform_quota_usage": 11,
     "instagram_remaining": 1,
     "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-12-04T23:33:51.597Z",
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-05T01:46:07.562Z",
+    "checked_at": "2026-12-05T02:01:19.392Z",
     "usage": 11,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-05T02:01:07.562Z",
+    "next_check_at": "2026-12-05T02:16:19.392Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-05T02:05:31.688Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2390-angie-martinez-says-she-s-releasing-her-full-2-hour-1996-tupac-i.json",
+      "id": "2390-angie-martinez-says-she-s-releasing-her-full-2-hour-1996-tupac-i",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AFIcQyvFZjizAHUywyYmglO\"}}"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

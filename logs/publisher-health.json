@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T03:22:21.527Z",
+  "checked_at": "2026-12-05T03:27:29.797Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-05T03:22:16.716Z",
+    "checked_at": "2026-12-05T03:27:28.957Z",
     "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-05T03:37:16.716Z",
+    "next_check_at": "2026-12-05T03:42:28.957Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -56,14 +56,6 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-05T03:41:38.975Z",
   "publications": [],
-  "failures": [
-    {
-      "file": "2390-angie-martinez-says-she-s-releasing-her-full-2-hour-1996-tupac-i.json",
-      "id": "2390-angie-martinez-says-she-s-releasing-her-full-2-hour-1996-tupac-i",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"A1z1nrResNtl60N7g9syn3g\"}}"
-    }
-  ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

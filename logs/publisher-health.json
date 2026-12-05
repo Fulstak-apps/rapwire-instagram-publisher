@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T21:23:43.441Z",
+  "checked_at": "2026-12-05T21:28:40.590Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-05T21:13:26.541Z",
-    "usage": 16,
+    "checked_at": "2026-12-05T21:28:40.354Z",
+    "usage": 15,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-05T21:28:26.541Z",
+    "next_check_at": "2026-12-05T21:43:40.354Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-05T22:53:42.567Z",
-  "publications": [
-    {
-      "file": "2411-aint-no-half-steppin-gabos-out-now-linkinbio.json",
-      "id": "2411-aint-no-half-steppin-gabos-out-now-linkinbio",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18170934226436647"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

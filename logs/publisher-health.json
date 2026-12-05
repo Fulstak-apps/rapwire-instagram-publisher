@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T03:47:37.686Z",
+  "checked_at": "2026-12-05T03:52:42.598Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-05T03:47:28.938Z",
-    "usage": 10,
+    "checked_at": "2026-12-05T03:52:31.338Z",
+    "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-05T04:02:28.938Z",
+    "next_check_at": "2026-12-05T04:07:31.338Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -29,14 +29,14 @@
     "instagram_usage": 10,
     "platform_quota_usage": 10,
     "instagram_remaining": 2,
-    "reserved_story_slots": 1,
-    "next_feed_eligible_at": "2026-12-05T03:51:53.951Z",
+    "reserved_story_slots": 0,
+    "next_feed_eligible_at": "2026-12-05T05:22:41.936Z",
     "next_budget_eligible_at": null,
-    "feed_allowed": false,
+    "feed_allowed": true,
     "story_allowed": true
   },
   "instagram_steps": 1,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -59,19 +59,12 @@
     {
       "file": "2399-on-his-fifth-ring-designed-by-jason-of-beverly-hills-bad-bunny-r.json",
       "id": "2399-on-his-fifth-ring-designed-by-jason-of-beverly-hills-bad-bunny-r",
-      "platform": "threads",
+      "platform": "instagram",
       "status": "published",
-      "media_id": "17967999681254222"
+      "media_id": "18114480344630445",
+      "content_type": "video"
     }
   ],
-  "failures": [
-    {
-      "file": "2398-angie-martinez-announced-that-she-s-going-to-release-her-full-tw.json",
-      "id": "2398-angie-martinez-announced-that-she-s-going-to-release-her-full-tw",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "instagram_story: ERROR; retry after 2026-12-05T04:17:37.130Z: Error: Media upload has failed with error code 2207032"
-    }
-  ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

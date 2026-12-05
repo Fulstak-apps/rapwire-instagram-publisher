@@ -1,6 +1,6 @@
 {
   "id": "2398-angie-martinez-announced-that-she-s-going-to-release-her-full-tw",
-  "status": "published",
+  "status": "media_refresh_required",
   "publish_priority": 50,
   "date": "2026-12-03",
   "timezone": "America/Detroit",
@@ -68,11 +68,9 @@
   "media_cleanup_error": "ENOENT: no such file or directory, rename '/home/runner/work/rapwire-instagram-publisher/rapwire-instagram-publisher/media/2398-angie-martinez-announced-that-she-s-going-to-release-her-full-tw.mp4' -> '/home/runner/.Trash/RapWire-1796452754012-2398-angie-martinez-announced-that-she-s-going-to-release-her-full-tw.mp4'",
   "instagram_story_container_created_at": "2026-12-05T06:29:06.229Z",
   "instagram_story_status": "failed",
-  "instagram_story_container_status": "FINISHED",
-  "instagram_story_error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AX2qWeGTqGbpw99CEKFDxRU\"}}",
-  "instagram_story_retry_at": "2026-12-05T06:44:18.187Z",
-  "instagram_story_container_failures": 2,
-  "instagram_story_previous_container_id": "18121989191078478",
-  "instagram_story_container_id": "18121994060078478",
-  "instagram_story_container_checked_at": "2026-12-05T06:34:11.900Z"
+  "instagram_story_container_status": "ERROR",
+  "instagram_story_error": "instagram_story: ERROR; media refresh required after 3 failed containers",
+  "instagram_story_retry_at": "2026-12-05T12:44:20.301Z",
+  "instagram_story_container_failures": 3,
+  "instagram_story_previous_container_id": "18121994060078478"
 }

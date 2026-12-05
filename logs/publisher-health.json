@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T06:49:29.221Z",
+  "checked_at": "2026-12-05T06:54:25.401Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,8 +35,8 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
-  "threads_steps": 0,
+  "instagram_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,15 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-05T06:53:36.008Z",
-  "publications": [
-    {
-      "file": "2401-how-do-you-possibly-choose-had-a-tough-time-picking-between-and-.json",
-      "id": "2401-how-do-you-possibly-choose-had-a-tough-time-picking-between-and-",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "18093127244277790"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T05:08:31.833Z",
+  "checked_at": "2026-12-05T05:13:22.835Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -29,7 +29,7 @@
     "instagram_usage": 11,
     "platform_quota_usage": 11,
     "instagram_remaining": 1,
-    "reserved_story_slots": 1,
+    "reserved_story_slots": 0,
     "next_feed_eligible_at": "2026-12-05T05:22:41.936Z",
     "next_budget_eligible_at": null,
     "feed_allowed": false,
@@ -58,11 +58,11 @@
   "publications": [],
   "failures": [
     {
-      "file": "2398-angie-martinez-announced-that-she-s-going-to-release-her-full-tw.json",
-      "id": "2398-angie-martinez-announced-that-she-s-going-to-release-her-full-tw",
+      "file": "2390-angie-martinez-says-she-s-releasing-her-full-2-hour-1996-tupac-i.json",
+      "id": "2390-angie-martinez-says-she-s-releasing-her-full-2-hour-1996-tupac-i",
       "platform": "instagram_story",
       "status": "failed",
-      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"ABOBpU1klNJi0r7r8BxSEnb\"}}"
+      "error": "instagram_story: ERROR; media refresh required after 3 failed containers"
     }
   ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."

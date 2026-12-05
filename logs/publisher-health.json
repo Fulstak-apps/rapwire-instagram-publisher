@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T19:32:36.390Z",
+  "checked_at": "2026-12-05T19:37:32.013Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,15 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-05T19:41:43.611Z",
-  "publications": [
-    {
-      "file": "2404-rappers-want-to-be-ballers-and-ballers-want-to-be-rappers-but-hi.json",
-      "id": "2404-rappers-want-to-be-ballers-and-ballers-want-to-be-rappers-but-hi",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "17914991853577978"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

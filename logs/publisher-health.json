@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T05:18:26.632Z",
+  "checked_at": "2026-12-05T05:23:36.971Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-05T05:08:18.124Z",
+    "checked_at": "2026-12-05T05:23:29.053Z",
     "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-05T05:23:18.124Z",
+    "next_check_at": "2026-12-05T05:38:29.053Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -32,10 +32,10 @@
     "reserved_story_slots": 0,
     "next_feed_eligible_at": "2026-12-05T05:22:41.936Z",
     "next_budget_eligible_at": null,
-    "feed_allowed": false,
+    "feed_allowed": true,
     "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-05T05:18:25.938Z",
-    "usage": 11,
+    "usage": 12,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-05T05:33:25.938Z",
@@ -54,8 +54,24 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-05T05:17:36.607Z",
-  "publications": [],
-  "failures": [],
+  "threads_next_eligible_at": "2026-12-05T06:53:36.008Z",
+  "publications": [
+    {
+      "file": "2401-how-do-you-possibly-choose-had-a-tough-time-picking-between-and-.json",
+      "id": "2401-how-do-you-possibly-choose-had-a-tough-time-picking-between-and-",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18128873992925482"
+    }
+  ],
+  "failures": [
+    {
+      "file": "2398-angie-martinez-announced-that-she-s-going-to-release-her-full-tw.json",
+      "id": "2398-angie-martinez-announced-that-she-s-going-to-release-her-full-tw",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "instagram_story: ERROR; retry after 2026-12-05T06:23:36.453Z: Error: Media upload has failed with error code 2207032"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

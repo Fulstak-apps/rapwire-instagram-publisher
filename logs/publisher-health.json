@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T18:17:10.188Z",
+  "checked_at": "2026-12-06T18:19:04.202Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,16 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-06T18:56:28.737Z",
-  "publications": [
-    {
-      "file": "2430-don-toliver-s-journey-from-sleeping-in-his-car-to-becoming-one-o.json",
-      "id": "2430-don-toliver-s-journey-from-sleeping-in-his-car-to-becoming-one-o",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "17916665526487785",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

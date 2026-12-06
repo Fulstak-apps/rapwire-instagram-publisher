@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T20:39:49.428Z",
+  "checked_at": "2026-12-06T20:44:52.550Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-06T20:29:42.594Z",
+    "checked_at": "2026-12-06T20:44:51.810Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-06T20:44:42.594Z",
+    "next_check_at": "2026-12-06T20:59:51.810Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-06T20:29:41.436Z",
+    "checked_at": "2026-12-06T20:44:52.329Z",
     "usage": 11,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-06T20:44:41.436Z",
+    "next_check_at": "2026-12-06T20:59:52.329Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-06T22:09:48.895Z",
-  "publications": [
-    {
-      "file": "2436-n3on-didn-t-know-how-to-act-when-rubi-rose-put-her-body-on-him-r.json",
-      "id": "2436-n3on-didn-t-know-how-to-act-when-rubi-rose-put-her-body-on-him-r",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18138028804676741"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

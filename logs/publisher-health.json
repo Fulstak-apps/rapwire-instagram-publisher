@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T20:29:58.158Z",
+  "checked_at": "2026-12-06T20:34:39.030Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,8 +35,8 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
-  "threads_steps": 0,
+  "instagram_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,16 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-06T20:32:31.860Z",
-  "publications": [
-    {
-      "file": "2435-i-need-yall-to-tap-in-watch-my-new-video-feat-newyork-out-now-on.json",
-      "id": "2435-i-need-yall-to-tap-in-watch-my-new-video-feat-newyork-out-now-on",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18235176334333955",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

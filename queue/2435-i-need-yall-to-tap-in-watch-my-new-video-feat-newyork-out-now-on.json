@@ -55,11 +55,11 @@
   "instagram_permalink": "https://www.instagram.com/reel/DgntM5sBmKx/",
   "threads_story_status": "not_supported",
   "threads_story_note": "Threads API publishing supports posts, video posts, image posts, carousels, and replies; a separate Story format is not available through the current publisher.",
-  "instagram_story_container_id": "18122127002078478",
   "instagram_story_container_created_at": "2026-12-06T22:10:35.656Z",
-  "instagram_story_container_checked_at": "2026-12-06T22:15:47.598Z",
   "instagram_story_status": "failed",
-  "instagram_story_container_status": "FINISHED",
-  "instagram_story_error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"APK9G_1iEGVWD8JTR6_wsRd\"}}",
-  "instagram_story_retry_at": "2026-12-06T22:25:53.150Z"
+  "instagram_story_container_status": "ERROR",
+  "instagram_story_error": "instagram_story: ERROR; retry after 2026-12-06T23:00:53.323Z: Error: Media upload has failed with error code 2207032",
+  "instagram_story_retry_at": "2026-12-06T23:00:53.323Z",
+  "instagram_story_container_failures": 1,
+  "instagram_story_previous_container_id": "18122127002078478"
 }

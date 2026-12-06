@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T22:41:26.505Z",
+  "checked_at": "2026-12-06T22:46:06.883Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,26 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-06T22:30:53.117Z",
+    "checked_at": "2026-12-06T22:46:06.502Z",
     "usage": 11,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-06T22:45:53.117Z",
+    "next_check_at": "2026-12-06T23:01:06.502Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-06T23:45:47.215Z",
-  "publications": [
-    {
-      "file": "2439-josh-hart-apologizes-for-his-comment-on-the-pod.json",
-      "id": "2439-josh-hart-apologizes-for-his-comment-on-the-pod",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "17914364343566776",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

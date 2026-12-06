@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T20:34:39.030Z",
+  "checked_at": "2026-12-06T20:39:49.428Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-06T20:29:41.436Z",
-    "usage": 10,
+    "usage": 11,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-06T20:44:41.436Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-06T20:32:31.860Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-06T22:09:48.895Z",
+  "publications": [
+    {
+      "file": "2436-n3on-didn-t-know-how-to-act-when-rubi-rose-put-her-body-on-him-r.json",
+      "id": "2436-n3on-didn-t-know-how-to-act-when-rubi-rose-put-her-body-on-him-r",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18138028804676741"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

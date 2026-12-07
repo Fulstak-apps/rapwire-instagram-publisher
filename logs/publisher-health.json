@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T07:08:21.157Z",
+  "checked_at": "2026-12-07T07:13:52.987Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-07T07:08:19.441Z",
+    "checked_at": "2026-12-07T07:13:22.768Z",
     "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-07T07:23:19.441Z",
+    "next_check_at": "2026-12-07T07:28:22.768Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-07T06:56:07.533Z",
+    "checked_at": "2026-12-07T07:13:21.799Z",
     "usage": 11,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-07T07:11:07.533Z",
+    "next_check_at": "2026-12-07T07:28:21.799Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-07T07:45:45.795Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2450-you-ll-be-able-to-watch-j-cole-s-biggest-concert-ever-from-the-c.json",
+      "id": "2450-you-ll-be-able-to-watch-j-cole-s-biggest-concert-ever-from-the-c",
+      "platform": "instagram",
+      "status": "failed",
+      "error": "media_publish failed: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"ADb-Rr2MpEeiFv7McQsR1xS\"}}"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

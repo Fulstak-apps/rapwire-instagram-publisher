@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T07:50:03.189Z",
+  "checked_at": "2026-12-07T08:35:12.284Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-07T07:50:01.482Z",
-    "usage": 11,
+    "checked_at": "2026-12-07T08:34:59.117Z",
+    "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-07T08:05:01.482Z",
+    "next_check_at": "2026-12-07T08:49:59.117Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,14 +26,14 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 11,
-    "platform_quota_usage": 11,
-    "instagram_remaining": 1,
-    "reserved_story_slots": 0,
-    "next_feed_eligible_at": "2026-12-07T05:54:42.633Z",
-    "next_budget_eligible_at": null,
-    "feed_allowed": true,
-    "story_allowed": true
+    "instagram_usage": 12,
+    "platform_quota_usage": 12,
+    "instagram_remaining": 0,
+    "reserved_story_slots": 1,
+    "next_feed_eligible_at": "2026-12-07T13:16:17.205Z",
+    "next_budget_eligible_at": "2026-12-07T13:16:17.205Z",
+    "feed_allowed": false,
+    "story_allowed": false
   },
   "instagram_steps": 1,
   "threads_steps": 1,
@@ -45,25 +45,33 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-07T07:50:01.710Z",
-    "usage": 11,
+    "checked_at": "2026-12-07T08:34:50.225Z",
+    "usage": 12,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-07T08:05:01.710Z",
+    "next_check_at": "2026-12-07T08:49:50.225Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-07T07:45:45.795Z",
-  "publications": [],
-  "failures": [
+  "threads_next_eligible_at": "2026-12-07T10:04:58.156Z",
+  "publications": [
     {
-      "file": "2450-you-ll-be-able-to-watch-j-cole-s-biggest-concert-ever-from-the-c.json",
-      "id": "2450-you-ll-be-able-to-watch-j-cole-s-biggest-concert-ever-from-the-c",
+      "file": "2451-2-different-vibes-2-great-songs-had-to-pick-between-his-own-trac.json",
+      "id": "2451-2-different-vibes-2-great-songs-had-to-pick-between-his-own-trac",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18651846259023565"
+    },
+    {
+      "file": "2451-2-different-vibes-2-great-songs-had-to-pick-between-his-own-trac.json",
+      "id": "2451-2-different-vibes-2-great-songs-had-to-pick-between-his-own-trac",
       "platform": "instagram",
-      "status": "failed",
-      "error": "instagram: previous publish outcome uncertain; reconcile saved container before any retry"
+      "status": "published",
+      "media_id": "18133755469879124",
+      "content_type": "video"
     }
   ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

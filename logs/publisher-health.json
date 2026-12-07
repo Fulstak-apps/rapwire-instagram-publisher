@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T02:48:38.474Z",
+  "checked_at": "2026-12-07T02:49:51.199Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -8,7 +8,7 @@
     "available": true,
     "error": null
   },
-  "instagram_cooldown_until": null,
+  "instagram_cooldown_until": "2026-09-02T05:15:00Z",
   "instagram_publishing_quota": {
     "checked_at": "2026-12-07T02:48:28.561Z",
     "usage": 12,
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,16 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-07T02:57:48.777Z",
-  "publications": [
-    {
-      "file": "2447-mexican-rap-superstar-peysoh-was-reportedly-arrested-early-this-.json",
-      "id": "2447-mexican-rap-superstar-peysoh-was-reportedly-arrested-early-this-",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "17914161048668499",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

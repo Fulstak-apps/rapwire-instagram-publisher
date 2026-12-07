@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T17:14:48.077Z",
+  "checked_at": "2026-12-07T17:19:58.687Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-07T17:04:44.583Z",
+    "checked_at": "2026-12-07T17:19:49.274Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-07T17:19:44.583Z",
+    "next_check_at": "2026-12-07T17:34:49.274Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-07T17:09:38.509Z",
-    "usage": 12,
+    "usage": 13,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-07T17:24:38.509Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-07T17:13:48.078Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-07T18:49:58.158Z",
+  "publications": [
+    {
+      "file": "2454-kaicenat-might-be-getting-ready-to-make-one-of-his-biggest-annou.json",
+      "id": "2454-kaicenat-might-be-getting-ready-to-make-one-of-his-biggest-annou",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18241048195322073"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

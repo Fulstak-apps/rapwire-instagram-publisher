@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T06:10:35.777Z",
+  "checked_at": "2026-12-07T06:15:46.306Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-07T06:10:34.923Z",
-    "usage": 10,
+    "usage": 11,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-07T06:25:34.923Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-07T06:09:49.051Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-07T07:45:45.795Z",
+  "publications": [
+    {
+      "file": "2450-you-ll-be-able-to-watch-j-cole-s-biggest-concert-ever-from-the-c.json",
+      "id": "2450-you-ll-be-able-to-watch-j-cole-s-biggest-concert-ever-from-the-c",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "17877478869639879"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

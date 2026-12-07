@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T15:23:36.853Z",
+  "checked_at": "2026-12-07T15:28:46.403Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-07T15:23:35.593Z",
-    "usage": 10,
+    "checked_at": "2026-12-07T15:28:37.414Z",
+    "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-07T15:38:35.593Z",
+    "next_check_at": "2026-12-07T15:43:37.414Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,10 +26,10 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 10,
-    "platform_quota_usage": 10,
-    "instagram_remaining": 2,
-    "reserved_story_slots": 1,
+    "instagram_usage": 11,
+    "platform_quota_usage": 11,
+    "instagram_remaining": 1,
+    "reserved_story_slots": 0,
     "next_feed_eligible_at": "2026-12-07T10:05:11.821Z",
     "next_budget_eligible_at": null,
     "feed_allowed": true,
@@ -55,7 +55,15 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-07T15:31:21.429Z",
-  "publications": [],
+  "publications": [
+    {
+      "file": "2451-2-different-vibes-2-great-songs-had-to-pick-between-his-own-trac.json",
+      "id": "2451-2-different-vibes-2-great-songs-had-to-pick-between-his-own-trac",
+      "platform": "instagram_story",
+      "status": "published",
+      "media_id": "17899715982615599"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

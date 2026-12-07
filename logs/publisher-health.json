@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T04:09:25.153Z",
+  "checked_at": "2026-12-07T04:14:36.201Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-07T04:09:23.547Z",
+    "checked_at": "2026-12-07T04:14:26.969Z",
     "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-07T04:24:23.547Z",
+    "next_check_at": "2026-12-07T04:29:26.969Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -29,7 +29,7 @@
     "instagram_usage": 11,
     "platform_quota_usage": 11,
     "instagram_remaining": 1,
-    "reserved_story_slots": 1,
+    "reserved_story_slots": 0,
     "next_feed_eligible_at": "2026-12-07T04:18:37.953Z",
     "next_budget_eligible_at": null,
     "feed_allowed": false,
@@ -55,7 +55,15 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-07T04:33:46.827Z",
-  "publications": [],
+  "publications": [
+    {
+      "file": "2447-mexican-rap-superstar-peysoh-was-reportedly-arrested-early-this-.json",
+      "id": "2447-mexican-rap-superstar-peysoh-was-reportedly-arrested-early-this-",
+      "platform": "instagram_story",
+      "status": "published",
+      "media_id": "18136470422504055"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T02:58:34.524Z",
+  "checked_at": "2026-12-07T03:03:47.375Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-07T02:48:28.561Z",
+    "checked_at": "2026-12-07T03:03:38.858Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-07T03:03:28.561Z",
+    "next_check_at": "2026-12-07T03:18:38.859Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-07T02:48:27.585Z",
-    "usage": 10,
+    "checked_at": "2026-12-07T03:03:39.318Z",
+    "usage": 11,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-07T03:03:27.585Z",
+    "next_check_at": "2026-12-07T03:18:39.318Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-07T02:57:48.777Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-07T04:33:46.827Z",
+  "publications": [
+    {
+      "file": "2448-tyga-really-turned-into-a-gta-character-tyga-just-brought-grand-.json",
+      "id": "2448-tyga-really-turned-into-a-gta-character-tyga-just-brought-grand-",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "17909354730354804"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

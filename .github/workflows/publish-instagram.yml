@@ -126,6 +126,26 @@ jobs:
           RAPWIRE_SKIP_PACING_GUARD: "1"
         run: node scripts/publish-instagram.mjs
 
+      # Meta creates video containers asynchronously. GitHub's scheduled
+      # workflows can be delayed or skipped, so relying on the next cron tick
+      # can leave a finished container stranded for hours. Give the container
+      # its normal processing window, then resume it in this same job. The
+      # publisher's persisted IDs and cadence guard make this a no-op when the
+      # first pass already completed delivery.
+      - name: Resume Meta containers after processing
+        env:
+          RAPWIRE_BRAND: "24/7"
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          PUBLISH_INSTAGRAM_STORIES: "true"
+          MAX_FEED_POSTS_PER_RUN: "1"
+          RAPWIRE_SKIP_PACING_GUARD: "1"
+        run: |
+          sleep 125
+          node scripts/publish-instagram.mjs
+
       - name: Remove confirmed published media from repository
         if: ${{ always() }}
         run: python scripts/cleanup-published-media.py

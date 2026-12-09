@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T00:48:47.370Z",
+  "checked_at": "2026-12-09T05:04:46.452Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-09T00:48:32.168Z",
-    "usage": 2,
+    "checked_at": "2026-12-09T05:04:29.720Z",
+    "usage": 3,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-09T01:03:32.168Z",
+    "next_check_at": "2026-12-09T05:19:29.720Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,13 +26,13 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 2,
-    "platform_quota_usage": 2,
-    "instagram_remaining": 10,
-    "reserved_story_slots": 0,
-    "next_feed_eligible_at": "2026-12-08T18:48:21.389Z",
+    "instagram_usage": 3,
+    "platform_quota_usage": 3,
+    "instagram_remaining": 9,
+    "reserved_story_slots": 1,
+    "next_feed_eligible_at": "2026-12-09T06:34:45.785Z",
     "next_budget_eligible_at": null,
-    "feed_allowed": true,
+    "feed_allowed": false,
     "story_allowed": true
   },
   "instagram_steps": 1,
@@ -45,30 +45,31 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-09T00:46:11.613Z",
-    "usage": 2,
+    "checked_at": "2026-12-09T05:02:08.251Z",
+    "usage": 3,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-09T01:01:11.613Z",
+    "next_check_at": "2026-12-09T05:17:08.251Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-09T02:18:29.332Z",
+  "threads_next_eligible_at": "2026-12-09T06:34:27.738Z",
   "publications": [
     {
-      "file": "2488-ye-dropping-new-out-of-my-mind-visualizer-tomorrow-greenscreen.json",
-      "id": "2488-ye-dropping-new-out-of-my-mind-visualizer-tomorrow-greenscreen",
+      "file": "2496-prayers-for-his-opponent-this-man-went-off-the-deep-end-6.json",
+      "id": "2496-prayers-for-his-opponent-this-man-went-off-the-deep-end-6",
       "platform": "threads",
       "status": "published",
-      "media_id": "18406379062207550"
+      "media_id": "18159077878532762"
     },
     {
-      "file": "2469-lom-rudy-is-switching-things-up-with-his-new-country-album-hoodb.json",
-      "id": "2469-lom-rudy-is-switching-things-up-with-his-new-country-album-hoodb",
-      "platform": "instagram_story",
+      "file": "2496-prayers-for-his-opponent-this-man-went-off-the-deep-end-6.json",
+      "id": "2496-prayers-for-his-opponent-this-man-went-off-the-deep-end-6",
+      "platform": "instagram",
       "status": "published",
-      "media_id": "18290498239289259"
+      "media_id": "17979281568191477",
+      "content_type": "video"
     }
   ],
   "failures": [],

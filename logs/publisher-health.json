@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T05:04:46.452Z",
+  "checked_at": "2026-12-09T05:07:38.329Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-09T05:04:29.720Z",
+    "checked_at": "2026-12-09T05:07:37.187Z",
     "usage": 3,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-09T05:19:29.720Z",
+    "next_check_at": "2026-12-09T05:22:37.187Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": true
   },
   "instagram_steps": 1,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,23 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-09T06:34:27.738Z",
-  "publications": [
-    {
-      "file": "2496-prayers-for-his-opponent-this-man-went-off-the-deep-end-6.json",
-      "id": "2496-prayers-for-his-opponent-this-man-went-off-the-deep-end-6",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18159077878532762"
-    },
-    {
-      "file": "2496-prayers-for-his-opponent-this-man-went-off-the-deep-end-6.json",
-      "id": "2496-prayers-for-his-opponent-this-man-went-off-the-deep-end-6",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "17979281568191477",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -48,7 +48,21 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          active=$(timeout 45s gh run list --repo "$GITHUB_REPOSITORY" --workflow publish-instagram.yml --limit 20 --json status --jq '[.[] | select(.status == "in_progress" or .status == "queued" or .status == "pending" or .status == "waiting")] | length')
+          # A GitHub-side queued run can become an orphan: it has neither a
+          # runner nor a cancellable state, but would otherwise suppress every
+          # watchdog recovery forever. Only a live run or one queued within
+          # the last 20 minutes is allowed to block this redispatch.
+          active=$(timeout 45s gh run list --repo "$GITHUB_REPOSITORY" --workflow publish-instagram.yml --limit 40 --json status,createdAt | node -e '
+            let input = "";
+            process.stdin.on("data", chunk => input += chunk);
+            process.stdin.on("end", () => {
+              const recent = Date.now() - 20 * 60 * 1000;
+              const runs = JSON.parse(input);
+              const live = runs.filter(run => run.status === "in_progress" ||
+                ((run.status === "queued" || run.status === "pending" || run.status === "waiting") && Date.parse(run.createdAt) >= recent));
+              process.stdout.write(String(live.length));
+            });
+          ')
           if [ "$active" != "0" ]; then
             echo "Publisher already has an active run; watchdog will check again next cycle."
             exit 0

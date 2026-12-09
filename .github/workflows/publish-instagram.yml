@@ -21,7 +21,10 @@ permissions:
   actions: read
 
 concurrency:
-  group: rapwire-instagram-publisher
+  # v2 deliberately breaks free from a GitHub-side orphaned queued run in the
+  # old group.  That run cannot be cancelled through the Actions API and was
+  # preventing every recovery dispatch from ever receiving a runner.
+  group: rapwire-instagram-publisher-v2
   # Never cancel a run after Meta has accepted a container. Cancellation in
   # the handoff between media_publish and the state-save step can leave a real
   # Instagram/Threads post with no durable media ID, forcing the next run into

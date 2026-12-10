@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T18:02:04.549Z",
+  "checked_at": "2026-12-10T03:46:24.987Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-09T18:01:56.054Z",
+    "checked_at": "2026-12-10T03:46:11.443Z",
     "usage": 5,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-09T18:16:56.055Z",
+    "next_check_at": "2026-12-10T04:01:11.443Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -29,14 +29,14 @@
     "instagram_usage": 5,
     "platform_quota_usage": 5,
     "instagram_remaining": 7,
-    "reserved_story_slots": 0,
-    "next_feed_eligible_at": "2026-12-09T18:30:16.262Z",
+    "reserved_story_slots": 1,
+    "next_feed_eligible_at": "2026-12-10T05:16:24.343Z",
     "next_budget_eligible_at": null,
     "feed_allowed": false,
     "story_allowed": true
   },
   "instagram_steps": 1,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,23 +45,31 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-09T17:59:47.677Z",
+    "checked_at": "2026-12-10T03:43:51.676Z",
     "usage": 4,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-09T18:14:47.677Z",
+    "next_check_at": "2026-12-10T03:58:51.676Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-09T18:30:03.122Z",
+  "threads_next_eligible_at": "2026-12-10T05:16:09.765Z",
   "publications": [
     {
-      "file": "2501-don-toliver-performed-nitrous-live-for-the-first-time-last-night.json",
-      "id": "2501-don-toliver-performed-nitrous-live-for-the-first-time-last-night",
-      "platform": "instagram_story",
+      "file": "2504-sauce-walka-baby-mama-does-a-story-time-about-dating-him-and-say.json",
+      "id": "2504-sauce-walka-baby-mama-does-a-story-time-about-dating-him-and-say",
+      "platform": "threads",
       "status": "published",
-      "media_id": "18164263738512758"
+      "media_id": "18342698053276785"
+    },
+    {
+      "file": "2504-sauce-walka-baby-mama-does-a-story-time-about-dating-him-and-say.json",
+      "id": "2504-sauce-walka-baby-mama-does-a-story-time-about-dating-him-and-say",
+      "platform": "instagram",
+      "status": "published",
+      "media_id": "18089733230330154",
+      "content_type": "video"
     }
   ],
   "failures": [],

@@ -1,6 +1,6 @@
 {
   "batch_id": "rapwire-carousel-2026-12-10-1400",
-  "status": "ready",
+  "status": "paused",
   "publish_attempts": 0,
   "workflow_dispatched": false,
   "retry_safe": true,
@@ -9,5 +9,6 @@
   "threads_media_id": null,
   "threads_permalink": null,
   "last_publish_attempt": null,
-  "note": "Local QA complete; awaiting runtime staging and existing publisher workflow dispatch."
+  "note": "Local QA complete; awaiting runtime staging and existing publisher workflow dispatch.",
+  "stale_reason": "Unparseable source publication date; held to prevent stale news from publishing."
 }

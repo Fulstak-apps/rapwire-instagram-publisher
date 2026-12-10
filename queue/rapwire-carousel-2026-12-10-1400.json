@@ -1,7 +1,7 @@
 {
   "id": "rapwire-carousel-2026-12-10-1400",
   "type": "original_editorial_carousel",
-  "status": "ready",
+  "status": "paused",
   "date": "2026-12-10",
   "timezone": "America/Los_Angeles",
   "scheduled_local_time": "2026-12-10 14:00:00 America/Los_Angeles",
@@ -17,13 +17,58 @@
   "caption_ends_only_with_rapwire247": true,
   "caption_has_no_ai_word": true,
   "slide_editorial_copy": [
-    {"slide": 1, "headline": "50 CENT: RAP LOST THE STARS", "deck": "On New Heights, 50 Cent said hip-hop still has hits but lacks new artists who build lasting star power.", "text_on_art": true, "top_banner": false, "headline_font_size_px": 112, "deck_font_size_px": 44},
-    {"slide": 2, "headline": "POST MALONE JOINS FORTNITE", "deck": "The Icon Series lands Dec. 10 with Post Malone and Young Stoney, seven Jam Tracks and an Icon Cup.", "text_on_art": true, "top_banner": false, "headline_font_size_px": 112, "deck_font_size_px": 44},
-    {"slide": 3, "headline": "JUICE WRLD GOES DIAMOND", "deck": "“All Girls Are The Same” reached 11 million U.S. units on Dec. 8, giving Juice WRLD a second diamond single.", "text_on_art": true, "top_banner": false, "headline_font_size_px": 112, "deck_font_size_px": 44},
-    {"slide": 4, "headline": "BAD BUNNY IS TIME’S ICON", "deck": "TIME named Benito Martínez Ocasio its 2026 Icon of the Year after a stadium run and Super Bowl show.", "text_on_art": true, "top_banner": false, "headline_font_size_px": 112, "deck_font_size_px": 44},
-    {"slide": 5, "headline": "GTA VI PATCH FIXES PROGRESS", "deck": "Rockstar’s Dec. 8 update targets autosaves and blockers in Fully Catered, Power Play and The Cartel Heist.", "text_on_art": true, "top_banner": false, "headline_font_size_px": 112, "deck_font_size_px": 44}
+    {
+      "slide": 1,
+      "headline": "50 CENT: RAP LOST THE STARS",
+      "deck": "On New Heights, 50 Cent said hip-hop still has hits but lacks new artists who build lasting star power.",
+      "text_on_art": true,
+      "top_banner": false,
+      "headline_font_size_px": 112,
+      "deck_font_size_px": 44
+    },
+    {
+      "slide": 2,
+      "headline": "POST MALONE JOINS FORTNITE",
+      "deck": "The Icon Series lands Dec. 10 with Post Malone and Young Stoney, seven Jam Tracks and an Icon Cup.",
+      "text_on_art": true,
+      "top_banner": false,
+      "headline_font_size_px": 112,
+      "deck_font_size_px": 44
+    },
+    {
+      "slide": 3,
+      "headline": "JUICE WRLD GOES DIAMOND",
+      "deck": "“All Girls Are The Same” reached 11 million U.S. units on Dec. 8, giving Juice WRLD a second diamond single.",
+      "text_on_art": true,
+      "top_banner": false,
+      "headline_font_size_px": 112,
+      "deck_font_size_px": 44
+    },
+    {
+      "slide": 4,
+      "headline": "BAD BUNNY IS TIME’S ICON",
+      "deck": "TIME named Benito Martínez Ocasio its 2026 Icon of the Year after a stadium run and Super Bowl show.",
+      "text_on_art": true,
+      "top_banner": false,
+      "headline_font_size_px": 112,
+      "deck_font_size_px": 44
+    },
+    {
+      "slide": 5,
+      "headline": "GTA VI PATCH FIXES PROGRESS",
+      "deck": "Rockstar’s Dec. 8 update targets autosaves and blockers in Fully Catered, Power Play and The Cartel Heist.",
+      "text_on_art": true,
+      "top_banner": false,
+      "headline_font_size_px": 112,
+      "deck_font_size_px": 44
+    }
   ],
-  "brand_logo": {"asset": "assets/rapwire247-logo.png", "position": "bottom-left", "transparent_background": true, "backing_shape": "none"},
+  "brand_logo": {
+    "asset": "assets/rapwire247-logo.png",
+    "position": "bottom-left",
+    "transparent_background": true,
+    "backing_shape": "none"
+  },
   "carousel_visual_contract": "rapwire-editorial-carousel-v1",
   "carousel_visual_qc": true,
   "slides": [
@@ -51,7 +96,12 @@
   ],
   "visual_asset_source_urls": [],
   "verification_source_count": 10,
-  "news_verification": {"status": "verified", "checked_at": "2026-12-10T22:00:00Z", "source_count": 10, "note": "Each story was cross-checked against at least two current reputable or primary sources and compared against the automation memory."},
+  "news_verification": {
+    "status": "verified",
+    "checked_at": "2026-12-10T22:00:00Z",
+    "source_count": 10,
+    "note": "Each story was cross-checked against at least two current reputable or primary sources and compared against the automation memory."
+  },
   "facts_verified": true,
   "content_claim_checked": true,
   "editorial_substance_checked": true,
@@ -91,5 +141,6 @@
   "publish_blocked": null,
   "retry_safe": true,
   "layout_template": "rapwire-unified-v3",
-  "rendered_body_text": "RapWire’s Dec. 10 afternoon carousel tracks 50 Cent’s star-power diagnosis, Post Malone’s Fortnite Icon Series launch, Juice WRLD’s second diamond single, Bad Bunny’s TIME honor and Rockstar’s GTA VI progression patch. Every slide pairs current two-source verification with original late-1980s editorial-comic art, a visible actual subject, readable headline/deck layers and the official transparent RapWire mark."
+  "rendered_body_text": "RapWire’s Dec. 10 afternoon carousel tracks 50 Cent’s star-power diagnosis, Post Malone’s Fortnite Icon Series launch, Juice WRLD’s second diamond single, Bad Bunny’s TIME honor and Rockstar’s GTA VI progression patch. Every slide pairs current two-source verification with original late-1980s editorial-comic art, a visible actual subject, readable headline/deck layers and the official transparent RapWire mark.",
+  "pause_reason": "Visual blocked: RapWire requires source-grounded AI art or an approved credited real-photo fallback, plus a complete readable 2-10 slide carousel"
 }

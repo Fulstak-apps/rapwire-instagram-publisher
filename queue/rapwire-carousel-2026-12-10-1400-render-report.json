@@ -1,0 +1,27 @@
+{
+  "batch_id": "rapwire-carousel-2026-12-10-1400",
+  "rendered_at": "2026-12-10T22:00:00Z",
+  "canvas": "1080x1350",
+  "slides": [
+    {"slide": 1, "file": "slide-1-50-cent-lost-the-stars.png", "headline_font_size_px": 112, "deck_font_size_px": 44, "headroom_px": 180, "visual_qc": "pass"},
+    {"slide": 2, "file": "slide-2-post-malone-fortnite.png", "headline_font_size_px": 112, "deck_font_size_px": 44, "headroom_px": 180, "visual_qc": "pass"},
+    {"slide": 3, "file": "slide-3-juice-wrld-diamond.png", "headline_font_size_px": 112, "deck_font_size_px": 44, "headroom_px": 180, "visual_qc": "pass"},
+    {"slide": 4, "file": "slide-4-bad-bunny-time-icon.png", "headline_font_size_px": 112, "deck_font_size_px": 44, "headroom_px": 180, "visual_qc": "pass"},
+    {"slide": 5, "file": "slide-5-gta-vi-patch.png", "headline_font_size_px": 112, "deck_font_size_px": 44, "headroom_px": 180, "visual_qc": "pass"}
+  ],
+  "checks": {
+    "full_resolution_inspected": true,
+    "headline_and_deck_present": true,
+    "no_opaque_top_banner": true,
+    "no_logo_backing_shape": true,
+    "official_logo_asset": "assets/rapwire247-logo.png",
+    "logo_position": "bottom-left",
+    "subjects_visible_and_recognizable": true,
+    "faces_hands_and_scene_details_unobstructed": true,
+    "caption_exactly_five_numbered_paragraphs": true,
+    "caption_ends_only_with_rapwire247": true,
+    "caption_has_no_ai_word": true,
+    "source_manifest_two_sources_per_story": true
+  },
+  "summary": "All five 1080x1350 slides passed full-resolution visual and factual QA with 112px headlines, 44px decks, original subject-led comic art, no top banner, unobstructed subjects and the official transparent bottom-left logo."
+}

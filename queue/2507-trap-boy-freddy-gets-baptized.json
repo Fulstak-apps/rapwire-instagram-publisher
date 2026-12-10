@@ -1,6 +1,6 @@
 {
   "id": "2507-trap-boy-freddy-gets-baptized",
-  "status": "ready",
+  "status": "paused",
   "publish_priority": 50,
   "date": "2026-12-08",
   "timezone": "America/Detroit",
@@ -42,5 +42,6 @@
   "source_caption_text": "Trap boy Freddy gets baptized",
   "caption_checked_at": "2026-12-08T04:38:41.985Z",
   "media_capture_evidence": "unique-complete-stream-duration-dimensions-v1",
-  "source_video_duration": 36.53333333333333
+  "source_video_duration": 36.53333333333333,
+  "stale_reason": "Unparseable source publication date; held to prevent stale news from publishing."
 }

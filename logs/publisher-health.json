@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T16:38:53.595Z",
+  "checked_at": "2026-12-10T16:48:48.153Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-10T16:38:33.169Z",
+    "checked_at": "2026-12-10T16:48:47.013Z",
     "usage": 4,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-10T16:53:33.169Z",
+    "next_check_at": "2026-12-10T17:03:47.013Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": true
   },
   "instagram_steps": 1,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,23 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-10T18:08:53.359Z",
-  "publications": [
-    {
-      "file": "2512-there-s-nothing-but-love-between-de-la-soul-and-odd-future-on-so.json",
-      "id": "2512-there-s-nothing-but-love-between-de-la-soul-and-odd-future-on-so",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18117385088167475",
-      "content_type": "video"
-    },
-    {
-      "file": "2513-9-years-ago-today-toronto-rapper-pressa-released-his-music-video.json",
-      "id": "2513-9-years-ago-today-toronto-rapper-pressa-released-his-music-video",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18137035679477798"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -150,9 +150,13 @@
   "threads_text": "Drake, Post Malone, TIDAL, GTA VI and Bad Bunny in one current RapWire carousel.\n\n@Rapwire247",
   "threads_story_note": "Carousel copy mirrors the public caption; retry-safe until both platform IDs and permalinks are recorded.",
   "threads_story_status": "pending",
-  "last_publish_attempt": null,
-  "publish_attempts": 0,
-  "publish_blocked": null,
+  "last_publish_attempt": "2026-12-10T16:46:38.448Z",
+  "publish_attempts": 1,
+  "publish_blocked": "Instagram feed cadence hold: slots=0 and feed_allowed=false; next_feed_eligible_at=2026-12-10T18:08:46.332Z; workflow=48596847279; confirmed_publications=0.",
+  "publish_retry_at": "2026-12-10T18:08:46.332Z",
+  "publisher_workflow_id": "48596847279",
+  "instagram_publish_status": "deferred_cadence",
+  "threads_publish_status": "deferred_cadence",
   "retry_safe": true,
   "layout_template": "rapwire-unified-v3"
 }

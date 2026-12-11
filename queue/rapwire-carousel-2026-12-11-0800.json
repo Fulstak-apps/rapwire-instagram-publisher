@@ -1,7 +1,7 @@
 {
   "id": "rapwire-carousel-2026-12-11-0800",
   "type": "original_editorial_carousel",
-  "status": "ready",
+  "status": "paused",
   "date": "2026-12-11",
   "timezone": "America/Los_Angeles",
   "scheduled_local_time": "2026-12-11 08:00:00 America/Los_Angeles",
@@ -17,13 +17,58 @@
   "caption_ends_only_with_rapwire247": true,
   "caption_has_no_ai_word": true,
   "slide_editorial_copy": [
-    {"slide": 1, "headline": "GTA VI WINS EIGHT AT THE GAME AWARDS", "deck": "Rockstar’s GTA VI won Game of the Year and seven more trophies, turning its record launch into the night’s defining sweep.", "text_on_art": true, "top_banner": false, "headline_font_size_px": 112, "deck_font_size_px": 42},
-    {"slide": 2, "headline": "JUSTICE DROPS THE GTA VI SCORE", "deck": "Justice’s 30-track GTA VI Original Score arrived Dec. 11 on streaming, CD and vinyl—making the game’s reactive music a standalone release.", "text_on_art": true, "top_banner": false, "headline_font_size_px": 112, "deck_font_size_px": 42},
-    {"slide": 3, "headline": "BAD BUNNY IS TIME’S 2026 ICON", "deck": "TIME named Benito Antonio Martínez Ocasio its 2026 Icon after his Super Bowl halftime show and record-setting global run.", "text_on_art": true, "top_banner": false, "headline_font_size_px": 112, "deck_font_size_px": 42},
-    {"slide": 4, "headline": "LIL WAYNE + KASKADE HEADLINE PHOENIX", "deck": "Lil Wayne and Kaskade will headline Phoenix’s Feb. 19–20, 2027 NBA All-Star Music Festival at Hance Park.", "text_on_art": true, "top_banner": false, "headline_font_size_px": 112, "deck_font_size_px": 42},
-    {"slide": 5, "headline": "OSAMASON HITS SONIC 4", "deck": "OsamaSon released “Too Fast 4 You!” for the Sonic 4 soundtrack, carrying his rage-rap sound into a major film franchise.", "text_on_art": true, "top_banner": false, "headline_font_size_px": 112, "deck_font_size_px": 42}
+    {
+      "slide": 1,
+      "headline": "GTA VI WINS EIGHT AT THE GAME AWARDS",
+      "deck": "Rockstar’s GTA VI won Game of the Year and seven more trophies, turning its record launch into the night’s defining sweep.",
+      "text_on_art": true,
+      "top_banner": false,
+      "headline_font_size_px": 112,
+      "deck_font_size_px": 42
+    },
+    {
+      "slide": 2,
+      "headline": "JUSTICE DROPS THE GTA VI SCORE",
+      "deck": "Justice’s 30-track GTA VI Original Score arrived Dec. 11 on streaming, CD and vinyl—making the game’s reactive music a standalone release.",
+      "text_on_art": true,
+      "top_banner": false,
+      "headline_font_size_px": 112,
+      "deck_font_size_px": 42
+    },
+    {
+      "slide": 3,
+      "headline": "BAD BUNNY IS TIME’S 2026 ICON",
+      "deck": "TIME named Benito Antonio Martínez Ocasio its 2026 Icon after his Super Bowl halftime show and record-setting global run.",
+      "text_on_art": true,
+      "top_banner": false,
+      "headline_font_size_px": 112,
+      "deck_font_size_px": 42
+    },
+    {
+      "slide": 4,
+      "headline": "LIL WAYNE + KASKADE HEADLINE PHOENIX",
+      "deck": "Lil Wayne and Kaskade will headline Phoenix’s Feb. 19–20, 2027 NBA All-Star Music Festival at Hance Park.",
+      "text_on_art": true,
+      "top_banner": false,
+      "headline_font_size_px": 112,
+      "deck_font_size_px": 42
+    },
+    {
+      "slide": 5,
+      "headline": "OSAMASON HITS SONIC 4",
+      "deck": "OsamaSon released “Too Fast 4 You!” for the Sonic 4 soundtrack, carrying his rage-rap sound into a major film franchise.",
+      "text_on_art": true,
+      "top_banner": false,
+      "headline_font_size_px": 112,
+      "deck_font_size_px": 42
+    }
   ],
-  "brand_logo": {"asset": "assets/rapwire247-logo.png", "position": "bottom-left", "transparent_background": true, "backing_shape": "none"},
+  "brand_logo": {
+    "asset": "assets/rapwire247-logo.png",
+    "position": "bottom-left",
+    "transparent_background": true,
+    "backing_shape": "none"
+  },
   "carousel_visual_contract": "rapwire-editorial-carousel-v1",
   "carousel_visual_qc": true,
   "slides": [
@@ -51,7 +96,12 @@
   ],
   "visual_asset_source_urls": [],
   "verification_source_count": 10,
-  "news_verification": {"status": "verified", "checked_at": "2026-12-11T16:22:34Z", "source_count": 10, "note": "Each story was cross-checked against at least two current reputable or primary sources and compared against recent RapWire batches and automation memory."},
+  "news_verification": {
+    "status": "verified",
+    "checked_at": "2026-12-11T16:22:34Z",
+    "source_count": 10,
+    "note": "Each story was cross-checked against at least two current reputable or primary sources and compared against recent RapWire batches and automation memory."
+  },
   "facts_verified": true,
   "content_claim_checked": true,
   "editorial_substance_checked": true,
@@ -91,5 +141,6 @@
   "publish_blocked": null,
   "retry_safe": true,
   "layout_template": "rapwire-unified-v3",
-  "rendered_body_text": "RapWire’s Dec. 11 morning carousel covers GTA VI’s eight-award Game Awards sweep, Justice’s standalone score release, Bad Bunny’s TIME honor, the Phoenix NBA All-Star Music Festival headliners and OsamaSon’s Sonic 4 soundtrack placement."
+  "rendered_body_text": "RapWire’s Dec. 11 morning carousel covers GTA VI’s eight-award Game Awards sweep, Justice’s standalone score release, Bad Bunny’s TIME honor, the Phoenix NBA All-Star Music Festival headliners and OsamaSon’s Sonic 4 soundtrack placement.",
+  "pause_reason": "Visual blocked: RapWire requires source-grounded AI art or an approved credited real-photo fallback, plus a complete readable 2-10 slide carousel"
 }

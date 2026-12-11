@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T17:56:46.306Z",
+  "checked_at": "2026-12-11T18:02:03.317Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-11T17:54:39.286Z",
-    "usage": 10,
+    "usage": 11,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-11T18:09:39.286Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-11T17:58:50.670Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-11T19:32:02.753Z",
+  "publications": [
+    {
+      "file": "2545-ray-just-exposed-a-huge-detail-about-rakai-s-finances-and-sudden.json",
+      "id": "2545-ray-just-exposed-a-huge-detail-about-rakai-s-finances-and-sudden",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "17918800869489593"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

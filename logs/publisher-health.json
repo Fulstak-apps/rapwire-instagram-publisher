@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T00:28:50.659Z",
+  "checked_at": "2026-12-11T00:33:48.928Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-11T00:28:34.563Z",
-    "usage": 4,
+    "checked_at": "2026-12-11T00:33:47.219Z",
+    "usage": 5,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-11T00:43:34.563Z",
+    "next_check_at": "2026-12-11T00:48:47.219Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,9 +26,9 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 4,
-    "platform_quota_usage": 4,
-    "instagram_remaining": 8,
+    "instagram_usage": 5,
+    "platform_quota_usage": 5,
+    "instagram_remaining": 7,
     "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-12-11T01:58:48.699Z",
     "next_budget_eligible_at": null,
@@ -55,16 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-11T01:55:18.703Z",
-  "publications": [
-    {
-      "file": "2519-racist-shit-ain-t-ever-coo-and-it-s-interesting-how-they-paint-b.json",
-      "id": "2519-racist-shit-ain-t-ever-coo-and-it-s-interesting-how-they-paint-b",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "17983616858924922",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

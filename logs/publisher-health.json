@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T02:45:04.809Z",
+  "checked_at": "2026-12-11T02:50:01.038Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -58,11 +58,11 @@
   "publications": [],
   "failures": [
     {
-      "file": "2519-racist-shit-ain-t-ever-coo-and-it-s-interesting-how-they-paint-b.json",
-      "id": "2519-racist-shit-ain-t-ever-coo-and-it-s-interesting-how-they-paint-b",
+      "file": "2518-boosie-accuses-fredo-bang-of-getting-a-loan-from-yb.json",
+      "id": "2518-boosie-accuses-fredo-bang-of-getting-a-loan-from-yb",
       "platform": "instagram_story",
       "status": "failed",
-      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"A0toniQkvteNAql4lIEcJsC\"}}"
+      "error": "instagram_story: ERROR; media refresh required after 3 failed containers"
     }
   ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."

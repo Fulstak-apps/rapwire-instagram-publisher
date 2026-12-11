@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T01:29:18.327Z",
+  "checked_at": "2026-12-11T01:34:20.427Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-11T01:29:12.736Z",
+    "checked_at": "2026-12-11T01:32:08.256Z",
     "usage": 5,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-11T01:44:12.736Z",
+    "next_check_at": "2026-12-11T01:47:08.256Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -29,7 +29,7 @@
     "instagram_usage": 5,
     "platform_quota_usage": 5,
     "instagram_remaining": 7,
-    "reserved_story_slots": 1,
+    "reserved_story_slots": 0,
     "next_feed_eligible_at": "2026-12-11T01:58:48.699Z",
     "next_budget_eligible_at": null,
     "feed_allowed": false,
@@ -58,11 +58,11 @@
   "publications": [],
   "failures": [
     {
-      "file": "2504-sauce-walka-baby-mama-does-a-story-time-about-dating-him-and-say.json",
-      "id": "2504-sauce-walka-baby-mama-does-a-story-time-about-dating-him-and-say",
+      "file": "2518-boosie-accuses-fredo-bang-of-getting-a-loan-from-yb.json",
+      "id": "2518-boosie-accuses-fredo-bang-of-getting-a-loan-from-yb",
       "platform": "instagram_story",
       "status": "failed",
-      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AwnSfRU7ODtBHQbQKte9RKu\"}}"
+      "error": "instagram_story: ERROR; retry after 2026-12-11T02:34:19.948Z: Error: Media upload has failed with error code 2207032"
     }
   ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."

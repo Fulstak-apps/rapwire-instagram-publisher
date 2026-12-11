@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T03:30:24.434Z",
+  "checked_at": "2026-12-11T03:35:34.608Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-11T03:30:23.536Z",
+    "checked_at": "2026-12-11T03:35:33.269Z",
     "usage": 7,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-11T03:45:23.536Z",
+    "next_check_at": "2026-12-11T03:50:33.269Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -32,11 +32,11 @@
     "reserved_story_slots": 0,
     "next_feed_eligible_at": "2026-12-11T03:34:51.100Z",
     "next_budget_eligible_at": null,
-    "feed_allowed": false,
+    "feed_allowed": true,
     "story_allowed": true
   },
-  "instagram_steps": 0,
-  "threads_steps": 1,
+  "instagram_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-11T03:28:16.596Z",
-    "usage": 7,
+    "usage": 8,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-11T03:43:16.596Z",
@@ -54,7 +54,7 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-11T03:29:39.543Z",
+  "threads_next_eligible_at": "2026-12-11T05:03:26.056Z",
   "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."

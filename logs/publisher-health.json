@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T02:04:52.185Z",
+  "checked_at": "2026-12-11T02:09:48.979Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-11T02:04:38.659Z",
-    "usage": 6,
+    "checked_at": "2026-12-11T02:09:38.323Z",
+    "usage": 7,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-11T02:19:38.659Z",
+    "next_check_at": "2026-12-11T02:24:38.323Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,10 +26,10 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 6,
-    "platform_quota_usage": 6,
-    "instagram_remaining": 6,
-    "reserved_story_slots": 1,
+    "instagram_usage": 7,
+    "platform_quota_usage": 7,
+    "instagram_remaining": 5,
+    "reserved_story_slots": 0,
     "next_feed_eligible_at": "2026-12-11T03:34:51.100Z",
     "next_budget_eligible_at": null,
     "feed_allowed": false,
@@ -45,11 +45,11 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-11T01:54:25.506Z",
+    "checked_at": "2026-12-11T02:09:37.022Z",
     "usage": 7,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-11T02:09:25.506Z",
+    "next_check_at": "2026-12-11T02:24:37.022Z",
     "reason": "Capacity available",
     "valid": true
   },
@@ -59,10 +59,9 @@
     {
       "file": "2521-vegas-sportsbooks-are-reportedly-investigating-moneyline-ab-s-ov.json",
       "id": "2521-vegas-sportsbooks-are-reportedly-investigating-moneyline-ab-s-ov",
-      "platform": "instagram",
+      "platform": "instagram_story",
       "status": "published",
-      "media_id": "18114573083237273",
-      "content_type": "video"
+      "media_id": "18162176855631711"
     }
   ],
   "failures": [],

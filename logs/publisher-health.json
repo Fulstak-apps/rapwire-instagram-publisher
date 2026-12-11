@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T01:39:19.354Z",
+  "checked_at": "2026-12-11T01:44:21.235Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -56,14 +56,6 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-11T01:55:18.703Z",
   "publications": [],
-  "failures": [
-    {
-      "file": "2504-sauce-walka-baby-mama-does-a-story-time-about-dating-him-and-say.json",
-      "id": "2504-sauce-walka-baby-mama-does-a-story-time-about-dating-him-and-say",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "instagram_story: ERROR; media refresh required after 3 failed containers"
-    }
-  ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

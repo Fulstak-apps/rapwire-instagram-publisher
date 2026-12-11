@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T00:43:42.052Z",
+  "checked_at": "2026-12-11T00:48:38.561Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -56,6 +56,14 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-11T01:55:18.703Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2518-boosie-accuses-fredo-bang-of-getting-a-loan-from-yb.json",
+      "id": "2518-boosie-accuses-fredo-bang-of-getting-a-loan-from-yb",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "instagram_story: ERROR; retry after 2026-12-11T01:18:38.105Z: Error: Media upload has failed with error code 2207032"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

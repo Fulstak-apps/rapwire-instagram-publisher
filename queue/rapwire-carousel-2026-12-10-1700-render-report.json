@@ -1,0 +1,115 @@
+{
+  "carousel_id": "rapwire-carousel-2026-12-10-1700",
+  "checked_at": "2026-12-11T01:23:09.068Z",
+  "status": "passed",
+  "summary": "All five 1080x1350 PNGs passed full-resolution inspection: subject-led original editorial comic backgrounds, 112px headlines, 42px decks, 180px headroom, no opaque top banner or backing panel, no face/hand coverage, and the official transparent bottom-left logo.",
+  "slides": [
+    {
+      "slide": 1,
+      "file": "slide-1-50-cent-stars.png",
+      "headline": "50 CENT: RAP LOST ITS STARS",
+      "headline_font_size_px": 112,
+      "deck_font_size_px": 42,
+      "headline_line_count": 3,
+      "deck_line_count": 7,
+      "text_top_px": 74,
+      "headroom_safe_px": 180,
+      "no_top_banner": true,
+      "logo_backing_shape": "none",
+      "logo_asset": "assets/rapwire247-logo.png",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "full_resolution_inspected": true
+    },
+    {
+      "slide": 2,
+      "file": "slide-2-juice-wrld-diamond.png",
+      "headline": "JUICE WRLD GOES DIAMOND AGAIN",
+      "headline_font_size_px": 112,
+      "deck_font_size_px": 42,
+      "headline_line_count": 3,
+      "deck_line_count": 6,
+      "text_top_px": 74,
+      "headroom_safe_px": 180,
+      "no_top_banner": true,
+      "logo_backing_shape": "none",
+      "logo_asset": "assets/rapwire247-logo.png",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "full_resolution_inspected": true
+    },
+    {
+      "slide": 3,
+      "file": "slide-3-post-malone-fortnite.png",
+      "headline": "POST MALONE HITS THE ICON SERIES",
+      "headline_font_size_px": 112,
+      "deck_font_size_px": 42,
+      "headline_line_count": 3,
+      "deck_line_count": 7,
+      "text_top_px": 74,
+      "headroom_safe_px": 180,
+      "no_top_banner": true,
+      "logo_backing_shape": "none",
+      "logo_asset": "assets/rapwire247-logo.png",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "full_resolution_inspected": true
+    },
+    {
+      "slide": 4,
+      "file": "slide-4-vevo-wind-down.png",
+      "headline": "VEVO IS WINDING DOWN",
+      "headline_font_size_px": 112,
+      "deck_font_size_px": 42,
+      "headline_line_count": 2,
+      "deck_line_count": 7,
+      "text_top_px": 74,
+      "headroom_safe_px": 180,
+      "no_top_banner": true,
+      "logo_backing_shape": "none",
+      "logo_asset": "assets/rapwire247-logo.png",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "full_resolution_inspected": true
+    },
+    {
+      "slide": 5,
+      "file": "slide-5-gta-vi-game-awards.png",
+      "headline": "GTA VI LEADS THE GAME AWARDS",
+      "headline_font_size_px": 112,
+      "deck_font_size_px": 42,
+      "headline_line_count": 3,
+      "deck_line_count": 6,
+      "text_top_px": 74,
+      "headroom_safe_px": 180,
+      "no_top_banner": true,
+      "logo_backing_shape": "none",
+      "logo_asset": "assets/rapwire247-logo.png",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "full_resolution_inspected": true
+    }
+  ],
+  "visual_qc_checks": {
+    "headline_present": true,
+    "deck_present": true,
+    "headline_min_px": 96,
+    "deck_min_px": 40,
+    "no_top_banner": true,
+    "subjects_visible": true,
+    "faces_hands_unobstructed": true,
+    "official_logo_only": true,
+    "logo_transparent_no_backing": true,
+    "generic_art_rejected": true
+  }
+}

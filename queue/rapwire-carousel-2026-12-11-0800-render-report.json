@@ -1,0 +1,26 @@
+{
+  "carousel_id": "rapwire-carousel-2026-12-11-0800",
+  "checked_at": "2026-12-11T16:22:34Z",
+  "status": "passed",
+  "summary": "All five 1080x1350 PNGs were inspected at full resolution after compositing. Every slide has a subject-led original late-1980s editorial-comic background, a 112px headline, a 42px explanatory deck, 120px-plus clear headroom, no opaque top banner or backing panel, unobstructed faces/hair/hands, and the official transparent bottom-left RapWire mark.",
+  "slides": [
+    {"slide": 1, "file": "slide-1-gta-vi-game-awards.png", "headline": "GTA VI WINS EIGHT AT THE GAME AWARDS", "headline_font_size_px": 112, "deck_font_size_px": 42, "deck_line_count": 3, "text_top_px": 56, "headroom_safe_px": 120, "no_top_banner": true, "logo_asset": "assets/rapwire247-logo.png", "logo_backing_shape": "none", "dimensions": [1080, 1350], "full_resolution_inspected": true, "subject_visible": true, "faces_hands_unobstructed": true},
+    {"slide": 2, "file": "slide-2-justice-gta-vi-score.png", "headline": "JUSTICE DROPS THE GTA VI SCORE", "headline_font_size_px": 112, "deck_font_size_px": 42, "deck_line_count": 3, "text_top_px": 56, "headroom_safe_px": 120, "no_top_banner": true, "logo_asset": "assets/rapwire247-logo.png", "logo_backing_shape": "none", "dimensions": [1080, 1350], "full_resolution_inspected": true, "subject_visible": true, "faces_hands_unobstructed": true},
+    {"slide": 3, "file": "slide-3-bad-bunny-time-icon.png", "headline": "BAD BUNNY IS TIME’S 2026 ICON", "headline_font_size_px": 112, "deck_font_size_px": 42, "deck_line_count": 4, "text_top_px": 56, "headroom_safe_px": 120, "no_top_banner": true, "logo_asset": "assets/rapwire247-logo.png", "logo_backing_shape": "none", "dimensions": [1080, 1350], "full_resolution_inspected": true, "subject_visible": true, "faces_hands_unobstructed": true},
+    {"slide": 4, "file": "slide-4-lil-wayne-kaskade-phoenix.png", "headline": "LIL WAYNE + KASKADE HEADLINE PHOENIX", "headline_font_size_px": 112, "deck_font_size_px": 42, "deck_line_count": 2, "text_top_px": 56, "headroom_safe_px": 120, "no_top_banner": true, "logo_asset": "assets/rapwire247-logo.png", "logo_backing_shape": "none", "dimensions": [1080, 1350], "full_resolution_inspected": true, "subject_visible": true, "faces_hands_unobstructed": true},
+    {"slide": 5, "file": "slide-5-osamason-sonic-4.png", "headline": "OSAMASON HITS SONIC 4", "headline_font_size_px": 112, "deck_font_size_px": 42, "deck_line_count": 5, "text_top_px": 56, "headroom_safe_px": 120, "no_top_banner": true, "logo_asset": "assets/rapwire247-logo.png", "logo_backing_shape": "none", "dimensions": [1080, 1350], "full_resolution_inspected": true, "subject_visible": true, "faces_hands_unobstructed": true}
+  ],
+  "visual_qc_checks": {
+    "headline_present": true,
+    "deck_present": true,
+    "headline_min_px": 96,
+    "deck_min_px": 40,
+    "no_top_banner": true,
+    "subjects_visible": true,
+    "faces_hair_hands_unobstructed": true,
+    "official_logo_only": true,
+    "logo_transparent_no_backing": true,
+    "generic_art_rejected": true,
+    "all_full_resolution_inspected": true
+  }
+}

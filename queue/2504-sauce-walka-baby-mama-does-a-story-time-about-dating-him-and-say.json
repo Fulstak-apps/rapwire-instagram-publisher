@@ -1,6 +1,6 @@
 {
   "id": "2504-sauce-walka-baby-mama-does-a-story-time-about-dating-him-and-say",
-  "status": "published",
+  "status": "media_refresh_required",
   "publish_priority": 50,
   "date": "2026-12-08",
   "timezone": "America/Detroit",
@@ -65,14 +65,12 @@
   "threads_story_status": "not_supported",
   "threads_story_note": "Threads API publishing supports posts, video posts, image posts, carousels, and replies; a separate Story format is not available through the current publisher.",
   "media_cleanup_status": "pending",
-  "media_cleanup_error": "ENOENT: no such file or directory, rename '/home/runner/work/rapwire-instagram-publisher/rapwire-instagram-publisher/media/2504-sauce-walka-baby-mama-does-a-story-time-about-dating-him-and-say.mp4' -> '/home/runner/.Trash/RapWire-1796952859945-2504-sauce-walka-baby-mama-does-a-story-time-about-dating-him-and-say.mp4'",
+  "media_cleanup_error": "ENOENT: no such file or directory, rename '/home/runner/work/rapwire-instagram-publisher/rapwire-instagram-publisher/media/2504-sauce-walka-baby-mama-does-a-story-time-about-dating-him-and-say.mp4' -> '/home/runner/.Trash/RapWire-1796953031635-2504-sauce-walka-baby-mama-does-a-story-time-about-dating-him-and-say.mp4'",
   "instagram_story_container_created_at": "2026-12-11T01:27:02.899Z",
   "instagram_story_status": "failed",
-  "instagram_story_container_status": "FINISHED",
-  "instagram_story_error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AwnSfRU7ODtBHQbQKte9RKu\"}}",
-  "instagram_story_retry_at": "2026-12-11T01:39:18.294Z",
-  "instagram_story_container_failures": 2,
-  "instagram_story_previous_container_id": "18122441831078478",
-  "instagram_story_container_id": "18122460800078478",
-  "instagram_story_container_checked_at": "2026-12-11T01:29:11.613Z"
+  "instagram_story_container_status": "ERROR",
+  "instagram_story_error": "instagram_story: ERROR; media refresh required after 3 failed containers",
+  "instagram_story_retry_at": "2026-12-11T07:39:18.836Z",
+  "instagram_story_container_failures": 3,
+  "instagram_story_previous_container_id": "18122460800078478"
 }

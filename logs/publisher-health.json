@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T05:01:26.275Z",
+  "checked_at": "2026-12-11T05:06:28.192Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -36,7 +36,7 @@
     "story_allowed": true
   },
   "instagram_steps": 0,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-11T04:59:19.506Z",
-    "usage": 7,
+    "usage": 8,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-11T05:14:19.506Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-11T05:03:26.056Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-11T06:36:27.601Z",
+  "publications": [
+    {
+      "file": "2530-chrisean-rock-reveals-she-s-going-on-a-date-with-shilo-sanders-t.json",
+      "id": "2530-chrisean-rock-reveals-she-s-going-on-a-date-with-shilo-sanders-t",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18035269817856818"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

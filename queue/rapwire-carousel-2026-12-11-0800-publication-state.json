@@ -3,7 +3,7 @@
   "checked_at": "2026-12-11T17:01:05Z",
   "workflow_run": "48830977409",
   "workflow_status": "success",
-  "status": "ready",
+  "status": "paused",
   "publish_attempts": 1,
   "publish_blocked": "cadence_hold",
   "retry_safe": true,
@@ -12,5 +12,6 @@
   "instagram_permalink": null,
   "threads_media_id": null,
   "threads_permalink": null,
-  "next_retry_eligible_at": "2026-12-11T22:33:57.910Z"
+  "next_retry_eligible_at": "2026-12-11T22:33:57.910Z",
+  "stale_reason": "Unparseable source publication date; held to prevent stale news from publishing."
 }

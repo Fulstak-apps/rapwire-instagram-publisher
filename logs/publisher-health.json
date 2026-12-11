@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T06:42:32.368Z",
+  "checked_at": "2026-12-11T06:47:44.526Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-11T06:35:18.974Z",
-    "usage": 10,
+    "checked_at": "2026-12-11T06:47:32.800Z",
+    "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-11T06:50:18.974Z",
+    "next_check_at": "2026-12-11T07:02:32.800Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,16 +26,16 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 10,
-    "platform_quota_usage": 10,
-    "instagram_remaining": 2,
-    "reserved_story_slots": 0,
-    "next_feed_eligible_at": "2026-12-11T06:44:35.454Z",
+    "instagram_usage": 11,
+    "platform_quota_usage": 11,
+    "instagram_remaining": 1,
+    "reserved_story_slots": 1,
+    "next_feed_eligible_at": "2026-12-11T08:17:43.980Z",
     "next_budget_eligible_at": null,
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,17 +45,26 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-11T06:30:11.504Z",
+    "checked_at": "2026-12-11T06:45:23.703Z",
     "usage": 9,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-11T06:45:11.504Z",
+    "next_check_at": "2026-12-11T07:00:23.703Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-11T08:10:25.524Z",
-  "publications": [],
+  "publications": [
+    {
+      "file": "2532-jaidyn-alexis-crashed-out-after-blueface-said-he-brought-his-new.json",
+      "id": "2532-jaidyn-alexis-crashed-out-after-blueface-said-he-brought-his-new",
+      "platform": "instagram",
+      "status": "published",
+      "media_id": "17918128140590724",
+      "content_type": "video"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

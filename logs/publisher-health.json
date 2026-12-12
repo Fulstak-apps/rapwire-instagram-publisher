@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T08:23:10.638Z",
+  "checked_at": "2026-12-12T08:28:32.523Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-12T08:15:57.946Z",
-    "usage": 10,
+    "checked_at": "2026-12-12T08:28:13.221Z",
+    "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-12T08:30:57.946Z",
+    "next_check_at": "2026-12-12T08:43:13.221Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,16 +26,16 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 10,
-    "platform_quota_usage": 10,
-    "instagram_remaining": 2,
-    "reserved_story_slots": 0,
-    "next_feed_eligible_at": "2026-12-12T08:25:34.335Z",
+    "instagram_usage": 11,
+    "platform_quota_usage": 11,
+    "instagram_remaining": 1,
+    "reserved_story_slots": 1,
+    "next_feed_eligible_at": "2026-12-12T09:58:31.002Z",
     "next_budget_eligible_at": null,
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,17 +45,26 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-12T08:10:54.376Z",
-    "usage": 13,
+    "checked_at": "2026-12-12T08:25:59.496Z",
+    "usage": 12,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-12T08:25:54.376Z",
+    "next_check_at": "2026-12-12T08:40:59.496Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-12T09:32:58.335Z",
-  "publications": [],
+  "publications": [
+    {
+      "file": "2556-a-hands-on-look-at-gaming-on-the-samsung-galaxy-z-fold-8-samsung.json",
+      "id": "2556-a-hands-on-look-at-gaming-on-the-samsung-galaxy-z-fold-8-samsung",
+      "platform": "instagram",
+      "status": "published",
+      "media_id": "18145054225618245",
+      "content_type": "video"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

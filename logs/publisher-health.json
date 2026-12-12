@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T02:24:58.499Z",
+  "checked_at": "2026-12-12T02:29:58.981Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -56,14 +56,6 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-12T03:19:55.875Z",
   "publications": [],
-  "failures": [
-    {
-      "file": "2541-i-met-up-with-otf-jam-in-jail-full-interview-on-the-way-people-w.json",
-      "id": "2541-i-met-up-with-otf-jam-in-jail-full-interview-on-the-way-people-w",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "instagram_story: ERROR; retry after 2026-12-12T03:24:58.193Z: Error: Media upload has failed with error code 2207032"
-    }
-  ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T02:15:11.305Z",
+  "checked_at": "2026-12-12T02:19:56.710Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-12T02:14:59.302Z",
+    "checked_at": "2026-12-12T02:19:55.225Z",
     "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-12T02:29:59.302Z",
+    "next_check_at": "2026-12-12T02:34:55.225Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -55,16 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-12T03:19:55.875Z",
-  "publications": [
-    {
-      "file": "2552-jam-addresses-his-decision-to-testify-against-durk-you-can-watch.json",
-      "id": "2552-jam-addresses-his-decision-to-testify-against-durk-you-can-watch",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "17959404492312793",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

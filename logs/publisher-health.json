@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T11:09:39.258Z",
+  "checked_at": "2026-12-12T11:14:43.257Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-12T10:57:21.232Z",
+    "checked_at": "2026-12-12T11:12:35.979Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-12T11:12:21.232Z",
+    "next_check_at": "2026-12-12T11:27:35.979Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-12T10:57:21.579Z",
+    "checked_at": "2026-12-12T11:12:36.351Z",
     "usage": 14,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-12T11:12:21.579Z",
+    "next_check_at": "2026-12-12T11:27:36.351Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-12T12:39:38.877Z",
-  "publications": [
-    {
-      "file": "2560-mdmotivator-reveals-that-jeff-bezos-rejected-a-tv-show-called-go.json",
-      "id": "2560-mdmotivator-reveals-that-jeff-bezos-rejected-a-tv-show-called-go",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18020960543747463"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

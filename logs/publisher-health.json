@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T08:33:24.499Z",
+  "checked_at": "2026-12-12T08:38:08.862Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,15 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-12T09:32:58.335Z",
-  "publications": [
-    {
-      "file": "2556-a-hands-on-look-at-gaming-on-the-samsung-galaxy-z-fold-8-samsung.json",
-      "id": "2556-a-hands-on-look-at-gaming-on-the-samsung-galaxy-z-fold-8-samsung",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "18103593431100121"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

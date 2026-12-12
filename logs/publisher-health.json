@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T17:18:16.026Z",
+  "checked_at": "2026-12-12T17:23:30.503Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-12T17:13:21.340Z",
-    "usage": 15,
+    "usage": 16,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-12T17:28:21.340Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-12T17:20:22.105Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-12T18:53:30.052Z",
+  "publications": [
+    {
+      "file": "2564-fawn-weaver-s-1-billion-whiskey-empire-was-a-lie-pt-3-ceddy-nash.json",
+      "id": "2564-fawn-weaver-s-1-billion-whiskey-empire-was-a-lie-pt-3-ceddy-nash",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18115685123617754"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

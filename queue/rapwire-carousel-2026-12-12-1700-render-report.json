@@ -1,0 +1,14 @@
+{
+  "carousel_id": "rapwire-carousel-2026-12-12-1700",
+  "checked_at": "2026-12-12T22:14:20Z",
+  "status": "passed",
+  "summary": "All five 1080x1350 PNGs were inspected at full resolution after compositing. Every slide has a subject-led original late-1980s editorial-comic background, a 104px headline, a 42px explanatory deck, 180px-plus clear headroom, no opaque top banner or backing panel, unobstructed faces/hair/hands, and the official transparent bottom-left RapWire mark.",
+  "slides": [
+    {"slide": 1, "file": "slide-1.png", "headline": "GOTYE SUES DOECHII", "headline_font_size_px": 104, "deck_font_size_px": 42, "deck_line_count": 9, "text_top_px": 20, "headroom_safe_px": 180, "no_top_banner": true, "logo_asset": "assets/rapwire247-logo.png", "logo_backing_shape": "none", "dimensions": [1080, 1350], "full_resolution_inspected": true, "subject_visible": true, "faces_hands_unobstructed": true},
+    {"slide": 2, "file": "slide-2.png", "headline": "TAKE CARE RETURNS TO NO. 1", "headline_font_size_px": 104, "deck_font_size_px": 42, "deck_line_count": 7, "text_top_px": 20, "headroom_safe_px": 180, "no_top_banner": true, "logo_asset": "assets/rapwire247-logo.png", "logo_backing_shape": "none", "dimensions": [1080, 1350], "full_resolution_inspected": true, "subject_visible": true, "faces_hands_unobstructed": true},
+    {"slide": 3, "file": "slide-3.png", "headline": "COLORING BOOK GETS A 10-YEAR DELUXE", "headline_font_size_px": 104, "deck_font_size_px": 42, "deck_line_count": 8, "text_top_px": 20, "headroom_safe_px": 180, "no_top_banner": true, "logo_asset": "assets/rapwire247-logo.png", "logo_backing_shape": "none", "dimensions": [1080, 1350], "full_resolution_inspected": true, "subject_visible": true, "faces_hands_unobstructed": true},
+    {"slide": 4, "file": "slide-4.png", "headline": "STONEY OPENS THE VAULT", "headline_font_size_px": 104, "deck_font_size_px": 42, "deck_line_count": 9, "text_top_px": 20, "headroom_safe_px": 180, "no_top_banner": true, "logo_asset": "assets/rapwire247-logo.png", "logo_backing_shape": "none", "dimensions": [1080, 1350], "full_resolution_inspected": true, "subject_visible": true, "faces_hands_unobstructed": true},
+    {"slide": 5, "file": "slide-5.png", "headline": "ESSENCE FEST MOVES TO ATLANTA", "headline_font_size_px": 104, "deck_font_size_px": 42, "deck_line_count": 7, "text_top_px": 20, "headroom_safe_px": 180, "no_top_banner": true, "logo_asset": "assets/rapwire247-logo.png", "logo_backing_shape": "none", "dimensions": [1080, 1350], "full_resolution_inspected": true, "subject_visible": true, "faces_hands_unobstructed": true}
+  ],
+  "visual_qc_checks": {"headline_present": true, "deck_present": true, "headline_min_px": 96, "deck_min_px": 40, "no_top_banner": true, "subjects_visible": true, "faces_hair_hands_unobstructed": true, "official_logo_only": true, "logo_transparent_no_backing": true, "generic_art_rejected": true, "all_full_resolution_inspected": true}
+}

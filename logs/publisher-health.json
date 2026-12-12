@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T04:41:20.150Z",
+  "checked_at": "2026-12-12T04:46:18.885Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-12T04:31:11.993Z",
+    "checked_at": "2026-12-12T04:46:18.530Z",
     "usage": 12,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-12T04:46:11.993Z",
+    "next_check_at": "2026-12-12T05:01:18.530Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-12T04:53:27.289Z",
   "publications": [],
-  "failures": [
-    {
-      "file": "2553-j-cole-is-bringing-the-fall-off-tour-to-your-screen-live-from-jo.json",
-      "id": "2553-j-cole-is-bringing-the-fall-off-tour-to-your-screen-live-from-jo",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AOUnXKktngXtYQpz4O2wvgp\"}}"
-    }
-  ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

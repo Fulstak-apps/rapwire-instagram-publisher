@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T02:29:58.981Z",
+  "checked_at": "2026-12-12T02:34:57.729Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -56,6 +56,14 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-12T03:19:55.875Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2552-jam-addresses-his-decision-to-testify-against-durk-you-can-watch.json",
+      "id": "2552-jam-addresses-his-decision-to-testify-against-durk-you-can-watch",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "instagram_story: ERROR; retry after 2026-12-12T03:04:57.192Z: Error: Media upload has failed with error code 2207032"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

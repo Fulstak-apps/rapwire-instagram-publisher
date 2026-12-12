@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T03:35:32.481Z",
+  "checked_at": "2026-12-12T03:40:35.013Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -56,6 +56,14 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-12T04:53:27.289Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2541-i-met-up-with-otf-jam-in-jail-full-interview-on-the-way-people-w.json",
+      "id": "2541-i-met-up-with-otf-jam-in-jail-full-interview-on-the-way-people-w",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "instagram_story: ERROR; media refresh required after 3 failed containers"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

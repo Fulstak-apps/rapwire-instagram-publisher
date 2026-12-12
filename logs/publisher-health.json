@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T05:26:48.307Z",
+  "checked_at": "2026-12-12T05:31:35.506Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,15 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-12T06:26:42.062Z",
-  "publications": [
-    {
-      "file": "2554-6ix9ine-shares-his-thoughts-on-steph-curry-s-alleged-reaction-to.json",
-      "id": "2554-6ix9ine-shares-his-thoughts-on-steph-curry-s-alleged-reaction-to",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "18081630581446169"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

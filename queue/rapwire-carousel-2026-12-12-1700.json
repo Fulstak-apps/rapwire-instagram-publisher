@@ -1,7 +1,7 @@
 {
   "id": "rapwire-carousel-2026-12-12-1700",
   "type": "original_editorial_carousel",
-  "status": "ready",
+  "status": "paused",
   "date": "2026-12-12",
   "timezone": "America/Los_Angeles",
   "scheduled_local_time": "2026-12-12 17:00:00 America/Los_Angeles",
@@ -17,13 +17,58 @@
   "caption_ends_only_with_rapwire247": true,
   "caption_has_no_ai_word": true,
   "slide_editorial_copy": [
-    {"slide": 1, "headline": "GOTYE SUES DOECHII", "deck": "Gotye’s California suit names Doechii, Capitol and UMG, alleging the “Anxiety” sample was never finalized or paid; he seeks at least $10 million.", "text_on_art": true, "top_banner": false, "headline_font_size_px": 104, "deck_font_size_px": 42},
-    {"slide": 2, "headline": "TAKE CARE RETURNS TO NO. 1", "deck": "Drake’s 2011 classic leads Billboard’s Top Rap Albums chart for the first time in 14 years after a catalog surge around his Fortnite performance.", "text_on_art": true, "top_banner": false, "headline_font_size_px": 104, "deck_font_size_px": 42},
-    {"slide": 3, "headline": "COLORING BOOK GETS A 10-YEAR DELUXE", "deck": "Chance adds acoustic versions of “Summer Friends,” “Blessings” and “Same Drugs,” expanding the landmark mixtape to 17 tracks on streaming.", "text_on_art": true, "top_banner": false, "headline_font_size_px": 104, "deck_font_size_px": 42},
-    {"slide": 4, "headline": "STONEY OPENS THE VAULT", "deck": "Post Malone’s 10th-anniversary edition adds eight previously unreleased songs to the 2016 debut, with new physical formats and a completed follow-up teased.", "text_on_art": true, "top_banner": false, "headline_font_size_px": 104, "deck_font_size_px": 42},
-    {"slide": 5, "headline": "ESSENCE FEST MOVES TO ATLANTA", "deck": "The festival will leave New Orleans for a multiyear Atlanta partnership, with the first city edition set for July 1–4, 2027.", "text_on_art": true, "top_banner": false, "headline_font_size_px": 104, "deck_font_size_px": 42}
+    {
+      "slide": 1,
+      "headline": "GOTYE SUES DOECHII",
+      "deck": "Gotye’s California suit names Doechii, Capitol and UMG, alleging the “Anxiety” sample was never finalized or paid; he seeks at least $10 million.",
+      "text_on_art": true,
+      "top_banner": false,
+      "headline_font_size_px": 104,
+      "deck_font_size_px": 42
+    },
+    {
+      "slide": 2,
+      "headline": "TAKE CARE RETURNS TO NO. 1",
+      "deck": "Drake’s 2011 classic leads Billboard’s Top Rap Albums chart for the first time in 14 years after a catalog surge around his Fortnite performance.",
+      "text_on_art": true,
+      "top_banner": false,
+      "headline_font_size_px": 104,
+      "deck_font_size_px": 42
+    },
+    {
+      "slide": 3,
+      "headline": "COLORING BOOK GETS A 10-YEAR DELUXE",
+      "deck": "Chance adds acoustic versions of “Summer Friends,” “Blessings” and “Same Drugs,” expanding the landmark mixtape to 17 tracks on streaming.",
+      "text_on_art": true,
+      "top_banner": false,
+      "headline_font_size_px": 104,
+      "deck_font_size_px": 42
+    },
+    {
+      "slide": 4,
+      "headline": "STONEY OPENS THE VAULT",
+      "deck": "Post Malone’s 10th-anniversary edition adds eight previously unreleased songs to the 2016 debut, with new physical formats and a completed follow-up teased.",
+      "text_on_art": true,
+      "top_banner": false,
+      "headline_font_size_px": 104,
+      "deck_font_size_px": 42
+    },
+    {
+      "slide": 5,
+      "headline": "ESSENCE FEST MOVES TO ATLANTA",
+      "deck": "The festival will leave New Orleans for a multiyear Atlanta partnership, with the first city edition set for July 1–4, 2027.",
+      "text_on_art": true,
+      "top_banner": false,
+      "headline_font_size_px": 104,
+      "deck_font_size_px": 42
+    }
   ],
-  "brand_logo": {"asset": "assets/rapwire247-logo.png", "position": "bottom-left", "transparent_background": true, "backing_shape": "none"},
+  "brand_logo": {
+    "asset": "assets/rapwire247-logo.png",
+    "position": "bottom-left",
+    "transparent_background": true,
+    "backing_shape": "none"
+  },
   "carousel_visual_contract": "rapwire-editorial-carousel-v1",
   "carousel_visual_qc": true,
   "slides": [
@@ -37,10 +82,30 @@
   "render_report_file": "queue/rapwire-carousel-2026-12-12-1700-render-report.json",
   "checksums_file": "queue/rapwire-carousel-2026-12-12-1700-checksums.txt",
   "render_report_summary": "All five 1080x1350 PNGs passed full-resolution inspection: subject-led original editorial comic backgrounds, 104px headlines, 42px decks, 180px-plus headroom, no opaque top banner or backing panel, no face/hair/hand coverage, and the official transparent bottom-left logo.",
-  "source_urls": ["https://apnews.com/article/395fa24a4d5232e83e2c832b00d72f0c", "https://au.variety.com/2026/music/news/gotye-sues-doechii-10-million-anxiety-copyright-dispute-43599/", "https://www.billboard.com/charts/rap-albums/", "https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5?lang=en-US", "https://kicksandgrips.com/news/drake-s-take-care-returns-to-no-1-after-fortnite-concert", "https://music.apple.com/us/album/coloring-book-10-year-anniversary-edition/6842658449", "https://www.complex.com/music/a/markelibert/chance-rapper-coloring-book-10th-anniversary-deluxe", "https://news.livenationentertainment.com/news/chance-the-rapper-announces-the-coloring-book-10-year-anniversary-tour", "https://ca.billboard.com/music/rb-hip-hop/post-malone-10th-anniversary-stoney-pack-1236402436/", "https://music.apple.com/us/album/stoney-10-year-anniversary/6834523892?uo=4", "https://www.upi.com/amp/Entertainment_News/Music/2026/12/11/post-malone-stoney-10th-anniversary/9441796998830/", "https://apnews.com/article/c06751f56ac1a8891599ecb192e6c2c7", "https://www.ajc.com/news/2026/12/essence-festival-is-moving-from-new-orleans-to-atlanta/", "https://d2dr22b2lm4tvw.cloudfront.net/ga_ajc/2026-12-11/front-page.pdf#page=1"],
+  "source_urls": [
+    "https://apnews.com/article/395fa24a4d5232e83e2c832b00d72f0c",
+    "https://au.variety.com/2026/music/news/gotye-sues-doechii-10-million-anxiety-copyright-dispute-43599/",
+    "https://www.billboard.com/charts/rap-albums/",
+    "https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5?lang=en-US",
+    "https://kicksandgrips.com/news/drake-s-take-care-returns-to-no-1-after-fortnite-concert",
+    "https://music.apple.com/us/album/coloring-book-10-year-anniversary-edition/6842658449",
+    "https://www.complex.com/music/a/markelibert/chance-rapper-coloring-book-10th-anniversary-deluxe",
+    "https://news.livenationentertainment.com/news/chance-the-rapper-announces-the-coloring-book-10-year-anniversary-tour",
+    "https://ca.billboard.com/music/rb-hip-hop/post-malone-10th-anniversary-stoney-pack-1236402436/",
+    "https://music.apple.com/us/album/stoney-10-year-anniversary/6834523892?uo=4",
+    "https://www.upi.com/amp/Entertainment_News/Music/2026/12/11/post-malone-stoney-10th-anniversary/9441796998830/",
+    "https://apnews.com/article/c06751f56ac1a8891599ecb192e6c2c7",
+    "https://www.ajc.com/news/2026/12/essence-festival-is-moving-from-new-orleans-to-atlanta/",
+    "https://d2dr22b2lm4tvw.cloudfront.net/ga_ajc/2026-12-11/front-page.pdf#page=1"
+  ],
   "visual_asset_source_urls": [],
   "verification_source_count": 14,
-  "news_verification": {"status": "verified", "checked_at": "2026-12-12T22:14:20Z", "source_count": 14, "note": "Each story was cross-checked against at least two current reputable or primary sources and compared against recent RapWire batches and automation memory."},
+  "news_verification": {
+    "status": "verified",
+    "checked_at": "2026-12-12T22:14:20Z",
+    "source_count": 14,
+    "note": "Each story was cross-checked against at least two current reputable or primary sources and compared against recent RapWire batches and automation memory."
+  },
   "facts_verified": true,
   "content_claim_checked": true,
   "editorial_substance_checked": true,
@@ -81,5 +146,6 @@
   "publish_error": null,
   "retry_safe": true,
   "layout_template": "rapwire-unified-v3",
-  "rendered_body_text": "RapWire’s Dec. 12 evening carousel covers the Doechii sample lawsuit, Drake’s Take Care chart return, Chance’s Coloring Book anniversary edition, Post Malone’s Stoney vault release and Essence Festival’s Atlanta move. Each slide uses original late-1980s editorial-comic art with readable magazine-cover hierarchy and the official transparent RapWire mark."
+  "rendered_body_text": "RapWire’s Dec. 12 evening carousel covers the Doechii sample lawsuit, Drake’s Take Care chart return, Chance’s Coloring Book anniversary edition, Post Malone’s Stoney vault release and Essence Festival’s Atlanta move. Each slide uses original late-1980s editorial-comic art with readable magazine-cover hierarchy and the official transparent RapWire mark.",
+  "pause_reason": "Visual blocked: RapWire requires source-grounded AI art or an approved credited real-photo fallback, plus a complete readable 2-10 slide carousel"
 }

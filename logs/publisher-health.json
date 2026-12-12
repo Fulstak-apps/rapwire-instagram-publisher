@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T04:51:16.700Z",
+  "checked_at": "2026-12-12T04:56:42.451Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-12T04:41:14.191Z",
+    "checked_at": "2026-12-12T04:56:37.245Z",
     "usage": 10,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-12T04:56:14.191Z",
+    "next_check_at": "2026-12-12T05:11:37.245Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": true
   },
   "instagram_steps": 0,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-12T04:46:18.530Z",
-    "usage": 12,
+    "usage": 13,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-12T05:01:18.530Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-12T04:53:27.289Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-12T06:26:42.062Z",
+  "publications": [
+    {
+      "file": "2556-a-hands-on-look-at-gaming-on-the-samsung-galaxy-z-fold-8-samsung.json",
+      "id": "2556-a-hands-on-look-at-gaming-on-the-samsung-galaxy-z-fold-8-samsung",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18123789157964085"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

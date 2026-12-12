@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T20:30:18.964Z",
+  "checked_at": "2026-12-12T20:35:13.526Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-12T20:20:08.958Z",
+    "checked_at": "2026-12-12T20:35:12.736Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-12T20:35:08.958Z",
+    "next_check_at": "2026-12-12T20:50:12.737Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-12T20:20:09.279Z",
+    "checked_at": "2026-12-12T20:35:13.137Z",
     "usage": 16,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-12T20:35:09.279Z",
+    "next_check_at": "2026-12-12T20:50:13.137Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-12T22:00:18.283Z",
-  "publications": [
-    {
-      "file": "2566-otf-jam-gave-his-life-to-a-gang-that-didn-t-love-him-but-had-no-.json",
-      "id": "2566-otf-jam-gave-his-life-to-a-gang-that-didn-t-love-him-but-had-no-",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18103522991451360"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

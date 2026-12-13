@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T18:30:52.155Z",
+  "checked_at": "2026-12-13T18:44:30.089Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-13T18:23:17.146Z",
+    "checked_at": "2026-12-13T18:42:13.421Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-13T18:38:17.146Z",
+    "next_check_at": "2026-12-13T18:57:13.421Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-13T18:30:51.789Z",
-    "usage": 13,
+    "usage": 14,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-13T18:45:51.789Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-13T18:32:46.040Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-13T20:14:29.693Z",
+  "publications": [
+    {
+      "file": "2587-cardi-b-wasn-t-prepared-for-her-daughter-s-christmas-list-cardi-.json",
+      "id": "2587-cardi-b-wasn-t-prepared-for-her-daughter-s-christmas-list-cardi-",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "17938792296142855"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

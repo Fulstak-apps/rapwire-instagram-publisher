@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T08:09:38.132Z",
+  "checked_at": "2026-12-13T08:14:50.817Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-13T07:57:35.052Z",
+    "checked_at": "2026-12-13T08:12:43.245Z",
     "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-13T08:12:35.052Z",
+    "next_check_at": "2026-12-13T08:27:43.245Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -35,8 +35,8 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 1,
-  "threads_steps": 0,
+  "instagram_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-13T07:59:46.039Z",
-    "usage": 15,
+    "checked_at": "2026-12-13T08:14:49.573Z",
+    "usage": 14,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-13T08:14:46.039Z",
+    "next_check_at": "2026-12-13T08:29:49.573Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-13T08:14:13.465Z",
   "publications": [],
-  "failures": [
-    {
-      "file": "2578-fawn-weaver-s-1-billion-whiskey-empire-was-a-lie-pt2-full-video-.json",
-      "id": "2578-fawn-weaver-s-1-billion-whiskey-empire-was-a-lie-pt2-full-video-",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "instagram_story: ERROR; media refresh required after 3 failed containers"
-    }
-  ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

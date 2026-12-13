@@ -65,9 +65,12 @@
   "threads_story_status": "not_supported",
   "threads_story_note": "Threads API publishing supports posts, video posts, image posts, carousels, and replies; a separate Story format is not available through the current publisher.",
   "media_cleanup_status": "pending",
-  "media_cleanup_error": "ENOENT: no such file or directory, rename '/home/runner/work/rapwire-instagram-publisher/rapwire-instagram-publisher/media/2566-otf-jam-gave-his-life-to-a-gang-that-didn-t-love-him-but-had-no-.mp4' -> '/home/runner/.Trash/RapWire-1797122466206-2566-otf-jam-gave-his-life-to-a-gang-that-didn-t-love-him-but-had-no-.mp4'",
+  "media_cleanup_error": "ENOENT: no such file or directory, rename '/home/runner/work/rapwire-instagram-publisher/rapwire-instagram-publisher/media/2566-otf-jam-gave-his-life-to-a-gang-that-didn-t-love-him-but-had-no-.mp4' -> '/home/runner/.Trash/RapWire-1797122770498-2566-otf-jam-gave-his-life-to-a-gang-that-didn-t-love-him-but-had-no-.mp4'",
   "instagram_story_container_id": "18122643356078478",
   "instagram_story_container_created_at": "2026-12-13T00:41:04.590Z",
-  "instagram_story_container_checked_at": "2026-12-13T00:41:04.590Z",
-  "instagram_story_status": "pending"
+  "instagram_story_container_checked_at": "2026-12-13T00:43:55.292Z",
+  "instagram_story_status": "failed",
+  "instagram_story_container_status": "FINISHED",
+  "instagram_story_error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AmOZ486Ktwiqdwp7gRMoO_k\"}}",
+  "instagram_story_retry_at": "2026-12-13T00:54:02.281Z"
 }

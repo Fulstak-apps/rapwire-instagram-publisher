@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T06:19:18.380Z",
+  "checked_at": "2026-12-13T06:24:11.611Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-13T06:07:04.206Z",
+    "checked_at": "2026-12-13T06:22:04.737Z",
     "usage": 15,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-13T06:22:04.206Z",
+    "next_check_at": "2026-12-13T06:37:04.737Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-13T06:38:40.764Z",
   "publications": [],
-  "failures": [
-    {
-      "file": "2576-judas-from-the-mind-of-bioshock-creator-ken-levine-will-official.json",
-      "id": "2576-judas-from-the-mind-of-bioshock-creator-ken-levine-will-official",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AuxJrut1yumS4WujGF4bnj-\"}}"
-    }
-  ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

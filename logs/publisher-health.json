@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T00:51:24.341Z",
+  "checked_at": "2026-12-13T00:56:12.356Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-13T00:51:13.114Z",
+    "checked_at": "2026-12-13T00:56:11.367Z",
     "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-13T01:06:13.114Z",
+    "next_check_at": "2026-12-13T01:11:11.367Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -55,16 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-13T01:59:08.337Z",
-  "publications": [
-    {
-      "file": "2568-otf-jam-said-they-were-skeptical-of-le-bebe-cuz-they-thought-he-.json",
-      "id": "2568-otf-jam-said-they-were-skeptical-of-le-bebe-cuz-they-thought-he-",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18117874739142507",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

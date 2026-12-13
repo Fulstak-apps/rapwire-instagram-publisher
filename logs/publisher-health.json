@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T06:14:06.507Z",
+  "checked_at": "2026-12-13T06:19:18.380Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-13T06:02:03.432Z",
+    "checked_at": "2026-12-13T06:19:12.386Z",
     "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-13T06:17:03.432Z",
+    "next_check_at": "2026-12-13T06:34:12.386Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -58,11 +58,11 @@
   "publications": [],
   "failures": [
     {
-      "file": "2570-j-cole-has-delivered-some-of-hip-hop-s-best-verses-but-what-is-t.json",
-      "id": "2570-j-cole-has-delivered-some-of-hip-hop-s-best-verses-but-what-is-t",
+      "file": "2576-judas-from-the-mind-of-bioshock-creator-ken-levine-will-official.json",
+      "id": "2576-judas-from-the-mind-of-bioshock-creator-ken-levine-will-official",
       "platform": "instagram_story",
       "status": "failed",
-      "error": "instagram_story: ERROR; retry after 2026-12-13T07:14:06.024Z: Error: Media upload has failed with error code 2207032"
+      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AuxJrut1yumS4WujGF4bnj-\"}}"
     }
   ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."

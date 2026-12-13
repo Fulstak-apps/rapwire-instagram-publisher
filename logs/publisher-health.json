@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T06:48:59.730Z",
+  "checked_at": "2026-12-13T06:53:57.914Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -56,6 +56,14 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-13T08:14:13.465Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2578-fawn-weaver-s-1-billion-whiskey-empire-was-a-lie-pt2-full-video-.json",
+      "id": "2578-fawn-weaver-s-1-billion-whiskey-empire-was-a-lie-pt2-full-video-",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "instagram_story: ERROR; retry after 2026-12-13T07:53:57.486Z: Error: Media upload has failed with error code 2207032"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

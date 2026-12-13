@@ -65,14 +65,14 @@
   "threads_story_status": "not_supported",
   "threads_story_note": "Threads API publishing supports posts, video posts, image posts, carousels, and replies; a separate Story format is not available through the current publisher.",
   "media_cleanup_status": "pending",
-  "media_cleanup_error": "ENOENT: no such file or directory, rename '/home/runner/work/rapwire-instagram-publisher/rapwire-instagram-publisher/media/2566-otf-jam-gave-his-life-to-a-gang-that-didn-t-love-him-but-had-no-.mp4' -> '/home/runner/.Trash/RapWire-1797139421489-2566-otf-jam-gave-his-life-to-a-gang-that-didn-t-love-him-but-had-no-.mp4'",
+  "media_cleanup_error": "ENOENT: no such file or directory, rename '/home/runner/work/rapwire-instagram-publisher/rapwire-instagram-publisher/media/2566-otf-jam-gave-his-life-to-a-gang-that-didn-t-love-him-but-had-no-.mp4' -> '/home/runner/.Trash/RapWire-1797139728779-2566-otf-jam-gave-his-life-to-a-gang-that-didn-t-love-him-but-had-no-.mp4'",
   "instagram_story_container_created_at": "2026-12-13T05:23:39.756Z",
-  "instagram_story_status": "pending",
-  "instagram_story_container_status": "ERROR",
-  "instagram_story_error": "instagram_story: ERROR; retry after 2026-12-13T04:55:47.731Z: Error: Media upload has failed with error code 2207032",
-  "instagram_story_retry_at": "2026-12-13T04:55:47.731Z",
+  "instagram_story_status": "failed",
+  "instagram_story_container_status": "FINISHED",
+  "instagram_story_error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AxCNa4oIDYcwsPU5B5-Fku4\"}}",
+  "instagram_story_retry_at": "2026-12-13T05:36:42.324Z",
   "instagram_story_container_failures": 2,
   "instagram_story_previous_container_id": "18122648006078478",
   "instagram_story_container_id": "18122658986078478",
-  "instagram_story_container_checked_at": "2026-12-13T05:23:39.756Z"
+  "instagram_story_container_checked_at": "2026-12-13T05:26:33.600Z"
 }

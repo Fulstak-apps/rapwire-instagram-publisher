@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T07:44:33.697Z",
+  "checked_at": "2026-12-13T07:49:27.524Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -56,6 +56,14 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-13T08:14:13.465Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2576-judas-from-the-mind-of-bioshock-creator-ken-levine-will-official.json",
+      "id": "2576-judas-from-the-mind-of-bioshock-creator-ken-levine-will-official",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "instagram_story: ERROR; media refresh required after 3 failed containers"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

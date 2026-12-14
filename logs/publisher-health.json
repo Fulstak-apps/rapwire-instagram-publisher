@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T04:17:36.362Z",
+  "checked_at": "2026-12-14T04:22:44.955Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -8,20 +8,20 @@
     "available": true,
     "error": null
   },
-  "instagram_cooldown_until": null,
+  "instagram_cooldown_until": "2026-09-02T05:15:00Z",
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-14T04:17:34.618Z",
+    "checked_at": "2026-12-14T04:20:33.605Z",
     "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-14T04:32:34.618Z",
+    "next_check_at": "2026-12-14T04:27:44.931Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
-    "reason": "Capacity available",
+    "reason": "Temporary quota check failure: Quota check unavailable: {\"error\":{\"message\":\"An unknown error has occurred.\",\"code\":1,\"type\":\"OAuthException\",\"fbtrace_id\":\"AT8yVzN9HtrJhYQBW-F3Wzb\"}}",
     "detected_at": "2026-09-07T20:38:47.979Z",
     "effective_total": 100,
     "observed_rejection_at_usage": 50,
     "auth_recovered_at": "2026-09-06T19:17:37.997Z",
-    "valid": true
+    "valid": false
   },
   "delivery_policy": {
     "feed_interval_minutes": 90,
@@ -49,8 +49,8 @@
     "usage": 13,
     "total": 250,
     "blocked": true,
-    "next_check_at": "2026-12-14T04:22:33.063Z",
-    "reason": "Temporary quota check failure: Threads quota unavailable: {\"error\":{\"message\":\"An unknown error has occurred.\",\"code\":1,\"type\":\"OAuthException\",\"fbtrace_id\":\"AibpTRsekfLJRw5LpmZkTrt\"}}",
+    "next_check_at": "2026-12-14T04:27:42.142Z",
+    "reason": "Temporary quota check failure: Threads quota unavailable: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AjOfYw_e1KMPTtzPlWVD4T6\"}}",
     "valid": false
   },
   "instagram_processing_interval_seconds": 120,
@@ -60,14 +60,14 @@
     {
       "platform": "threads",
       "status": "failed",
-      "error": "Threads quota unavailable: {\"error\":{\"message\":\"An unknown error has occurred.\",\"code\":1,\"type\":\"OAuthException\",\"fbtrace_id\":\"AibpTRsekfLJRw5LpmZkTrt\"}}"
+      "error": "Threads quota unavailable: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AjOfYw_e1KMPTtzPlWVD4T6\"}}"
     },
     {
-      "file": "2602-blueface-was-spotted-on-stage-at-the-ufc-335-weigh-ins-supportin.json",
-      "id": "2602-blueface-was-spotted-on-stage-at-the-ufc-335-weigh-ins-supportin",
-      "platform": "instagram",
+      "file": "2601-yachty-really-a-sniper-hollyyyyy.json",
+      "id": "2601-yachty-really-a-sniper-hollyyyyy",
+      "platform": "instagram_story",
       "status": "failed",
-      "error": "media failed: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AxKcY_5w7u2WMBZm0_C8i_i\"}}"
+      "error": "Instagram publishing quota check unavailable; retry at 2026-12-14T04:27:44.931Z"
     }
   ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."

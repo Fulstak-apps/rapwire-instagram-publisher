@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-14T04:02:26.403Z",
-  "usage": 13,
+  "checked_at": "2026-12-14T06:16:34.712Z",
+  "usage": 12,
   "total": 250,
-  "blocked": true,
-  "next_check_at": "2026-12-14T06:18:43.783Z",
-  "reason": "Temporary quota check failure: Threads quota unavailable: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"ApXiu0FNsQvDWZWGCL7_Spa\"}}",
-  "valid": false
+  "blocked": false,
+  "next_check_at": "2026-12-14T06:31:34.712Z",
+  "reason": "Capacity available",
+  "valid": true
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T04:12:38.821Z",
+  "checked_at": "2026-12-14T04:17:36.362Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-14T04:12:37.396Z",
+    "checked_at": "2026-12-14T04:17:34.618Z",
     "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-14T04:27:37.396Z",
+    "next_check_at": "2026-12-14T04:32:34.618Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -48,21 +48,26 @@
     "checked_at": "2026-12-14T04:02:26.403Z",
     "usage": 13,
     "total": 250,
-    "blocked": false,
-    "next_check_at": "2026-12-14T04:17:26.403Z",
-    "reason": "Capacity available",
-    "valid": true
+    "blocked": true,
+    "next_check_at": "2026-12-14T04:22:33.063Z",
+    "reason": "Temporary quota check failure: Threads quota unavailable: {\"error\":{\"message\":\"An unknown error has occurred.\",\"code\":1,\"type\":\"OAuthException\",\"fbtrace_id\":\"AibpTRsekfLJRw5LpmZkTrt\"}}",
+    "valid": false
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-14T04:37:00.521Z",
   "publications": [],
   "failures": [
     {
-      "file": "2601-yachty-really-a-sniper-hollyyyyy.json",
-      "id": "2601-yachty-really-a-sniper-hollyyyyy",
-      "platform": "instagram_story",
+      "platform": "threads",
       "status": "failed",
-      "error": "media failed: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"A_BBWYDVjUTth8Vpz6hlPiE\"}}"
+      "error": "Threads quota unavailable: {\"error\":{\"message\":\"An unknown error has occurred.\",\"code\":1,\"type\":\"OAuthException\",\"fbtrace_id\":\"AibpTRsekfLJRw5LpmZkTrt\"}}"
+    },
+    {
+      "file": "2602-blueface-was-spotted-on-stage-at-the-ufc-335-weigh-ins-supportin.json",
+      "id": "2602-blueface-was-spotted-on-stage-at-the-ufc-335-weigh-ins-supportin",
+      "platform": "instagram",
+      "status": "failed",
+      "error": "media failed: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AxKcY_5w7u2WMBZm0_C8i_i\"}}"
     }
   ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."

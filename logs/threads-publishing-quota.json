@@ -2,8 +2,8 @@
   "checked_at": "2026-12-14T04:02:26.403Z",
   "usage": 13,
   "total": 250,
-  "blocked": false,
-  "next_check_at": "2026-12-14T04:17:26.403Z",
-  "reason": "Capacity available",
-  "valid": true
+  "blocked": true,
+  "next_check_at": "2026-12-14T04:22:33.063Z",
+  "reason": "Temporary quota check failure: Threads quota unavailable: {\"error\":{\"message\":\"An unknown error has occurred.\",\"code\":1,\"type\":\"OAuthException\",\"fbtrace_id\":\"AibpTRsekfLJRw5LpmZkTrt\"}}",
+  "valid": false
 }

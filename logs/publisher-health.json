@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T03:07:01.081Z",
+  "checked_at": "2026-12-14T03:11:50.965Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-14T02:56:48.482Z",
+    "checked_at": "2026-12-14T03:11:50.536Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-14T03:11:48.482Z",
+    "next_check_at": "2026-12-14T03:26:50.536Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,15 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-14T04:37:00.521Z",
-  "publications": [
-    {
-      "file": "2602-blueface-was-spotted-on-stage-at-the-ufc-335-weigh-ins-supportin.json",
-      "id": "2602-blueface-was-spotted-on-stage-at-the-ufc-335-weigh-ins-supportin",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18183047911381836"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T04:22:44.955Z",
+  "checked_at": "2026-12-14T04:27:41.695Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": true,
     "story_allowed": true
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -49,8 +49,8 @@
     "usage": 13,
     "total": 250,
     "blocked": true,
-    "next_check_at": "2026-12-14T04:27:42.142Z",
-    "reason": "Temporary quota check failure: Threads quota unavailable: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AjOfYw_e1KMPTtzPlWVD4T6\"}}",
+    "next_check_at": "2026-12-14T04:32:41.307Z",
+    "reason": "Temporary quota check failure: Threads quota unavailable: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AGMLddWzOZQVYSpFexjR9g3\"}}",
     "valid": false
   },
   "instagram_processing_interval_seconds": 120,
@@ -60,14 +60,7 @@
     {
       "platform": "threads",
       "status": "failed",
-      "error": "Threads quota unavailable: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AjOfYw_e1KMPTtzPlWVD4T6\"}}"
-    },
-    {
-      "file": "2601-yachty-really-a-sniper-hollyyyyy.json",
-      "id": "2601-yachty-really-a-sniper-hollyyyyy",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "Instagram publishing quota check unavailable; retry at 2026-12-14T04:27:44.931Z"
+      "error": "Threads quota unavailable: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AGMLddWzOZQVYSpFexjR9g3\"}}"
     }
   ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T06:24:10.458Z",
+  "checked_at": "2026-12-14T06:28:56.664Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-14T06:23:54.043Z",
-    "usage": 11,
+    "checked_at": "2026-12-14T06:28:55.696Z",
+    "usage": 10,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-14T06:38:54.043Z",
+    "next_check_at": "2026-12-14T06:43:55.696Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -27,7 +27,7 @@
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
     "instagram_usage": 11,
-    "platform_quota_usage": 11,
+    "platform_quota_usage": 10,
     "instagram_remaining": 1,
     "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-12-14T07:54:06.385Z",
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-14T06:16:34.712Z",
-    "usage": 12,
+    "usage": 13,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-14T06:31:34.712Z",
@@ -54,25 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-14T04:37:00.521Z",
+  "threads_next_eligible_at": "2026-12-14T07:58:54.848Z",
   "publications": [
     {
-      "file": "2603-kodak-black-made-a-group-of-young-kids-apologize-for-knocking-on.json",
-      "id": "2603-kodak-black-made-a-group-of-young-kids-apologize-for-knocking-on",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18662322112043784",
-      "content_type": "video"
-    }
-  ],
-  "failures": [
-    {
-      "file": "2606-blueface-snapped-at-ashley-after-catching-her-trying-to-go-throu.json",
-      "id": "2606-blueface-snapped-at-ashley-after-catching-her-trying-to-go-throu",
+      "file": "2607-when-king-von-started-flexing-on-his-nephew-telling-him-how-diff.json",
+      "id": "2607-when-king-von-started-flexing-on-his-nephew-telling-him-how-diff",
       "platform": "threads",
-      "status": "failed",
-      "error": "Threads threads failed: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AZ48LQNZo5FvB21uZnfWQ76\"}}"
+      "status": "published",
+      "media_id": "18138709894675086"
     }
   ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

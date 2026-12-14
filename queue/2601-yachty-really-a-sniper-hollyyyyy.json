@@ -56,6 +56,6 @@
   "threads_story_status": "not_supported",
   "threads_story_note": "Threads API publishing supports posts, video posts, image posts, carousels, and replies; a separate Story format is not available through the current publisher.",
   "instagram_story_status": "failed",
-  "instagram_story_error": "Instagram publishing quota check unavailable; retry at 2026-12-14T04:27:44.931Z",
-  "instagram_story_retry_at": "2026-12-14T04:32:44.932Z"
+  "instagram_story_error": "media failed: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"A9DgsPCQzTU0njn3rYMkzbG\"}}",
+  "instagram_story_retry_at": "2026-12-14T06:36:41.054Z"
 }

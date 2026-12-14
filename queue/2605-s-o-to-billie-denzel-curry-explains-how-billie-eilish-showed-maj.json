@@ -35,12 +35,14 @@
   "editorial_substance_checked": true,
   "source_policy_checked": true,
   "rap_relevance_checked": true,
-  "threads_status": "pending",
+  "threads_status": "failed",
   "artist_handles": [],
   "caption_policy": "exact-source-v1",
   "caption_source_shortcode": "Dg2njY3N7Qg",
   "source_caption_text": "S/o to Billie 💪\n\nDenzel Curry explains how Billie Eilish showed major loved to him & JID after the three worked on the song “SIRENS I Z1RENZ” together. Watch the full episode of Sound Check featuring @denzelcurryph now on YouTube! LINK IN BIO 🔗",
   "caption_checked_at": "2026-12-12T15:54:06.470Z",
   "media_capture_evidence": "unique-complete-stream-duration-dimensions-v1",
-  "source_video_duration": 41.1
+  "source_video_duration": 41.1,
+  "threads_error": "Threads threads failed: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AzbJgm0l2kVewN1MaGwNQEi\"}}",
+  "threads_retry_at": "2026-12-14T06:51:42.282Z"
 }

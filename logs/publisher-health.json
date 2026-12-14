@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T09:30:50.813Z",
+  "checked_at": "2026-12-14T09:35:41.783Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,8 +35,8 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
-  "threads_steps": 0,
+  "instagram_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,24 +45,23 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-14T09:18:19.081Z",
-    "usage": 12,
+    "checked_at": "2026-12-14T09:33:26.973Z",
+    "usage": 13,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-14T09:33:19.081Z",
+    "next_check_at": "2026-12-14T09:48:26.973Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-14T09:32:54.470Z",
+  "threads_next_eligible_at": "2026-12-14T11:05:41.459Z",
   "publications": [
     {
-      "file": "2605-s-o-to-billie-denzel-curry-explains-how-billie-eilish-showed-maj.json",
-      "id": "2605-s-o-to-billie-denzel-curry-explains-how-billie-eilish-showed-maj",
-      "platform": "instagram",
+      "file": "2606-blueface-snapped-at-ashley-after-catching-her-trying-to-go-throu.json",
+      "id": "2606-blueface-snapped-at-ashley-after-catching-her-trying-to-go-throu",
+      "platform": "threads",
       "status": "published",
-      "media_id": "18081931211443972",
-      "content_type": "video"
+      "media_id": "18105626189533284"
     }
   ],
   "failures": [],

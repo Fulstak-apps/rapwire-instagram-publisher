@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T02:41:46.466Z",
+  "checked_at": "2026-12-14T02:46:38.808Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,26 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-14T02:31:28.064Z",
+    "checked_at": "2026-12-14T02:46:38.446Z",
     "usage": 13,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-14T02:46:28.064Z",
+    "next_check_at": "2026-12-14T03:01:38.446Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-14T03:04:00.778Z",
-  "publications": [
-    {
-      "file": "2601-yachty-really-a-sniper-hollyyyyy.json",
-      "id": "2601-yachty-really-a-sniper-hollyyyyy",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18256190920309460",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,6 +1,6 @@
 {
-  "reserve_count": 35,
-  "reserve_hours": 17.5,
+  "reserve_count": 31,
+  "reserve_hours": 15.5,
   "reserve_low": false,
   "queue_empty": false,
   "overdue": false,
@@ -9,16 +9,9 @@
   "processing": [],
   "blocked": false,
   "threads_pending": true,
-  "threads_video_overdue": false,
+  "threads_video_overdue": true,
   "threads_blocked": false,
   "ready": [
-    "2600-esdeekid-brought-his-global-tour-back-home-to-liverpool-after-50",
-    "2601-yachty-really-a-sniper-hollyyyyy",
-    "2602-blueface-was-spotted-on-stage-at-the-ufc-335-weigh-ins-supportin",
-    "2603-kodak-black-made-a-group-of-young-kids-apologize-for-knocking-on",
-    "2604-blueface-shuts-down-a-fan-in-the-mall-after-she-asked-him-to-sin",
-    "2605-s-o-to-billie-denzel-curry-explains-how-billie-eilish-showed-maj",
-    "2606-blueface-snapped-at-ashley-after-catching-her-trying-to-go-throu",
     "2607-when-king-von-started-flexing-on-his-nephew-telling-him-how-diff",
     "2608-then-now-tupac-shakur-brenda-s-got-a-baby-released-in-1992-brend",
     "2609-kaicenat-might-have-just-had-one-of-the-most-unexpected-crashout",
@@ -46,10 +39,13 @@
     "2631-arman-tsarukyan-just-took-things-to-another-level-after-complete",
     "2632-blueface-s-bm-nevaeh-may-have-just-revealed-a-new-side-of-hersel",
     "2633-blueface-and-ray-j-nearly-came-to-blows-before-bobby-green-stepp",
-    "2634-snoop-dogg-pulled-up-to-a-mcdonald-s-and-paid-for-everybody-s-fo"
+    "2634-snoop-dogg-pulled-up-to-a-mcdonald-s-and-paid-for-everybody-s-fo",
+    "2635-i-flipped-it-climbed-out-then-got-right-back-in-like-nothing-hap",
+    "2636-7-years-ago-today-nbayoungboy-got-off-probation-and-couldn-t-sto",
+    "2637-drake-randomly-pulled-up-to-bendadonnn-s-tiktok-live-and-started"
   ],
-  "dispatch": false,
-  "reason": "cap_held",
-  "checked_at": "2026-12-14T01:44:59.335Z",
+  "dispatch": true,
+  "reason": "missed_threads_video_window",
+  "checked_at": "2026-12-14T16:22:43.085Z",
   "deferred": []
 }

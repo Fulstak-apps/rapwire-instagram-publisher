@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T09:00:34.539Z",
+  "checked_at": "2026-12-14T09:05:21.253Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-14T08:48:03.386Z",
+    "checked_at": "2026-12-14T09:03:14.283Z",
     "usage": 12,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-14T09:03:03.386Z",
+    "next_check_at": "2026-12-14T09:18:14.283Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-14T09:32:54.470Z",
-  "publications": [
-    {
-      "file": "2604-blueface-shuts-down-a-fan-in-the-mall-after-she-asked-him-to-sin.json",
-      "id": "2604-blueface-shuts-down-a-fan-in-the-mall-after-she-asked-him-to-sin",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "17909490849355099"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

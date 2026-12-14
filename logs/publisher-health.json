@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T23:04:56.890Z",
+  "checked_at": "2026-12-14T00:00:06.254Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-13T23:04:42.994Z",
+    "checked_at": "2026-12-13T23:57:52.263Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-13T23:19:42.994Z",
+    "next_check_at": "2026-12-14T00:12:52.263Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -35,8 +35,8 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
-  "threads_steps": 0,
+  "instagram_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,24 +45,23 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-13T23:02:31.690Z",
-    "usage": 13,
+    "checked_at": "2026-12-13T23:57:52.651Z",
+    "usage": 14,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-13T23:17:31.690Z",
+    "next_check_at": "2026-12-14T00:12:52.651Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-13T23:21:41.692Z",
+  "threads_next_eligible_at": "2026-12-14T01:30:05.868Z",
   "publications": [
     {
-      "file": "2595-ladies-up-6-points-after-this-one-how-are-you-married-and-cheati.json",
-      "id": "2595-ladies-up-6-points-after-this-one-how-are-you-married-and-cheati",
-      "platform": "instagram",
+      "file": "2596-explains-why-he-don-t-think-lil-durk-was-guilty-check-out-for-fu.json",
+      "id": "2596-explains-why-he-don-t-think-lil-durk-was-guilty-check-out-for-fu",
+      "platform": "threads",
       "status": "published",
-      "media_id": "18109073387457501",
-      "content_type": "video"
+      "media_id": "18139918120658438"
     }
   ],
   "failures": [],

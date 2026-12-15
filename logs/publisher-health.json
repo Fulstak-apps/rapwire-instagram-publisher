@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T21:44:35.833Z",
+  "checked_at": "2026-12-15T23:47:18.973Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-15T21:42:28.942Z",
-    "usage": 12,
+    "checked_at": "2026-12-15T23:47:11.934Z",
+    "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-15T21:57:28.942Z",
+    "next_check_at": "2026-12-16T00:02:11.934Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,17 +26,17 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 12,
-    "platform_quota_usage": 12,
-    "instagram_remaining": 0,
+    "instagram_usage": 11,
+    "platform_quota_usage": 11,
+    "instagram_remaining": 1,
     "reserved_story_slots": 1,
-    "next_feed_eligible_at": "2026-12-15T23:13:48.260Z",
-    "next_budget_eligible_at": "2026-12-15T23:13:48.260Z",
+    "next_feed_eligible_at": "2026-12-15T18:43:54.759Z",
+    "next_budget_eligible_at": null,
     "feed_allowed": false,
-    "story_allowed": false
+    "story_allowed": true
   },
-  "instagram_steps": 0,
-  "threads_steps": 0,
+  "instagram_steps": 1,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,17 +45,33 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-15T21:42:29.401Z",
+    "checked_at": "2026-12-15T23:44:51.539Z",
     "usage": 11,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-15T21:57:29.401Z",
+    "next_check_at": "2026-12-15T23:59:51.539Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-15T22:05:10.471Z",
-  "publications": [],
-  "failures": [],
+  "threads_next_eligible_at": "2026-12-16T01:17:09.801Z",
+  "publications": [
+    {
+      "file": "2635-i-flipped-it-climbed-out-then-got-right-back-in-like-nothing-hap.json",
+      "id": "2635-i-flipped-it-climbed-out-then-got-right-back-in-like-nothing-hap",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18420011953090305"
+    }
+  ],
+  "failures": [
+    {
+      "file": "2625-is-wale-kicking-faxxx-or-fiction.json",
+      "id": "2625-is-wale-kicking-faxxx-or-fiction",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AYtoKj7nNNvyz-ez9CCt-BX\"}}"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T15:45:10.375Z",
+  "checked_at": "2026-12-15T15:49:55.020Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -29,13 +29,13 @@
     "instagram_usage": 12,
     "platform_quota_usage": 12,
     "instagram_remaining": 0,
-    "reserved_story_slots": 0,
+    "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-12-15T17:10:08.865Z",
     "next_budget_eligible_at": "2026-12-15T16:53:19.933Z",
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,15 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-15T16:50:38.432Z",
-  "publications": [
-    {
-      "file": "2626-a-woman-hanging-out-of-a-mercedes-benz-sunroof-suffered-life-thr.json",
-      "id": "2626-a-woman-hanging-out-of-a-mercedes-benz-sunroof-suffered-life-thr",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "18173763496474923"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

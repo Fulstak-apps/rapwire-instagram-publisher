@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T06:18:14.930Z",
+  "checked_at": "2026-12-15T06:22:53.189Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,8 +35,8 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
-  "threads_steps": 1,
+  "instagram_steps": 0,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,23 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-15T07:47:57.949Z",
-  "publications": [
-    {
-      "file": "2622-blueface-walked-out-with-king-bobby-green-earlier-tonight-at-ufc.json",
-      "id": "2622-blueface-walked-out-with-king-bobby-green-earlier-tonight-at-ufc",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18086928899410959"
-    },
-    {
-      "file": "2622-blueface-walked-out-with-king-bobby-green-earlier-tonight-at-ufc.json",
-      "id": "2622-blueface-walked-out-with-king-bobby-green-earlier-tonight-at-ufc",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18121684789824492",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

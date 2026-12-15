@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T01:03:20.525Z",
+  "checked_at": "2026-12-15T01:08:02.242Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,16 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-15T01:33:04.878Z",
-  "publications": [
-    {
-      "file": "2614-j-cole-kicked-off-his-first-ever-stadium-show-with-a-performance.json",
-      "id": "2614-j-cole-kicked-off-his-first-ever-stadium-show-with-a-performance",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18039804437668393",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

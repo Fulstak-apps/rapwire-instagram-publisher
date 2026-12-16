@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T23:57:12.117Z",
+  "checked_at": "2026-12-16T00:02:04.650Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,26 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-15T23:44:51.539Z",
+    "checked_at": "2026-12-15T23:59:57.851Z",
     "usage": 11,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-15T23:59:51.539Z",
+    "next_check_at": "2026-12-16T00:14:57.851Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-16T01:17:09.801Z",
-  "publications": [
-    {
-      "file": "2635-i-flipped-it-climbed-out-then-got-right-back-in-like-nothing-hap.json",
-      "id": "2635-i-flipped-it-climbed-out-then-got-right-back-in-like-nothing-hap",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18156277666557407",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

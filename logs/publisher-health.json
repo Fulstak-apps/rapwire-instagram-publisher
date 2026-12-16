@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T06:15:43.744Z",
+  "checked_at": "2026-12-16T06:20:56.408Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-16T06:05:44.237Z",
-    "usage": 12,
+    "checked_at": "2026-12-16T06:20:51.436Z",
+    "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-16T06:20:44.237Z",
+    "next_check_at": "2026-12-16T06:35:51.436Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,16 +26,16 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 12,
-    "platform_quota_usage": 12,
-    "instagram_remaining": 0,
+    "instagram_usage": 11,
+    "platform_quota_usage": 11,
+    "instagram_remaining": 1,
     "reserved_story_slots": 1,
-    "next_feed_eligible_at": "2026-12-16T06:18:14.320Z",
-    "next_budget_eligible_at": "2026-12-16T06:18:14.320Z",
+    "next_feed_eligible_at": "2026-12-16T03:01:09.451Z",
+    "next_budget_eligible_at": null,
     "feed_allowed": false,
-    "story_allowed": false
+    "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -56,6 +56,14 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-16T07:30:41.056Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2625-is-wale-kicking-faxxx-or-fiction.json",
+      "id": "2625-is-wale-kicking-faxxx-or-fiction",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AmUQlu4MI--J09_hfQoiDjr\"}}"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

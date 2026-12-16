@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T19:00:29.800Z",
+  "checked_at": "2026-12-16T19:05:43.401Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-16T18:53:03.745Z",
+    "checked_at": "2026-12-16T19:05:38.874Z",
     "usage": 9,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-16T19:08:03.745Z",
+    "next_check_at": "2026-12-16T19:20:38.874Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -56,6 +56,14 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-16T19:53:59.991Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2639-the-first-teaser-trailer-for-the-lord-of-the-rings-the-hunt-for-.json",
+      "id": "2639-the-first-teaser-trailer-for-the-lord-of-the-rings-the-hunt-for-",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"A8_zC6HV_xR4hP4Dk7tk4qp\"}}"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T12:31:26.373Z",
+  "checked_at": "2026-12-16T15:16:37.319Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-16T12:29:09.341Z",
-    "usage": 8,
+    "checked_at": "2026-12-16T15:16:35.813Z",
+    "usage": 7,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-16T12:44:09.341Z",
+    "next_check_at": "2026-12-16T15:31:35.813Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,10 +26,10 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 8,
-    "platform_quota_usage": 8,
-    "instagram_remaining": 4,
-    "reserved_story_slots": 0,
+    "instagram_usage": 7,
+    "platform_quota_usage": 7,
+    "instagram_remaining": 5,
+    "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-12-16T03:01:09.451Z",
     "next_budget_eligible_at": null,
     "feed_allowed": true,
@@ -45,33 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-16T12:29:08.551Z",
+    "checked_at": "2026-12-16T15:14:16.802Z",
     "usage": 12,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-16T12:44:08.551Z",
+    "next_check_at": "2026-12-16T15:29:16.802Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-16T14:01:25.015Z",
+  "threads_next_eligible_at": "2026-12-16T16:46:34.578Z",
   "publications": [
     {
-      "file": "2641-meanwhile-this-was-j-cole-in-front-of-75-000-j-cole-really-went-.json",
-      "id": "2641-meanwhile-this-was-j-cole-in-front-of-75-000-j-cole-really-went-",
+      "file": "2642-britney-spears-and-mary-j-blige-had-the-opportunity-to-record-um.json",
+      "id": "2642-britney-spears-and-mary-j-blige-had-the-opportunity-to-record-um",
       "platform": "threads",
       "status": "published",
-      "media_id": "17960541303270264"
+      "media_id": "18292112065291508"
     }
   ],
-  "failures": [
-    {
-      "file": "2627-rapper-singer-songwriter-star-lyricism-and-embodiment-of-hip-hop.json",
-      "id": "2627-rapper-singer-songwriter-star-lyricism-and-embodiment-of-hip-hop",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "instagram_story: ERROR; retry after 2026-12-16T13:31:25.858Z: Error: Media upload has failed with error code 2207032"
-    }
-  ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

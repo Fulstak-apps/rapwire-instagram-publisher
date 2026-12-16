@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T18:18:50.823Z",
+  "checked_at": "2026-12-16T18:24:00.356Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-16T18:06:36.922Z",
+    "checked_at": "2026-12-16T18:21:45.971Z",
     "usage": 7,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-16T18:21:36.922Z",
+    "next_check_at": "2026-12-16T18:36:45.971Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": true
   },
   "instagram_steps": 0,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-16T18:13:43.635Z",
-    "usage": 11,
+    "usage": 12,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-16T18:28:43.635Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-16T18:20:51.735Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-16T19:53:59.991Z",
+  "publications": [
+    {
+      "file": "2644-skillibeng-and-shenseaa-drop-the-lowkey-music-video-some-say-the.json",
+      "id": "2644-skillibeng-and-shenseaa-drop-the-lowkey-music-video-some-say-the",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "17953347054358234"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

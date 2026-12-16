@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T01:02:37.393Z",
+  "checked_at": "2026-12-16T01:07:41.653Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -26,16 +26,16 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 12,
+    "instagram_usage": 11,
     "platform_quota_usage": 12,
-    "instagram_remaining": 0,
+    "instagram_remaining": 1,
     "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-12-16T01:27:11.422Z",
-    "next_budget_eligible_at": "2026-12-16T01:03:19.888Z",
+    "next_budget_eligible_at": null,
     "feed_allowed": false,
-    "story_allowed": false
+    "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -56,6 +56,14 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-16T01:17:09.801Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2627-rapper-singer-songwriter-star-lyricism-and-embodiment-of-hip-hop.json",
+      "id": "2627-rapper-singer-songwriter-star-lyricism-and-embodiment-of-hip-hop",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "instagram_story: ERROR; retry after 2026-12-16T01:37:41.429Z: Error: Media upload has failed with error code 2207032"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

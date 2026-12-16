@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T06:20:56.408Z",
+  "checked_at": "2026-12-16T06:26:12.996Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-16T06:20:51.436Z",
+    "checked_at": "2026-12-16T06:26:07.605Z",
     "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-16T06:35:51.436Z",
+    "next_check_at": "2026-12-16T06:41:07.605Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -58,11 +58,11 @@
   "publications": [],
   "failures": [
     {
-      "file": "2625-is-wale-kicking-faxxx-or-fiction.json",
-      "id": "2625-is-wale-kicking-faxxx-or-fiction",
+      "file": "2627-rapper-singer-songwriter-star-lyricism-and-embodiment-of-hip-hop.json",
+      "id": "2627-rapper-singer-songwriter-star-lyricism-and-embodiment-of-hip-hop",
       "platform": "instagram_story",
       "status": "failed",
-      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AmUQlu4MI--J09_hfQoiDjr\"}}"
+      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AV5g2Pn-pCB_BqnqbUxbJGA\"}}"
     }
   ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."

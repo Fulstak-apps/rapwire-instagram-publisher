@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T18:24:00.356Z",
+  "checked_at": "2026-12-16T18:28:58.693Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -36,7 +36,7 @@
     "story_allowed": true
   },
   "instagram_steps": 0,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-16T18:13:43.635Z",
-    "usage": 12,
+    "checked_at": "2026-12-16T18:28:58.389Z",
+    "usage": 11,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-16T18:28:43.635Z",
+    "next_check_at": "2026-12-16T18:43:58.389Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-16T19:53:59.991Z",
-  "publications": [
-    {
-      "file": "2644-skillibeng-and-shenseaa-drop-the-lowkey-music-video-some-say-the.json",
-      "id": "2644-skillibeng-and-shenseaa-drop-the-lowkey-music-video-some-say-the",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "17953347054358234"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,10 +1,10 @@
 {
-  "reserve_count": 45,
-  "reserve_hours": 22.5,
+  "reserve_count": 46,
+  "reserve_hours": 23,
   "reserve_low": false,
   "queue_empty": false,
   "overdue": false,
-  "cap_held": true,
+  "cap_held": false,
   "health_stale": false,
   "processing": [],
   "blocked": false,
@@ -12,9 +12,6 @@
   "threads_video_overdue": false,
   "threads_blocked": false,
   "ready": [
-    "2637-drake-randomly-pulled-up-to-bendadonnn-s-tiktok-live-and-started",
-    "2638-2026-has-belonged-to-j-cole-billboard-reports-that-the-fall-off-",
-    "2639-the-first-teaser-trailer-for-the-lord-of-the-rings-the-hunt-for-",
     "2640-speaks-on-the-time-his-brother-got-killed-in-how-he-had-to-deal-",
     "2641-meanwhile-this-was-j-cole-in-front-of-75-000-j-cole-really-went-",
     "2642-britney-spears-and-mary-j-blige-had-the-opportunity-to-record-um",
@@ -56,10 +53,14 @@
     "2678-sob-x-rbe-s-daboii-went-on-a-side-quest-and-officially-joined-a-",
     "2679-asians-in-houston-stand-up-against-asian-hate-but-not-against-pe",
     "2680-why-sauce-walka-is-never-coming-home-breakingnews-new",
-    "2681-lil-durk-beat-his-case-but-the-feds-just-exposed-memoboo-breakin"
+    "2681-lil-durk-beat-his-case-but-the-feds-just-exposed-memoboo-breakin",
+    "2682-ohgeesy-pulls-up-to-an-in-n-out-drive-thru-and-the-workers-lose-",
+    "2683-we-finally-have-a-little-more-proof-of-life-from-dokev-the-upcom",
+    "2684-nobody-does-it-like-lauryn-hill-paid-homage-to-the-one-and-only-",
+    "2685-after-fivio-foreign-and-kirk-franklin-had-a-candid-conversation-"
   ],
   "dispatch": false,
-  "reason": "cap_held",
-  "checked_at": "2026-12-16T06:08:53.028Z",
+  "reason": "within_pacing_window",
+  "checked_at": "2026-12-16T17:03:59.043Z",
   "deferred": []
 }

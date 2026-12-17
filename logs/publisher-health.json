@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T15:38:00.620Z",
+  "checked_at": "2026-12-17T15:42:31.462Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-17T15:27:23.378Z",
+    "checked_at": "2026-12-17T15:42:31.071Z",
     "usage": 15,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-17T15:42:23.378Z",
+    "next_check_at": "2026-12-17T15:57:31.071Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-17T16:09:56.562Z",
-  "publications": [
-    {
-      "file": "2655-kid-cudi-s-debut-dance-album-visions-in-the-night-is-out-now-und.json",
-      "id": "2655-kid-cudi-s-debut-dance-album-visions-in-the-night-is-out-now-und",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "18017524193814404"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

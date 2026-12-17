@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T20:19:59.796Z",
+  "checked_at": "2026-12-17T20:24:58.705Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -29,13 +29,13 @@
     "instagram_usage": 12,
     "platform_quota_usage": 12,
     "instagram_remaining": 0,
-    "reserved_story_slots": 0,
+    "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-12-17T21:47:36.586Z",
     "next_budget_eligible_at": "2026-12-17T21:47:36.586Z",
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-17T20:07:43.647Z",
+    "checked_at": "2026-12-17T20:22:50.453Z",
     "usage": 15,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-17T20:22:43.647Z",
+    "next_check_at": "2026-12-17T20:37:50.453Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-17T20:52:25.296Z",
-  "publications": [
-    {
-      "file": "2671-travis-scott-oscar-winner-it-could-happen-is-on-the-way-to-his-f.json",
-      "id": "2671-travis-scott-oscar-winner-it-could-happen-is-on-the-way-to-his-f",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "18116463635233951"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

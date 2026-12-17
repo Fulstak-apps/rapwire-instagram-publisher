@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T09:54:05.255Z",
+  "checked_at": "2026-12-17T09:59:15.401Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-17T09:49:05.952Z",
-    "usage": 13,
+    "usage": 14,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-17T10:04:05.952Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-17T09:56:15.018Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-17T11:29:14.914Z",
+  "publications": [
+    {
+      "file": "2660-we-spoke-with-the-lead-producer-of-the-newly-revealed-sword-fair.json",
+      "id": "2660-we-spoke-with-the-lead-producer-of-the-newly-revealed-sword-fair",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18260796328308643"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

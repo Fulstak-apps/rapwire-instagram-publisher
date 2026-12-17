@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T15:32:25.063Z",
+  "checked_at": "2026-12-17T15:38:00.620Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-17T15:27:23.097Z",
+    "checked_at": "2026-12-17T15:37:48.593Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-17T15:42:23.097Z",
+    "next_check_at": "2026-12-17T15:52:48.593Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,14 +26,14 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 11,
+    "instagram_usage": 12,
     "platform_quota_usage": 12,
-    "instagram_remaining": 1,
-    "reserved_story_slots": 1,
-    "next_feed_eligible_at": "2026-12-17T08:15:25.448Z",
-    "next_budget_eligible_at": null,
+    "instagram_remaining": 0,
+    "reserved_story_slots": 0,
+    "next_feed_eligible_at": "2026-12-17T16:00:45.054Z",
+    "next_budget_eligible_at": "2026-12-17T16:00:45.054Z",
     "feed_allowed": false,
-    "story_allowed": true
+    "story_allowed": false
   },
   "instagram_steps": 1,
   "threads_steps": 0,
@@ -55,15 +55,15 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-17T16:09:56.562Z",
-  "publications": [],
-  "failures": [
+  "publications": [
     {
-      "file": "2650-spider-man-swings-into-sophomore-year-as-sinister-forces-gather-.json",
-      "id": "2650-spider-man-swings-into-sophomore-year-as-sinister-forces-gather-",
+      "file": "2655-kid-cudi-s-debut-dance-album-visions-in-the-night-is-out-now-und.json",
+      "id": "2655-kid-cudi-s-debut-dance-album-visions-in-the-night-is-out-now-und",
       "platform": "instagram_story",
-      "status": "failed",
-      "error": "instagram_story: ERROR; retry after 2026-12-17T16:32:24.742Z: Error: Media upload has failed with error code 2207032"
+      "status": "published",
+      "media_id": "18017524193814404"
     }
   ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

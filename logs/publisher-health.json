@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T06:47:32.420Z",
+  "checked_at": "2026-12-17T06:52:48.933Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-17T06:37:13.687Z",
-    "usage": 12,
+    "checked_at": "2026-12-17T06:52:42.402Z",
+    "usage": 13,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-17T06:52:13.687Z",
+    "next_check_at": "2026-12-17T07:07:42.402Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-17T06:49:35.614Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-17T08:22:48.657Z",
+  "publications": [
+    {
+      "file": "2658-blueface-shares-a-wholesome-moment-with-his-son-jonathan-jr-who-.json",
+      "id": "2658-blueface-shares-a-wholesome-moment-with-his-son-jonathan-jr-who-",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18172134346488147"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

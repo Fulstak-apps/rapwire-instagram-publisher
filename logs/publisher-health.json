@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T23:22:51.184Z",
+  "checked_at": "2026-12-17T23:27:40.999Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-17T23:20:43.808Z",
-    "usage": 11,
+    "checked_at": "2026-12-17T23:27:26.614Z",
+    "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-17T23:35:43.808Z",
+    "next_check_at": "2026-12-17T23:42:26.614Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,16 +26,16 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 11,
-    "platform_quota_usage": 11,
-    "instagram_remaining": 1,
-    "reserved_story_slots": 0,
-    "next_feed_eligible_at": "2026-12-17T23:24:41.201Z",
-    "next_budget_eligible_at": null,
+    "instagram_usage": 12,
+    "platform_quota_usage": 12,
+    "instagram_remaining": 0,
+    "reserved_story_slots": 1,
+    "next_feed_eligible_at": "2026-12-18T00:57:40.465Z",
+    "next_budget_eligible_at": "2026-12-18T00:07:03.921Z",
     "feed_allowed": false,
-    "story_allowed": true
+    "story_allowed": false
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,7 +55,16 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-18T00:00:00.380Z",
-  "publications": [],
+  "publications": [
+    {
+      "file": "2673-usher-playing-in-the-snow-this-winter.json",
+      "id": "2673-usher-playing-in-the-snow-this-winter",
+      "platform": "instagram",
+      "status": "published",
+      "media_id": "18139212691833612",
+      "content_type": "video"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

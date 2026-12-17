@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T13:01:16.913Z",
+  "checked_at": "2026-12-17T13:06:09.411Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-17T12:53:47.276Z",
-    "usage": 14,
+    "usage": 15,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-17T13:08:47.276Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-17T13:03:10.655Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-17T14:36:09.069Z",
+  "publications": [
+    {
+      "file": "2662-this-is-gonna-be-good-and-have-teamed-up-for-a-new-mixtape-abomi.json",
+      "id": "2662-this-is-gonna-be-good-and-have-teamed-up-for-a-new-mixtape-abomi",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18459294379127015"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

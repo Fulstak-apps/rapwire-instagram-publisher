@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T22:42:04.902Z",
+  "checked_at": "2026-12-17T22:47:06.427Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -56,14 +56,6 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-18T00:00:00.380Z",
   "publications": [],
-  "failures": [
-    {
-      "file": "2672-olivia-kim-quinn-video-is-going-to-change-california-law-forever.json",
-      "id": "2672-olivia-kim-quinn-video-is-going-to-change-california-law-forever",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "instagram_story: ERROR; retry after 2026-12-17T23:42:04.427Z: Error: Media upload has failed with error code 2207085"
-    }
-  ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

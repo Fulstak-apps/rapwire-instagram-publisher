@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T01:44:42.925Z",
+  "checked_at": "2026-12-17T01:49:32.186Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,15 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-17T02:08:59.124Z",
-  "publications": [
-    {
-      "file": "2654-boosie-country-album-on-the-way-boosiebadazz-jamieray.json",
-      "id": "2654-boosie-country-album-on-the-way-boosiebadazz-jamieray",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "18137328617500285"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

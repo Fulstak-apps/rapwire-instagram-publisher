@@ -1,6 +1,6 @@
 {
-  "reserve_count": 45,
-  "reserve_hours": 22.5,
+  "reserve_count": 48,
+  "reserve_hours": 24,
   "reserve_low": false,
   "queue_empty": false,
   "overdue": false,
@@ -9,14 +9,9 @@
   "processing": [],
   "blocked": false,
   "threads_pending": true,
-  "threads_video_overdue": false,
+  "threads_video_overdue": true,
   "threads_blocked": false,
   "ready": [
-    "2650-spider-man-swings-into-sophomore-year-as-sinister-forces-gather-",
-    "2651-throwback-to-when-a-fan-s-drake-j-cole-step-brothers-shirt-caugh",
-    "2652-why-sauce-walka-is-never-coming-home-breakingnews-new",
-    "2653-drake-joined-bendadonnn-s-tiktok-live-and-asked-the-chat-to-send",
-    "2654-boosie-country-album-on-the-way-boosiebadazz-jamieray",
     "2655-kid-cudi-s-debut-dance-album-visions-in-the-night-is-out-now-und",
     "2656-why-sauce-walka-is-never-coming-home-breakingnews-new",
     "2657-ye-at-bianca-s-bio-pop-02",
@@ -56,10 +51,18 @@
     "2691-looks-like-the-hottest-drop-coming-soon-isn-t-an-album-but-a-bun",
     "2692-blueface-and-wiz-khalifa-link-up-for-the-first-time-at-video-sho",
     "2693-deenthegreat-and-adrien-broner-have-officially-put-their-differe",
-    "2694-larry-june-is-proof-you-don-t-need-to-be-loud-to-be-the-coolest-"
+    "2694-larry-june-is-proof-you-don-t-need-to-be-loud-to-be-the-coolest-",
+    "2695-baldwin-ny-s-own-is-back-with-a-brand-new-single-turn-u-on-bring",
+    "2696-saint-showing-ye-his-banana-squishy-is-so-wholesome-saint-west-s",
+    "2697-lil-durk-beat-his-case-but-the-feds-just-exposed-memo63o-breakin",
+    "2698-how-much-would-it-take-for-you-to-dress-up-as-an-egg-downtown-to",
+    "2699-wack-100-could-lose-three-years-of-his-life-cash-jones-better-kn",
+    "2700-yayamayweather-is-seemingly-reaching-her-breaking-point-when-it-",
+    "2701-we-decided-to-surprise-y-all-with-a-sneak-peek-two-days-early-st",
+    "2702-part-1-tiffany-henyard-went-from-calling-herself-the-super-mayor"
   ],
-  "dispatch": false,
-  "reason": "cap_held",
-  "checked_at": "2026-12-16T23:23:43.785Z",
+  "dispatch": true,
+  "reason": "missed_threads_video_window",
+  "checked_at": "2026-12-17T03:21:11.654Z",
   "deferred": []
 }

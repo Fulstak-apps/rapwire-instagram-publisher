@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T19:09:27.586Z",
+  "checked_at": "2026-12-17T19:13:51.591Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,16 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-17T19:17:43.619Z",
-  "publications": [
-    {
-      "file": "2671-travis-scott-oscar-winner-it-could-happen-is-on-the-way-to-his-f.json",
-      "id": "2671-travis-scott-oscar-winner-it-could-happen-is-on-the-way-to-his-f",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18086035832455134",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T19:24:19.168Z",
+  "checked_at": "2026-12-18T19:29:42.580Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -56,6 +56,14 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-18T19:51:44.862Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2683-we-finally-have-a-little-more-proof-of-life-from-dokev-the-upcom.json",
+      "id": "2683-we-finally-have-a-little-more-proof-of-life-from-dokev-the-upcom",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "instagram_story: ERROR; media refresh required after 3 failed containers"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

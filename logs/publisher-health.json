@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T16:09:36.959Z",
+  "checked_at": "2026-12-18T16:14:27.040Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-18T15:57:12.009Z",
+    "checked_at": "2026-12-18T16:12:20.615Z",
     "usage": 13,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-18T16:12:12.009Z",
+    "next_check_at": "2026-12-18T16:27:20.615Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-18T16:44:04.803Z",
-  "publications": [
-    {
-      "file": "2684-nobody-does-it-like-lauryn-hill-paid-homage-to-the-one-and-only-.json",
-      "id": "2684-nobody-does-it-like-lauryn-hill-paid-homage-to-the-one-and-only-",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "18112866782463835"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

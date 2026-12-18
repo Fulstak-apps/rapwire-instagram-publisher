@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T23:25:52.021Z",
+  "checked_at": "2026-12-18T23:30:46.829Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-18T23:23:45.947Z",
+    "checked_at": "2026-12-18T23:30:36.680Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-18T23:38:45.947Z",
+    "next_check_at": "2026-12-18T23:45:36.680Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,7 +55,15 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-18T23:33:02.581Z",
-  "publications": [],
+  "publications": [
+    {
+      "file": "2691-looks-like-the-hottest-drop-coming-soon-isn-t-an-album-but-a-bun.json",
+      "id": "2691-looks-like-the-hottest-drop-coming-soon-isn-t-an-album-but-a-bun",
+      "platform": "instagram_story",
+      "status": "published",
+      "media_id": "18135766940489796"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

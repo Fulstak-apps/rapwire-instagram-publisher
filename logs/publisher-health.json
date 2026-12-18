@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T23:36:03.908Z",
+  "checked_at": "2026-12-18T23:40:49.311Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-18T23:36:03.883Z",
+    "checked_at": "2026-12-18T23:40:48.970Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-18T23:51:03.883Z",
+    "next_check_at": "2026-12-18T23:55:48.970Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": true
   },
   "instagram_steps": 1,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,30 +45,22 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-18T23:23:44.336Z",
+    "checked_at": "2026-12-18T23:40:47.175Z",
     "usage": 14,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-18T23:38:44.336Z",
+    "next_check_at": "2026-12-18T23:55:47.175Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-19T01:06:01.736Z",
-  "publications": [
-    {
-      "file": "2696-saint-showing-ye-his-banana-squishy-is-so-wholesome-saint-west-s.json",
-      "id": "2696-saint-showing-ye-his-banana-squishy-is-so-wholesome-saint-west-s",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18103714475105856"
-    }
-  ],
+  "publications": [],
   "failures": [
     {
-      "file": "2694-larry-june-is-proof-you-don-t-need-to-be-loud-to-be-the-coolest-.json",
-      "id": "2694-larry-june-is-proof-you-don-t-need-to-be-loud-to-be-the-coolest-",
-      "platform": "instagram_story",
+      "file": "2697-lil-durk-beat-his-case-but-the-feds-just-exposed-memo63o-breakin.json",
+      "id": "2697-lil-durk-beat-his-case-but-the-feds-just-exposed-memo63o-breakin",
+      "platform": "instagram",
       "status": "failed",
       "error": "Rolling-day safety cap reached (feed plus Stories); queued for later"
     }

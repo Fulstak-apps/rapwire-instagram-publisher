@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T21:59:31.182Z",
+  "checked_at": "2026-12-18T22:05:32.172Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-18T21:59:28.791Z",
-    "usage": 11,
+    "checked_at": "2026-12-18T22:05:32.142Z",
+    "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-18T22:14:28.791Z",
+    "next_check_at": "2026-12-18T22:20:32.142Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,17 +26,17 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 10,
-    "platform_quota_usage": 11,
-    "instagram_remaining": 2,
-    "reserved_story_slots": 0,
-    "next_feed_eligible_at": "2026-12-18T21:59:20.498Z",
+    "instagram_usage": 11,
+    "platform_quota_usage": 12,
+    "instagram_remaining": 1,
+    "reserved_story_slots": 1,
+    "next_feed_eligible_at": "2026-12-18T23:33:23.268Z",
     "next_budget_eligible_at": null,
-    "feed_allowed": true,
+    "feed_allowed": false,
     "story_allowed": true
   },
   "instagram_steps": 1,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-18T21:44:37.041Z",
-    "usage": 13,
+    "checked_at": "2026-12-18T22:02:54.028Z",
+    "usage": 14,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-18T21:59:37.041Z",
+    "next_check_at": "2026-12-18T22:17:54.028Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-18T21:59:02.400Z",
+  "threads_next_eligible_at": "2026-12-18T23:33:02.581Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2691-looks-like-the-hottest-drop-coming-soon-isn-t-an-album-but-a-bun.json",
+      "id": "2691-looks-like-the-hottest-drop-coming-soon-isn-t-an-album-but-a-bun",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "Rolling-day safety cap reached (feed plus Stories); queued for later"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T23:10:27.341Z",
+  "checked_at": "2026-12-18T23:14:29.181Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -56,14 +56,6 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-18T23:33:02.581Z",
   "publications": [],
-  "failures": [
-    {
-      "file": "2694-larry-june-is-proof-you-don-t-need-to-be-loud-to-be-the-coolest-.json",
-      "id": "2694-larry-june-is-proof-you-don-t-need-to-be-loud-to-be-the-coolest-",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "Rolling-day safety cap reached (feed plus Stories); queued for later"
-    }
-  ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

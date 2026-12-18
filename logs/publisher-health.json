@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T00:31:23.442Z",
+  "checked_at": "2026-12-18T00:59:35.824Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-18T00:29:08.772Z",
+    "checked_at": "2026-12-18T00:59:35.006Z",
     "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-18T00:44:08.772Z",
+    "next_check_at": "2026-12-18T01:14:35.006Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": true
   },
   "instagram_steps": 1,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-18T00:29:07.303Z",
-    "usage": 16,
+    "checked_at": "2026-12-18T00:57:27.339Z",
+    "usage": 15,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-18T00:44:07.303Z",
+    "next_check_at": "2026-12-18T01:12:27.339Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-18T02:01:22.513Z",
-  "publications": [
-    {
-      "file": "2675-drake-announced-a-500-000-giveaway-for-his-christmas-livestream-.json",
-      "id": "2675-drake-announced-a-500-000-giveaway-for-his-christmas-livestream-",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18082847849759048"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

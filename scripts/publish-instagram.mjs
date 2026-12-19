@@ -531,7 +531,11 @@ async function instagramPost(endpoint, fields, recoveryItem = null, recoveryLane
     }) : {};
     const recoveryAllowed = recoveryItem?.id === liveRecovery.item_id
       && ((recoveryLane === 'feed' && liveRecovery.feed_allowed) || (recoveryLane === 'story' && liveRecovery.story_allowed));
-    if (endpoint === "media_publish" && !recoveryAllowed && Math.max(instagramPublicationsInRollingDay, Number(quota.usage) || 0) >= deliveryPolicy.instagram_daily_cap) {
+    // Keep the editorial rolling-day budget independent from Meta's account
+    // quota counter. `quota.usage` can include posts not present in our
+    // durable queue, whereas this guard must agree with publicationPolicy()
+    // and its exact next eligible timestamp.
+    if (endpoint === "media_publish" && !recoveryAllowed && instagramPublicationsInRollingDay >= deliveryPolicy.instagram_daily_cap) {
       throw Object.assign(new Error("Rolling-day safety cap reached (feed plus Stories); queued for later"), { definitiveRejection: true });
     }
     const body = new URLSearchParams({ ...fields, access_token: instagramToken });

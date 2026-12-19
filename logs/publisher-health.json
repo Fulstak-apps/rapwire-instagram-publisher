@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T05:49:20.634Z",
+  "checked_at": "2026-12-19T05:54:12.621Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,15 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-19T07:19:20.087Z",
-  "publications": [
-    {
-      "file": "2706-friends-like-this-are-hard-to-come-by-6.json",
-      "id": "2706-friends-like-this-are-hard-to-come-by-6",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "17918540202489994"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

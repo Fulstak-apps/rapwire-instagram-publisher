@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T16:10:51.933Z",
+  "checked_at": "2026-12-19T16:16:07.819Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-19T16:10:38.376Z",
-    "usage": 12,
+    "checked_at": "2026-12-19T16:15:55.863Z",
+    "usage": 13,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-19T16:25:38.376Z",
+    "next_check_at": "2026-12-19T16:30:55.863Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,14 +26,14 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 11,
-    "platform_quota_usage": 12,
-    "instagram_remaining": 1,
-    "reserved_story_slots": 1,
-    "next_feed_eligible_at": "2026-12-19T17:40:51.219Z",
-    "next_budget_eligible_at": null,
+    "instagram_usage": 12,
+    "platform_quota_usage": 13,
+    "instagram_remaining": 0,
+    "reserved_story_slots": 0,
+    "next_feed_eligible_at": "2026-12-19T18:21:58.334Z",
+    "next_budget_eligible_at": "2026-12-19T18:21:58.334Z",
     "feed_allowed": false,
-    "story_allowed": true
+    "story_allowed": false
   },
   "instagram_steps": 1,
   "threads_steps": 0,
@@ -45,11 +45,11 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-19T15:56:09.634Z",
+    "checked_at": "2026-12-19T16:13:44.823Z",
     "usage": 14,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-19T16:11:09.634Z",
+    "next_check_at": "2026-12-19T16:28:44.823Z",
     "reason": "Capacity available",
     "valid": true
   },
@@ -59,10 +59,9 @@
     {
       "file": "2707-it-s-the-clash-of-soundcloud-classics-on-sound-check-was-forced-.json",
       "id": "2707-it-s-the-clash-of-soundcloud-classics-on-sound-check-was-forced-",
-      "platform": "instagram",
+      "platform": "instagram_story",
       "status": "published",
-      "media_id": "17874814803696087",
-      "content_type": "video"
+      "media_id": "18396530260231351"
     }
   ],
   "failures": [],

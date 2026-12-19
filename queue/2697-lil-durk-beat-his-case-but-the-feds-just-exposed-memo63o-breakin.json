@@ -1,6 +1,6 @@
 {
   "id": "2697-lil-durk-beat-his-case-but-the-feds-just-exposed-memo63o-breakin",
-  "status": "ready",
+  "status": "paused",
   "publish_priority": 50,
   "date": "2026-12-17",
   "timezone": "America/Detroit",
@@ -48,5 +48,6 @@
   "instagram_container_checked_at": "2026-12-19T00:04:03.338Z",
   "instagram_container_status": "FINISHED",
   "instagram_error": "Rolling-day safety cap reached (feed plus Stories); queued for later",
-  "instagram_retry_at": "2026-12-19T00:14:04.697Z"
+  "instagram_retry_at": "2026-12-19T00:14:04.697Z",
+  "stale_reason": "Unparseable source publication date; held to prevent stale news from publishing."
 }

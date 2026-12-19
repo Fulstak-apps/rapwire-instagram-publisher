@@ -1,23 +1,17 @@
 {
-  "reserve_count": 48,
-  "reserve_hours": 24,
+  "reserve_count": 46,
+  "reserve_hours": 23,
   "reserve_low": false,
   "queue_empty": false,
   "overdue": false,
-  "cap_held": false,
+  "cap_held": true,
   "health_stale": false,
-  "processing": [
-    "2702-part-1-tiffany-henyard-went-from-calling-herself-the-super-mayor"
-  ],
+  "processing": [],
   "blocked": false,
   "threads_pending": true,
-  "threads_video_overdue": true,
+  "threads_video_overdue": false,
   "threads_blocked": false,
   "ready": [
-    "2702-part-1-tiffany-henyard-went-from-calling-herself-the-super-mayor",
-    "2703-blueface-pops-out-as-blue-santa-for-the-day-says-merry-c-pmas-da",
-    "2704-drake-just-gave-fans-a-look-at-a-piece-of-ovo-history-that-most-",
-    "2705-future-just-pulled-up-on-stream-with-drake-fbgovo-never-wavered",
     "2706-friends-like-this-are-hard-to-come-by-6",
     "2707-it-s-the-clash-of-soundcloud-classics-on-sound-check-was-forced-",
     "2708-jealousy-me-hit-the-road-i-m-mentally-off-anyways-it-ll-take-a-t",
@@ -61,10 +55,12 @@
     "2746-mellobuckzz-x-10kkobee-unreleased-prod-by-chicago-free",
     "2747-wale-performs-power-problems-from-his-grammy-nominated-album-eve",
     "2748-things-nearly-took-a-very-ugly-turn-at-the-misfits-event-when-ad",
-    "2749-cleveland-s-got-one-cleveland-artists-and-snapped-on-let-s-go-tu"
+    "2749-cleveland-s-got-one-cleveland-artists-and-snapped-on-let-s-go-tu",
+    "2750-swavay-is-really-out-here-outrapping-half-the-game-right-now-the",
+    "2751-when-saysothemac-opened-up-about-being-sh-and-pronounced-d-d-for"
   ],
-  "dispatch": true,
-  "reason": "missed_threads_video_window",
-  "checked_at": "2026-12-19T02:04:12.290Z",
+  "dispatch": false,
+  "reason": "cap_held",
+  "checked_at": "2026-12-19T07:44:12.171Z",
   "deferred": []
 }

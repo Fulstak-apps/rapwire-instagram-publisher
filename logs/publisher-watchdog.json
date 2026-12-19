@@ -1,18 +1,17 @@
 {
-  "reserve_count": 46,
-  "reserve_hours": 23,
+  "reserve_count": 45,
+  "reserve_hours": 22.5,
   "reserve_low": false,
   "queue_empty": false,
   "overdue": false,
   "cap_held": true,
-  "health_stale": false,
+  "health_stale": true,
   "processing": [],
   "blocked": false,
   "threads_pending": true,
-  "threads_video_overdue": false,
+  "threads_video_overdue": true,
   "threads_blocked": false,
   "ready": [
-    "2706-friends-like-this-are-hard-to-come-by-6",
     "2707-it-s-the-clash-of-soundcloud-classics-on-sound-check-was-forced-",
     "2708-jealousy-me-hit-the-road-i-m-mentally-off-anyways-it-ll-take-a-t",
     "2709-drake-just-got-a-piece-of-his-own-history-back-after-the-origina",
@@ -59,8 +58,8 @@
     "2750-swavay-is-really-out-here-outrapping-half-the-game-right-now-the",
     "2751-when-saysothemac-opened-up-about-being-sh-and-pronounced-d-d-for"
   ],
-  "dispatch": false,
-  "reason": "cap_held",
-  "checked_at": "2026-12-19T07:44:12.171Z",
+  "dispatch": true,
+  "reason": "missed_threads_video_window",
+  "checked_at": "2026-12-19T13:36:26.865Z",
   "deferred": []
 }

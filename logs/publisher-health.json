@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T18:37:05.406Z",
+  "checked_at": "2026-12-19T18:42:09.354Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,16 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-19T19:01:41.877Z",
-  "publications": [
-    {
-      "file": "2714-lil-uzi-really-had-rihanna-dancing-to-his-entire-catalog-during-.json",
-      "id": "2714-lil-uzi-really-had-rihanna-dancing-to-his-entire-catalog-during-",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18120938048612895",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

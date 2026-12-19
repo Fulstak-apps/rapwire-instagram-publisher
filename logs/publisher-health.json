@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T01:32:03.474Z",
+  "checked_at": "2026-12-19T01:36:44.798Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-19T01:29:57.104Z",
+    "checked_at": "2026-12-19T01:36:44.770Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-19T01:44:57.104Z",
+    "next_check_at": "2026-12-19T01:51:44.770Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -56,6 +56,14 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-19T02:39:43.533Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2701-we-decided-to-surprise-y-all-with-a-sneak-peek-two-days-early-st.json",
+      "id": "2701-we-decided-to-surprise-y-all-with-a-sneak-peek-two-days-early-st",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "Rolling-day safety cap reached (feed plus Stories); queued for later"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

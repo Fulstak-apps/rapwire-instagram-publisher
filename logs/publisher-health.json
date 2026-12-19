@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T00:51:18.434Z",
+  "checked_at": "2026-12-19T00:56:18.577Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-19T00:51:18.026Z",
+    "checked_at": "2026-12-19T00:56:18.547Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-19T01:06:18.026Z",
+    "next_check_at": "2026-12-19T01:11:18.547Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -58,9 +58,9 @@
   "publications": [],
   "failures": [
     {
-      "file": "2701-we-decided-to-surprise-y-all-with-a-sneak-peek-two-days-early-st.json",
-      "id": "2701-we-decided-to-surprise-y-all-with-a-sneak-peek-two-days-early-st",
-      "platform": "instagram",
+      "file": "2694-larry-june-is-proof-you-don-t-need-to-be-loud-to-be-the-coolest-.json",
+      "id": "2694-larry-june-is-proof-you-don-t-need-to-be-loud-to-be-the-coolest-",
+      "platform": "instagram_story",
       "status": "failed",
       "error": "Rolling-day safety cap reached (feed plus Stories); queued for later"
     }

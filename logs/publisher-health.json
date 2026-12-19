@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T04:18:24.799Z",
+  "checked_at": "2026-12-19T04:23:27.731Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-19T04:18:24.772Z",
+    "checked_at": "2026-12-19T04:23:27.462Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-19T04:33:24.772Z",
+    "next_check_at": "2026-12-19T04:38:27.462Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -45,11 +45,11 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-19T04:08:13.097Z",
+    "checked_at": "2026-12-19T04:23:26.666Z",
     "usage": 14,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-19T04:23:13.097Z",
+    "next_check_at": "2026-12-19T04:38:26.666Z",
     "reason": "Capacity available",
     "valid": true
   },
@@ -58,9 +58,9 @@
   "publications": [],
   "failures": [
     {
-      "file": "2702-part-1-tiffany-henyard-went-from-calling-herself-the-super-mayor.json",
-      "id": "2702-part-1-tiffany-henyard-went-from-calling-herself-the-super-mayor",
-      "platform": "instagram_story",
+      "file": "2703-blueface-pops-out-as-blue-santa-for-the-day-says-merry-c-pmas-da.json",
+      "id": "2703-blueface-pops-out-as-blue-santa-for-the-day-says-merry-c-pmas-da",
+      "platform": "instagram",
       "status": "failed",
       "error": "Rolling-day safety cap reached (feed plus Stories); queued for later"
     }

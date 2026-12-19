@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T04:48:38.392Z",
+  "checked_at": "2026-12-19T04:54:01.193Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-19T04:48:38.356Z",
+    "checked_at": "2026-12-19T04:54:00.923Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-19T05:03:38.356Z",
+    "next_check_at": "2026-12-19T05:09:00.923Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -45,11 +45,11 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-19T04:38:51.550Z",
+    "checked_at": "2026-12-19T04:53:57.660Z",
     "usage": 14,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-19T04:53:51.550Z",
+    "next_check_at": "2026-12-19T05:08:57.660Z",
     "reason": "Capacity available",
     "valid": true
   },
@@ -58,9 +58,9 @@
   "publications": [],
   "failures": [
     {
-      "file": "2694-larry-june-is-proof-you-don-t-need-to-be-loud-to-be-the-coolest-.json",
-      "id": "2694-larry-june-is-proof-you-don-t-need-to-be-loud-to-be-the-coolest-",
-      "platform": "instagram_story",
+      "file": "2703-blueface-pops-out-as-blue-santa-for-the-day-says-merry-c-pmas-da.json",
+      "id": "2703-blueface-pops-out-as-blue-santa-for-the-day-says-merry-c-pmas-da",
+      "platform": "instagram",
       "status": "failed",
       "error": "Rolling-day safety cap reached (feed plus Stories); queued for later"
     }

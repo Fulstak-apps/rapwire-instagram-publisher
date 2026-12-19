@@ -65,14 +65,14 @@
   "threads_story_status": "not_supported",
   "threads_story_note": "Threads API publishing supports posts, video posts, image posts, carousels, and replies; a separate Story format is not available through the current publisher.",
   "media_cleanup_status": "pending",
-  "media_cleanup_error": "ENOENT: no such file or directory, rename '/home/runner/work/rapwire-instagram-publisher/rapwire-instagram-publisher/media/2694-larry-june-is-proof-you-don-t-need-to-be-loud-to-be-the-coolest-.mp4' -> '/home/runner/.Trash/RapWire-1797662987593-2694-larry-june-is-proof-you-don-t-need-to-be-loud-to-be-the-coolest-.mp4'",
+  "media_cleanup_error": "ENOENT: no such file or directory, rename '/home/runner/work/rapwire-instagram-publisher/rapwire-instagram-publisher/media/2694-larry-june-is-proof-you-don-t-need-to-be-loud-to-be-the-coolest-.mp4' -> '/home/runner/.Trash/RapWire-1797663298254-2694-larry-june-is-proof-you-don-t-need-to-be-loud-to-be-the-coolest-.mp4'",
   "instagram_story_container_created_at": "2026-12-19T02:37:32.377Z",
   "instagram_story_status": "failed",
   "instagram_story_container_status": "FINISHED",
-  "instagram_story_error": "Rolling-day safety cap reached (feed plus Stories); queued for later",
-  "instagram_story_retry_at": "2026-12-19T05:08:49.107Z",
+  "instagram_story_error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AIjX4ja0fWMOSR8EMa7w5cx\"}}",
+  "instagram_story_retry_at": "2026-12-19T07:02:51.769Z",
   "instagram_story_container_failures": 1,
   "instagram_story_previous_container_id": "18123147110078478",
   "instagram_story_container_id": "18123160280078478",
-  "instagram_story_container_checked_at": "2026-12-19T04:58:47.857Z"
+  "instagram_story_container_checked_at": "2026-12-19T06:52:43.297Z"
 }

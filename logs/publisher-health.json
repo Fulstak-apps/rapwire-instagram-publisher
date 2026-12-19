@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T07:00:16.367Z",
+  "checked_at": "2026-12-19T07:04:55.766Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -29,13 +29,13 @@
     "instagram_usage": 12,
     "platform_quota_usage": 13,
     "instagram_remaining": 0,
-    "reserved_story_slots": 0,
+    "reserved_story_slots": 1,
     "next_feed_eligible_at": "2026-12-19T15:47:16.552Z",
     "next_budget_eligible_at": "2026-12-19T15:47:16.552Z",
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,15 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-19T07:19:20.087Z",
-  "publications": [
-    {
-      "file": "2705-future-just-pulled-up-on-stream-with-drake-fbgovo-never-wavered.json",
-      "id": "2705-future-just-pulled-up-on-stream-with-drake-fbgovo-never-wavered",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "18114790544627985"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

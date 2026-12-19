@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T03:17:45.904Z",
+  "checked_at": "2026-12-19T03:22:45.770Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-19T03:17:45.864Z",
+    "checked_at": "2026-12-19T03:22:45.737Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-19T03:32:45.864Z",
+    "next_check_at": "2026-12-19T03:37:45.737Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -45,11 +45,11 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-19T03:02:46.403Z",
+    "checked_at": "2026-12-19T03:20:37.998Z",
     "usage": 14,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-19T03:17:46.403Z",
+    "next_check_at": "2026-12-19T03:35:37.998Z",
     "reason": "Capacity available",
     "valid": true
   },
@@ -58,8 +58,8 @@
   "publications": [],
   "failures": [
     {
-      "file": "2702-part-1-tiffany-henyard-went-from-calling-herself-the-super-mayor.json",
-      "id": "2702-part-1-tiffany-henyard-went-from-calling-herself-the-super-mayor",
+      "file": "2694-larry-june-is-proof-you-don-t-need-to-be-loud-to-be-the-coolest-.json",
+      "id": "2694-larry-june-is-proof-you-don-t-need-to-be-loud-to-be-the-coolest-",
       "platform": "instagram_story",
       "status": "failed",
       "error": "Rolling-day safety cap reached (feed plus Stories); queued for later"

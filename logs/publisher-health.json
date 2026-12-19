@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T20:33:29.929Z",
+  "checked_at": "2026-12-19T20:38:49.533Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-19T20:33:22.879Z",
-    "usage": 11,
+    "checked_at": "2026-12-19T20:38:35.840Z",
+    "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-19T20:48:22.879Z",
+    "next_check_at": "2026-12-19T20:53:35.840Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,17 +26,17 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 11,
-    "platform_quota_usage": 11,
-    "instagram_remaining": 1,
-    "reserved_story_slots": 0,
-    "next_feed_eligible_at": "2026-12-19T20:07:04.930Z",
-    "next_budget_eligible_at": null,
-    "feed_allowed": true,
-    "story_allowed": true
+    "instagram_usage": 12,
+    "platform_quota_usage": 12,
+    "instagram_remaining": 0,
+    "reserved_story_slots": 1,
+    "next_feed_eligible_at": "2026-12-19T22:08:48.934Z",
+    "next_budget_eligible_at": "2026-12-19T22:03:23.268Z",
+    "feed_allowed": false,
+    "story_allowed": false
   },
   "instagram_steps": 1,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-19T20:26:15.193Z",
-    "usage": 13,
+    "usage": 14,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-19T20:41:15.193Z",
@@ -54,16 +54,24 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-19T20:35:11.301Z",
-  "publications": [],
-  "failures": [
+  "threads_next_eligible_at": "2026-12-19T22:08:33.623Z",
+  "publications": [
     {
-      "file": "2702-part-1-tiffany-henyard-went-from-calling-herself-the-super-mayor.json",
-      "id": "2702-part-1-tiffany-henyard-went-from-calling-herself-the-super-mayor",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"A_WRXbKz0mNE7wMRN1vvIcY\"}}"
+      "file": "2720-people-must-be-excited-for-next-year-s-super-bowl-halftime-show-.json",
+      "id": "2720-people-must-be-excited-for-next-year-s-super-bowl-halftime-show-",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18092857544705851"
+    },
+    {
+      "file": "2720-people-must-be-excited-for-next-year-s-super-bowl-halftime-show-.json",
+      "id": "2720-people-must-be-excited-for-next-year-s-super-bowl-halftime-show-",
+      "platform": "instagram",
+      "status": "published",
+      "media_id": "17959397958348065",
+      "content_type": "video"
     }
   ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

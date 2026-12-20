@@ -1,6 +1,6 @@
 {
-  "reserve_count": 46,
-  "reserve_hours": 23,
+  "reserve_count": 45,
+  "reserve_hours": 22.5,
   "reserve_low": false,
   "queue_empty": false,
   "overdue": false,
@@ -9,12 +9,9 @@
   "processing": [],
   "blocked": false,
   "threads_pending": true,
-  "threads_video_overdue": false,
+  "threads_video_overdue": true,
   "threads_blocked": false,
   "ready": [
-    "2732-ddg-has-officially-put-reggie-s-best-friend-craig-in-the-spotlig",
-    "2733-there-are-no-easy-decisions-for-az-chike-here-after-releasing-on",
-    "2734-a-judge-ruled-fredo-bang-must-testify-in-ynw-melly-s-double-mrde",
     "2735-denzel-curry-x-turnstile-would-go-extremely-hard-in-a-reddit-ama",
     "2736-sauce-walka-will-spend-christmas-and-new-years-in-federal-custod",
     "2737-after-spending-a-decade-away-king-trellyi-4eign-is-stepping-back",
@@ -57,10 +54,12 @@
     "2774-sauce-walka-bond-hearing-set-for-january-2027",
     "2775-kai-cenat-was-clearly-not-having-it-after-catching-duke-dennis-r",
     "2776-breaking-news-sauce-walka-in-federal-court-here-s-his-lawyers-al",
-    "2777-lil-riah-lil-brazzy-linked-up-in-the-studio-last-night-to-cook-u"
+    "2777-lil-riah-lil-brazzy-linked-up-in-the-studio-last-night-to-cook-u",
+    "2778-oh-ice-spice-is-rich-rich-ice-spice-revealed-that-someone-got-ah",
+    "2779-ice-spice-knows-exactly-how-to-turn-a-moment-into-a-marketing-op"
   ],
-  "dispatch": false,
-  "reason": "cap_held",
-  "checked_at": "2026-12-20T13:51:04.948Z",
+  "dispatch": true,
+  "reason": "missed_threads_video_window",
+  "checked_at": "2026-12-20T17:58:26.526Z",
   "deferred": []
 }

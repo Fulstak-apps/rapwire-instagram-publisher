@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T16:18:50.461Z",
+  "checked_at": "2026-12-20T16:23:38.265Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,15 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-20T16:48:13.595Z",
-  "publications": [
-    {
-      "file": "2732-ddg-has-officially-put-reggie-s-best-friend-craig-in-the-spotlig.json",
-      "id": "2732-ddg-has-officially-put-reggie-s-best-friend-craig-in-the-spotlig",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "18103667576445972"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

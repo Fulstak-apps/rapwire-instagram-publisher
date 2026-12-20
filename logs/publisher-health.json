@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T15:13:03.146Z",
+  "checked_at": "2026-12-20T15:18:14.070Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-20T15:05:58.674Z",
-    "usage": 15,
+    "usage": 16,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-20T15:20:58.674Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-20T15:15:19.529Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-20T16:48:13.595Z",
+  "publications": [
+    {
+      "file": "2737-after-spending-a-decade-away-king-trellyi-4eign-is-stepping-back.json",
+      "id": "2737-after-spending-a-decade-away-king-trellyi-4eign-is-stepping-back",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18131912957298838"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

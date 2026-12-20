@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T19:26:29.933Z",
+  "checked_at": "2026-12-20T19:31:11.100Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,15 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-20T19:54:55.902Z",
-  "publications": [
-    {
-      "file": "2735-denzel-curry-x-turnstile-would-go-extremely-hard-in-a-reddit-ama.json",
-      "id": "2735-denzel-curry-x-turnstile-would-go-extremely-hard-in-a-reddit-ama",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "18150643507582932"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

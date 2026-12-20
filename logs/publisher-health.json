@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T22:01:58.541Z",
+  "checked_at": "2026-12-20T22:07:08.756Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-20T21:52:03.150Z",
-    "usage": 15,
+    "usage": 16,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-20T22:07:03.150Z",
@@ -54,16 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-20T21:56:21.246Z",
-  "publications": [],
-  "failures": [
+  "threads_next_eligible_at": "2026-12-20T23:37:08.043Z",
+  "publications": [
     {
-      "file": "2742-90-sitcoms-used-to-be-lit-remember-this.json",
-      "id": "2742-90-sitcoms-used-to-be-lit-remember-this",
+      "file": "2743-how-much-you-giving-family-friends-if-you-hit-for-3m-right-befor.json",
+      "id": "2743-how-much-you-giving-family-friends-if-you-hit-for-3m-right-befor",
       "platform": "threads",
-      "status": "failed",
-      "error": "threads: ERROR; retry after 2026-12-20T22:31:58.085Z: UNKNOWN"
+      "status": "published",
+      "media_id": "18112702919256490"
     }
   ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

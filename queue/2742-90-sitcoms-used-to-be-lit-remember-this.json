@@ -1,6 +1,6 @@
 {
   "id": "2742-90-sitcoms-used-to-be-lit-remember-this",
-  "status": "ready",
+  "status": "paused",
   "publish_priority": 50,
   "date": "2026-12-18",
   "timezone": "America/Detroit",
@@ -48,5 +48,6 @@
   "threads_container_failures": 1,
   "threads_previous_container_id": "18120437468179906",
   "threads_retry_at": "2026-12-20T22:31:58.299Z",
-  "threads_error": "threads: ERROR; retry after 2026-12-20T22:31:58.085Z: UNKNOWN"
+  "threads_error": "threads: ERROR; retry after 2026-12-20T22:31:58.085Z: UNKNOWN",
+  "stale_reason": "Unparseable source publication date; held to prevent stale news from publishing."
 }

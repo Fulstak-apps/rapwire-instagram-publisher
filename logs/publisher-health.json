@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T19:36:08.209Z",
+  "checked_at": "2026-12-20T20:26:21.734Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-20T19:26:04.970Z",
+    "checked_at": "2026-12-20T20:24:05.752Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-20T19:41:04.970Z",
+    "next_check_at": "2026-12-20T20:39:05.752Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-20T19:23:54.679Z",
-    "usage": 15,
+    "checked_at": "2026-12-20T20:24:06.319Z",
+    "usage": 16,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-20T19:38:54.679Z",
+    "next_check_at": "2026-12-20T20:39:06.319Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-20T19:54:55.902Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-20T21:56:21.246Z",
+  "publications": [
+    {
+      "file": "2740-a-new-vision-for-the-future-of-cinema-check-out-the-latest-tease.json",
+      "id": "2740-a-new-vision-for-the-future-of-cinema-check-out-the-latest-tease",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18057403484814184"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T21:56:53.238Z",
+  "checked_at": "2026-12-20T22:01:58.541Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -56,6 +56,14 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-20T21:56:21.246Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2742-90-sitcoms-used-to-be-lit-remember-this.json",
+      "id": "2742-90-sitcoms-used-to-be-lit-remember-this",
+      "platform": "threads",
+      "status": "failed",
+      "error": "threads: ERROR; retry after 2026-12-20T22:31:58.085Z: UNKNOWN"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

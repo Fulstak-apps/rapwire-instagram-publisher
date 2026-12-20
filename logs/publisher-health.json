@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T06:58:59.697Z",
+  "checked_at": "2026-12-20T07:02:46.502Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -26,16 +26,16 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 12,
+    "instagram_usage": 11,
     "platform_quota_usage": 12,
-    "instagram_remaining": 0,
+    "instagram_remaining": 1,
     "reserved_story_slots": 1,
-    "next_feed_eligible_at": "2026-12-20T07:00:15.470Z",
-    "next_budget_eligible_at": "2026-12-20T07:00:15.470Z",
+    "next_feed_eligible_at": "2026-12-20T06:46:15.502Z",
+    "next_budget_eligible_at": null,
     "feed_allowed": false,
-    "story_allowed": false
+    "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -56,6 +56,14 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-20T07:28:31.909Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2721-tampa-bay-buccaneers-running-back-bucky-irving-went-live-on-inst.json",
+      "id": "2721-tampa-bay-buccaneers-running-back-bucky-irving-went-live-on-inst",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "instagram_story: ERROR; media refresh required after 3 failed containers"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

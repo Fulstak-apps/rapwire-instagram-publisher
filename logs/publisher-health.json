@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T20:30:21.988Z",
+  "checked_at": "2026-12-21T20:34:56.569Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,8 +35,8 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
-  "threads_steps": 1,
+  "instagram_steps": 0,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,23 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-21T22:00:07.999Z",
-  "publications": [
-    {
-      "file": "2763-n3on-makes-a-nigerian-waitress-break-down-in-tears-after-giving-.json",
-      "id": "2763-n3on-makes-a-nigerian-waitress-break-down-in-tears-after-giving-",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18084166196720995"
-    },
-    {
-      "file": "2763-n3on-makes-a-nigerian-waitress-break-down-in-tears-after-giving-.json",
-      "id": "2763-n3on-makes-a-nigerian-waitress-break-down-in-tears-after-giving-",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18117269234579115",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

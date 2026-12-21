@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T01:10:16.295Z",
+  "checked_at": "2026-12-21T01:15:49.133Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-21T01:00:06.900Z",
-    "usage": 12,
+    "checked_at": "2026-12-21T01:15:47.755Z",
+    "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-21T01:15:06.900Z",
+    "next_check_at": "2026-12-21T01:30:47.755Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,17 +26,17 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 12,
-    "platform_quota_usage": 12,
-    "instagram_remaining": 0,
+    "instagram_usage": 11,
+    "platform_quota_usage": 11,
+    "instagram_remaining": 1,
     "reserved_story_slots": 1,
-    "next_feed_eligible_at": "2026-12-21T01:14:03.777Z",
-    "next_budget_eligible_at": "2026-12-21T01:14:03.777Z",
+    "next_feed_eligible_at": "2026-12-21T01:09:37.693Z",
+    "next_budget_eligible_at": null,
     "feed_allowed": false,
-    "story_allowed": false
+    "story_allowed": true
   },
-  "instagram_steps": 0,
-  "threads_steps": 1,
+  "instagram_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-21T01:03:27.230Z",
-    "usage": 15,
+    "usage": 16,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-21T01:18:27.230Z",
@@ -54,7 +54,7 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-21T01:09:44.788Z",
+  "threads_next_eligible_at": "2026-12-21T02:43:39.774Z",
   "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."

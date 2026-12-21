@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T18:14:13.033Z",
+  "checked_at": "2026-12-21T18:19:19.485Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-21T18:07:05.499Z",
-    "usage": 15,
+    "usage": 16,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-21T18:22:05.499Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-21T18:16:48.023Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-21T19:49:19.084Z",
+  "publications": [
+    {
+      "file": "2761-canada-s-own-dillon-brooks-the-nba-s-biggest-supervillain-is-goi.json",
+      "id": "2761-canada-s-own-dillon-brooks-the-nba-s-biggest-supervillain-is-goi",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18669615391019969"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

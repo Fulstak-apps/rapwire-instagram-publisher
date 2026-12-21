@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T12:01:09.810Z",
+  "checked_at": "2026-12-21T12:06:00.654Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-21T11:48:36.542Z",
-    "usage": 15,
+    "checked_at": "2026-12-21T12:03:40.290Z",
+    "usage": 16,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-21T12:03:36.542Z",
+    "next_check_at": "2026-12-21T12:18:40.290Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-21T12:03:03.284Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-21T13:36:00.307Z",
+  "publications": [
+    {
+      "file": "2757-doomsday-deleted-scenes-by-me.json",
+      "id": "2757-doomsday-deleted-scenes-by-me",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18143963176616011"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

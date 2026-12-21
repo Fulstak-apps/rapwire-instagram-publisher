@@ -1,6 +1,6 @@
 {
-  "reserve_count": 42,
-  "reserve_hours": 21,
+  "reserve_count": 35,
+  "reserve_hours": 17.5,
   "reserve_low": false,
   "queue_empty": false,
   "overdue": false,
@@ -9,17 +9,9 @@
   "processing": [],
   "blocked": false,
   "threads_pending": true,
-  "threads_video_overdue": true,
+  "threads_video_overdue": false,
   "threads_blocked": false,
   "ready": [
-    "2745-doomsday-deleted-scenes-by-me",
-    "2746-mellobuckzz-x-10kkobee-unreleased-prod-by-chicago-free",
-    "2747-wale-performs-power-problems-from-his-grammy-nominated-album-eve",
-    "2748-things-nearly-took-a-very-ugly-turn-at-the-misfits-event-when-ad",
-    "2749-cleveland-s-got-one-cleveland-artists-and-snapped-on-let-s-go-tu",
-    "2750-swavay-is-really-out-here-outrapping-half-the-game-right-now-the",
-    "2751-when-saysothemac-opened-up-about-being-sh-and-pronounced-d-d-for",
-    "2752-chicago-has-some-all-time-classics-picked-between-some-of-chi-to",
     "2753-reggie-had-an-interesting-reaction-when-he-was-asked-whether-he-",
     "2754-nevaeh-akira-has-quickly-become-a-recognizable-personality-in-on",
     "2755-soulja-boy-celebrates-his-2008-hit-kiss-me-thru-the-phone-featur",
@@ -53,10 +45,11 @@
     "2783-kai-cenat-and-fanum-recently-opened-up-about-why-they-believe-am",
     "2784-deionsanders-is-making-it-clear-that-when-it-comes-to-his-family",
     "2785-i-do-not-expect-anything-from-people-even-if-yet-gave-me-their-w",
-    "2786-new-wave-alert-could-million-dollar-sinners-an-emerging-independ"
+    "2786-new-wave-alert-could-million-dollar-sinners-an-emerging-independ",
+    "2787-breaking-bobby-lytes-legally-known-as-bobby-nico-wade-has-been-a"
   ],
-  "dispatch": true,
-  "reason": "missed_threads_video_window",
-  "checked_at": "2026-12-21T00:20:01.248Z",
+  "dispatch": false,
+  "reason": "cap_held",
+  "checked_at": "2026-12-21T05:53:29.948Z",
   "deferred": []
 }

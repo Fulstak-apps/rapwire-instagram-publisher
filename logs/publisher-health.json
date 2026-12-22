@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T01:17:17.614Z",
+  "checked_at": "2026-12-22T01:22:40.496Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-22T01:10:10.561Z",
+    "checked_at": "2026-12-22T01:22:30.774Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-22T01:25:10.561Z",
+    "next_check_at": "2026-12-22T01:37:30.774Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -29,14 +29,14 @@
     "instagram_usage": 12,
     "platform_quota_usage": 12,
     "instagram_remaining": 0,
-    "reserved_story_slots": 0,
-    "next_feed_eligible_at": "2026-12-22T01:18:28.719Z",
-    "next_budget_eligible_at": "2026-12-22T01:18:28.719Z",
+    "reserved_story_slots": 1,
+    "next_feed_eligible_at": "2026-12-22T02:52:39.889Z",
+    "next_budget_eligible_at": "2026-12-22T02:51:11.906Z",
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 0,
-  "threads_steps": 0,
+  "instagram_steps": 1,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,17 +45,26 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-22T01:05:07.411Z",
-    "usage": 15,
+    "checked_at": "2026-12-22T01:20:19.441Z",
+    "usage": 14,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-22T01:20:07.411Z",
+    "next_check_at": "2026-12-22T01:35:19.441Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-22T01:21:46.965Z",
-  "publications": [],
+  "publications": [
+    {
+      "file": "2770-drake-really-needs-to-start-streaming-more-often-between-future-.json",
+      "id": "2770-drake-really-needs-to-start-streaming-more-often-between-future-",
+      "platform": "instagram",
+      "status": "published",
+      "media_id": "17997825777096417",
+      "content_type": "video"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

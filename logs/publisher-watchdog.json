@@ -1,10 +1,10 @@
 {
-  "reserve_count": 28,
-  "reserve_hours": 14,
+  "reserve_count": 27,
+  "reserve_hours": 13.5,
   "reserve_low": false,
   "queue_empty": false,
   "overdue": true,
-  "cap_held": false,
+  "cap_held": true,
   "health_stale": true,
   "processing": [],
   "blocked": false,
@@ -12,7 +12,6 @@
   "threads_video_overdue": true,
   "threads_blocked": false,
   "ready": [
-    "2779-ice-spice-knows-exactly-how-to-turn-a-moment-into-a-marketing-op",
     "2780-kai-cenat-and-the-amp-crew-were-not-expecting-reggie-and-james-m",
     "2781-drake-brought-out-his-italian-positivity-coach-on-his-stream-6",
     "2782-ice-spice-might-be-a-marketing-genius",
@@ -43,6 +42,6 @@
   ],
   "dispatch": true,
   "reason": "missed_threads_video_window",
-  "checked_at": "2026-12-22T17:11:37.595Z",
+  "checked_at": "2026-12-22T21:55:43.155Z",
   "deferred": []
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T01:22:40.496Z",
+  "checked_at": "2026-12-22T01:27:35.276Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,8 +35,8 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
-  "threads_steps": 1,
+  "instagram_steps": 0,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-22T01:20:19.441Z",
-    "usage": 14,
+    "usage": 15,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-22T01:35:19.441Z",
@@ -54,17 +54,8 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-22T01:21:46.965Z",
-  "publications": [
-    {
-      "file": "2770-drake-really-needs-to-start-streaming-more-often-between-future-.json",
-      "id": "2770-drake-really-needs-to-start-streaming-more-often-between-future-",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "17997825777096417",
-      "content_type": "video"
-    }
-  ],
+  "threads_next_eligible_at": "2026-12-22T02:55:28.427Z",
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T23:20:31.347Z",
+  "checked_at": "2026-12-23T23:24:55.881Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,16 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-24T00:17:33.777Z",
-  "publications": [
-    {
-      "file": "2797-fetty-wap-previewed-a-new-song-how-does-it-sound-to-y-all-fettyw.json",
-      "id": "2797-fetty-wap-previewed-a-new-song-how-does-it-sound-to-y-all-fettyw",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "17933833209185271",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

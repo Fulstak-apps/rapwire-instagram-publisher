@@ -1,6 +1,6 @@
 {
   "id": "2785-i-do-not-expect-anything-from-people-even-if-yet-gave-me-their-w",
-  "status": "ready",
+  "status": "paused",
   "publish_priority": 50,
   "date": "2026-12-21",
   "timezone": "America/Detroit",
@@ -42,5 +42,6 @@
   "source_caption_text": "I do not expect anything from people. Even if yet gave me their word. People will select themselves 10 times out of 10.",
   "caption_checked_at": "2026-12-21T00:01:07.214Z",
   "media_capture_evidence": "unique-complete-stream-duration-dimensions-v1",
-  "source_video_duration": 102.03333333333333
+  "source_video_duration": 102.03333333333333,
+  "stale_reason": "Unparseable source publication date; held to prevent stale news from publishing."
 }

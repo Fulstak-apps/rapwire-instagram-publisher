@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T03:29:38.655Z",
+  "checked_at": "2026-12-23T03:34:13.171Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,8 +35,8 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 1,
-  "threads_steps": 1,
+  "instagram_steps": 0,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,22 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-23T04:59:27.345Z",
-  "publications": [
-    {
-      "file": "2788-venus-williams-celebrates-getting-married.json",
-      "id": "2788-venus-williams-celebrates-getting-married",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18381154849240506"
-    },
-    {
-      "file": "2787-breaking-bobby-lytes-legally-known-as-bobby-nico-wade-has-been-a.json",
-      "id": "2787-breaking-bobby-lytes-legally-known-as-bobby-nico-wade-has-been-a",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "18100793219698168"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

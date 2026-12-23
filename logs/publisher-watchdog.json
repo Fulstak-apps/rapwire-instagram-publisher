@@ -1,10 +1,10 @@
 {
-  "reserve_count": 27,
-  "reserve_hours": 13.5,
-  "reserve_low": false,
+  "reserve_count": 22,
+  "reserve_hours": 11,
+  "reserve_low": true,
   "queue_empty": false,
   "overdue": true,
-  "cap_held": true,
+  "cap_held": false,
   "health_stale": true,
   "processing": [],
   "blocked": false,
@@ -12,11 +12,6 @@
   "threads_video_overdue": true,
   "threads_blocked": false,
   "ready": [
-    "2780-kai-cenat-and-the-amp-crew-were-not-expecting-reggie-and-james-m",
-    "2781-drake-brought-out-his-italian-positivity-coach-on-his-stream-6",
-    "2782-ice-spice-might-be-a-marketing-genius",
-    "2783-kai-cenat-and-fanum-recently-opened-up-about-why-they-believe-am",
-    "2784-deionsanders-is-making-it-clear-that-when-it-comes-to-his-family",
     "2785-i-do-not-expect-anything-from-people-even-if-yet-gave-me-their-w",
     "2786-new-wave-alert-could-million-dollar-sinners-an-emerging-independ",
     "2787-breaking-bobby-lytes-legally-known-as-bobby-nico-wade-has-been-a",
@@ -42,6 +37,6 @@
   ],
   "dispatch": true,
   "reason": "missed_threads_video_window",
-  "checked_at": "2026-12-22T21:55:43.155Z",
+  "checked_at": "2026-12-23T01:51:24.625Z",
   "deferred": []
 }

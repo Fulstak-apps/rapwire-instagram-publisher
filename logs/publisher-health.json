@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T23:14:57.179Z",
+  "checked_at": "2026-12-23T23:20:31.347Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-23T23:14:55.604Z",
-    "usage": 10,
+    "checked_at": "2026-12-23T23:20:18.365Z",
+    "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-23T23:29:55.604Z",
+    "next_check_at": "2026-12-23T23:35:18.365Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,14 +26,14 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 10,
-    "platform_quota_usage": 10,
-    "instagram_remaining": 2,
+    "instagram_usage": 12,
+    "platform_quota_usage": 12,
+    "instagram_remaining": 0,
     "reserved_story_slots": 1,
-    "next_feed_eligible_at": "2026-12-23T19:19:07.812Z",
-    "next_budget_eligible_at": null,
-    "feed_allowed": true,
-    "story_allowed": true
+    "next_feed_eligible_at": "2026-12-24T03:22:28.651Z",
+    "next_budget_eligible_at": "2026-12-24T03:22:28.651Z",
+    "feed_allowed": false,
+    "story_allowed": false
   },
   "instagram_steps": 1,
   "threads_steps": 0,
@@ -55,7 +55,16 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-24T00:17:33.777Z",
-  "publications": [],
+  "publications": [
+    {
+      "file": "2797-fetty-wap-previewed-a-new-song-how-does-it-sound-to-y-all-fettyw.json",
+      "id": "2797-fetty-wap-previewed-a-new-song-how-does-it-sound-to-y-all-fettyw",
+      "platform": "instagram",
+      "status": "published",
+      "media_id": "17933833209185271",
+      "content_type": "video"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

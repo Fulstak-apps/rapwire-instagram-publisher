@@ -1,6 +1,6 @@
 {
-  "reserve_count": 29,
-  "reserve_hours": 14.5,
+  "reserve_count": 32,
+  "reserve_hours": 16,
   "reserve_low": false,
   "queue_empty": false,
   "overdue": false,
@@ -9,12 +9,9 @@
   "processing": [],
   "blocked": false,
   "threads_pending": true,
-  "threads_video_overdue": false,
+  "threads_video_overdue": true,
   "threads_blocked": false,
   "ready": [
-    "2791-ddg-s-20-000-trapped-in-the-box-challenge-includes-live-bug-eati",
-    "2792-i-m-not-forgiving-anybody-and-will-take-that-to-the-very-end-bei",
-    "2793-canada-s-own-dillon-brooks-the-nba-s-biggest-supervillain-is-goi",
     "2794-yung-wolf-is-getting-some-serious-recognition-from-fans-with-man",
     "2795-max-b-is-showing-love-and-giving-credit-where-it-s-due-putting-h",
     "2796-1738-has-become-a-hip-hop-staple-from-fetty-wap-to-notorious-b-i",
@@ -40,10 +37,16 @@
     "2816-the-next-film-from-obsession-director-curry-barker-is-anything-b",
     "2817-from-curry-barker-the-director-of-obsession-comes-anything-but-g",
     "2818-alien-hordes-genetically-enhanced-soldiers-and-bullet-hell-mayhe",
-    "2819-i-don-t-envy-anyone-having-to-make-this-choice-was-forced-by-to-"
+    "2819-i-don-t-envy-anyone-having-to-make-this-choice-was-forced-by-to-",
+    "2820-looze-cannon-announces-he-s-retiring-a-fan-favorite-character-fr",
+    "2821-andr-3000-links-up-with-k-pop-group-bts-j-hope-shared-a-tiktok-o",
+    "2822-no-cap-threw-out-summyah-like-jazzy-jeff-in-fresh-prince",
+    "2823-summyah-gets-put-out-the-house-by-no-cap",
+    "2824-what-makes-this-moment-so-special-is-that-neon-didn-t-forget-som",
+    "2825-xaviersobased-and-lil-uzi-vert-link-up-for-a-skate-session-at-va"
   ],
-  "dispatch": false,
-  "reason": "cap_held",
-  "checked_at": "2026-12-23T15:19:49.913Z",
+  "dispatch": true,
+  "reason": "missed_threads_video_window",
+  "checked_at": "2026-12-23T20:45:59.359Z",
   "deferred": []
 }

@@ -1,6 +1,6 @@
 {
-  "reserve_count": 25,
-  "reserve_hours": 12.5,
+  "reserve_count": 29,
+  "reserve_hours": 14.5,
   "reserve_low": false,
   "queue_empty": false,
   "overdue": false,
@@ -9,10 +9,9 @@
   "processing": [],
   "blocked": false,
   "threads_pending": true,
-  "threads_video_overdue": true,
+  "threads_video_overdue": false,
   "threads_blocked": false,
   "ready": [
-    "2790-two-iconic-songs-from-two-iconic-rappers-on-sound-check-made-pic",
     "2791-ddg-s-20-000-trapped-in-the-box-challenge-includes-live-bug-eati",
     "2792-i-m-not-forgiving-anybody-and-will-take-that-to-the-very-end-bei",
     "2793-canada-s-own-dillon-brooks-the-nba-s-biggest-supervillain-is-goi",
@@ -36,10 +35,15 @@
     "2811-in-an-unexpected-and-heartbreaking-moment-blueface-came-across-f",
     "2812-blueface-had-an-unexpected-full-circle-moment-after-randomly-cro",
     "2813-can-t-lie-this-shit-drives-better-than-most-humans",
-    "2814-tylil-is-making-it-clear-that-he-wouldn-t-hesitate-to-step-into-"
+    "2814-tylil-is-making-it-clear-that-he-wouldn-t-hesitate-to-step-into-",
+    "2815-blueface-s-girlfriend-ashley-started-crying-and-getting-emotiona",
+    "2816-the-next-film-from-obsession-director-curry-barker-is-anything-b",
+    "2817-from-curry-barker-the-director-of-obsession-comes-anything-but-g",
+    "2818-alien-hordes-genetically-enhanced-soldiers-and-bullet-hell-mayhe",
+    "2819-i-don-t-envy-anyone-having-to-make-this-choice-was-forced-by-to-"
   ],
-  "dispatch": true,
-  "reason": "missed_threads_video_window",
-  "checked_at": "2026-12-23T07:55:38.948Z",
+  "dispatch": false,
+  "reason": "cap_held",
+  "checked_at": "2026-12-23T15:19:49.913Z",
   "deferred": []
 }

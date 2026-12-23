@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T06:31:35.861Z",
+  "checked_at": "2026-12-23T06:36:38.450Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,8 +35,8 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
-  "threads_steps": 0,
+  "instagram_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-23T06:31:22.369Z",
-    "usage": 8,
+    "usage": 9,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-23T06:46:22.369Z",
@@ -54,15 +54,14 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-23T06:33:26.347Z",
+  "threads_next_eligible_at": "2026-12-23T08:06:37.979Z",
   "publications": [
     {
-      "file": "2789-dj-ye-is-back.json",
-      "id": "2789-dj-ye-is-back",
-      "platform": "instagram",
+      "file": "2790-two-iconic-songs-from-two-iconic-rappers-on-sound-check-made-pic.json",
+      "id": "2790-two-iconic-songs-from-two-iconic-rappers-on-sound-check-made-pic",
+      "platform": "threads",
       "status": "published",
-      "media_id": "18122044618832642",
-      "content_type": "video"
+      "media_id": "18183464335452295"
     }
   ],
   "failures": [],

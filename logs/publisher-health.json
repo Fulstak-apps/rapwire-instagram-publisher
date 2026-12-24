@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T15:05:29.558Z",
+  "checked_at": "2026-12-24T15:10:35.534Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -56,14 +56,6 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-24T15:45:18.595Z",
   "publications": [],
-  "failures": [
-    {
-      "file": "2806-ynw-melly-denied-bond-and-the-state-is-denied-a-stay-headed-to-t.json",
-      "id": "2806-ynw-melly-denied-bond-and-the-state-is-denied-a-stay-headed-to-t",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "instagram_story: ERROR; retry after 2026-12-24T16:05:29.092Z: Error: Media upload has failed with error code 2207085"
-    }
-  ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

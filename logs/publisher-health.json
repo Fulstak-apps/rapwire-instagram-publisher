@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T08:50:52.034Z",
+  "checked_at": "2026-12-24T10:02:49.390Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-24T08:50:30.876Z",
+    "checked_at": "2026-12-24T10:02:48.251Z",
     "usage": 10,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-24T09:05:30.876Z",
+    "next_check_at": "2026-12-24T10:17:48.251Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": true
   },
   "instagram_steps": 1,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,33 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-24T08:48:16.452Z",
-    "usage": 13,
+    "checked_at": "2026-12-24T10:00:41.442Z",
+    "usage": 12,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-24T09:03:16.452Z",
+    "next_check_at": "2026-12-24T10:15:41.442Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-24T10:20:51.166Z",
-  "publications": [
-    {
-      "file": "2805-you-can-t-knock-ja-z-s-hustle-continues-to-build-hype-for-the-su.json",
-      "id": "2805-you-can-t-knock-ja-z-s-hustle-continues-to-build-hype-for-the-su",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18019090562761063",
-      "content_type": "video"
-    },
-    {
-      "file": "2806-ynw-melly-denied-bond-and-the-state-is-denied-a-stay-headed-to-t.json",
-      "id": "2806-ynw-melly-denied-bond-and-the-state-is-denied-a-stay-headed-to-t",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "17913512553330926"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

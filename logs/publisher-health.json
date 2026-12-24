@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T17:23:09.198Z",
+  "checked_at": "2026-12-24T17:28:05.257Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-24T17:10:58.536Z",
+    "checked_at": "2026-12-24T17:28:04.800Z",
     "usage": 13,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-24T17:25:58.536Z",
+    "next_check_at": "2026-12-24T17:43:04.800Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-24T18:53:08.750Z",
-  "publications": [
-    {
-      "file": "2810-shop-with-a-cop-was-a-amazing-giveback-and-i-want-to-think-fores.json",
-      "id": "2810-shop-with-a-cop-was-a-amazing-giveback-and-i-want-to-think-fores",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18115068515258408"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

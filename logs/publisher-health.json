@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T17:15:53.271Z",
+  "checked_at": "2026-12-24T17:23:09.198Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-24T17:06:06.486Z",
+    "checked_at": "2026-12-24T17:23:01.382Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-24T17:21:06.486Z",
+    "next_check_at": "2026-12-24T17:38:01.382Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-24T17:10:58.536Z",
-    "usage": 12,
+    "usage": 13,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-24T17:25:58.536Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-24T17:20:06.607Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-24T18:53:08.750Z",
+  "publications": [
+    {
+      "file": "2810-shop-with-a-cop-was-a-amazing-giveback-and-i-want-to-think-fores.json",
+      "id": "2810-shop-with-a-cop-was-a-amazing-giveback-and-i-want-to-think-fores",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18115068515258408"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

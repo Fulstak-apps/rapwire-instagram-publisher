@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T00:17:46.950Z",
+  "checked_at": "2026-12-25T00:22:39.943Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-25T00:07:25.691Z",
-    "usage": 12,
+    "checked_at": "2026-12-25T00:22:33.170Z",
+    "usage": 13,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-25T00:22:25.691Z",
+    "next_check_at": "2026-12-25T00:37:33.170Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-25T00:19:38.564Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-25T01:52:39.583Z",
+  "publications": [
+    {
+      "file": "2814-tylil-is-making-it-clear-that-he-wouldn-t-hesitate-to-step-into-.json",
+      "id": "2814-tylil-is-making-it-clear-that-he-wouldn-t-hesitate-to-step-into-",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18027553415954791"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

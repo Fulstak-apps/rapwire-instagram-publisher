@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T16:37:59.454Z",
+  "checked_at": "2026-12-25T16:42:53.847Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-25T16:32:49.872Z",
+    "checked_at": "2026-12-25T16:42:47.399Z",
     "usage": 9,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-25T16:47:49.872Z",
+    "next_check_at": "2026-12-25T16:57:47.399Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-25T16:25:26.511Z",
+    "checked_at": "2026-12-25T16:40:36.547Z",
     "usage": 12,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-25T16:40:26.511Z",
+    "next_check_at": "2026-12-25T16:55:36.547Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-25T17:40:27.007Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2816-the-next-film-from-obsession-director-curry-barker-is-anything-b.json",
+      "id": "2816-the-next-film-from-obsession-director-curry-barker-is-anything-b",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AqTQsuGix1YQXLvzZTVZtE_\"}}"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

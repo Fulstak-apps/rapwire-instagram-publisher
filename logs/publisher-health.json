@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T15:47:34.499Z",
+  "checked_at": "2026-12-25T15:52:22.351Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-25T15:37:02.206Z",
-    "usage": 8,
+    "checked_at": "2026-12-25T15:52:17.270Z",
+    "usage": 7,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-25T15:52:02.206Z",
+    "next_check_at": "2026-12-25T16:07:17.270Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -27,7 +27,7 @@
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
     "instagram_usage": 7,
-    "platform_quota_usage": 8,
+    "platform_quota_usage": 7,
     "instagram_remaining": 5,
     "reserved_story_slots": 0,
     "next_feed_eligible_at": "2026-12-25T16:09:30.380Z",
@@ -58,11 +58,11 @@
   "publications": [],
   "failures": [
     {
-      "file": "2818-alien-hordes-genetically-enhanced-soldiers-and-bullet-hell-mayhe.json",
-      "id": "2818-alien-hordes-genetically-enhanced-soldiers-and-bullet-hell-mayhe",
+      "file": "2810-shop-with-a-cop-was-a-amazing-giveback-and-i-want-to-think-fores.json",
+      "id": "2810-shop-with-a-cop-was-a-amazing-giveback-and-i-want-to-think-fores",
       "platform": "instagram_story",
       "status": "failed",
-      "error": "instagram_story: ERROR; retry after 2026-12-25T16:47:33.775Z: Error: Media upload has failed with error code 2207032"
+      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AabxHhP1tOxV-C8mbMirUjV\"}}"
     }
   ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."

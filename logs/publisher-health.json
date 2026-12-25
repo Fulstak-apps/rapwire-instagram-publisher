@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T05:47:58.625Z",
+  "checked_at": "2026-12-25T05:55:50.519Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-25T05:45:43.833Z",
+    "checked_at": "2026-12-25T05:55:49.252Z",
     "usage": 10,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-25T06:00:43.833Z",
+    "next_check_at": "2026-12-25T06:10:49.252Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": true
   },
   "instagram_steps": 1,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,23 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-25T07:17:57.800Z",
-  "publications": [
-    {
-      "file": "2817-from-curry-barker-the-director-of-obsession-comes-anything-but-g.json",
-      "id": "2817-from-curry-barker-the-director-of-obsession-comes-anything-but-g",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18032501840939997"
-    }
-  ],
-  "failures": [
-    {
-      "file": "2808-these-the-hardest-unsigned-young-artists-in-austin-tx-rn.json",
-      "id": "2808-these-the-hardest-unsigned-young-artists-in-austin-tx-rn",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "instagram_story: ERROR; retry after 2026-12-25T06:47:58.047Z: Error: Media upload has failed with error code 2207032"
-    }
-  ],
+  "publications": [],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

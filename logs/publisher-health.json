@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T15:52:22.351Z",
+  "checked_at": "2026-12-25T15:57:08.908Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-25T15:40:00.067Z",
-    "usage": 12,
+    "checked_at": "2026-12-25T15:55:02.773Z",
+    "usage": 11,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-25T15:55:00.067Z",
+    "next_check_at": "2026-12-25T16:10:02.773Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-25T16:06:34.103Z",
   "publications": [],
-  "failures": [
-    {
-      "file": "2810-shop-with-a-cop-was-a-amazing-giveback-and-i-want-to-think-fores.json",
-      "id": "2810-shop-with-a-cop-was-a-amazing-giveback-and-i-want-to-think-fores",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AabxHhP1tOxV-C8mbMirUjV\"}}"
-    }
-  ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

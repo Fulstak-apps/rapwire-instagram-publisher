@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T03:24:43.357Z",
+  "checked_at": "2026-12-25T03:30:02.687Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-25T03:12:34.088Z",
+    "checked_at": "2026-12-25T03:27:44.924Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-25T03:27:34.088Z",
+    "next_check_at": "2026-12-25T03:42:44.924Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-25T03:12:34.600Z",
-    "usage": 12,
+    "checked_at": "2026-12-25T03:27:45.515Z",
+    "usage": 13,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-25T03:27:34.600Z",
+    "next_check_at": "2026-12-25T03:42:45.515Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-25T03:26:57.821Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-25T05:00:01.606Z",
+  "publications": [
+    {
+      "file": "2816-the-next-film-from-obsession-director-curry-barker-is-anything-b.json",
+      "id": "2816-the-next-film-from-obsession-director-curry-barker-is-anything-b",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18461539294134980"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

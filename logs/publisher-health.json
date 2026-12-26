@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T01:16:43.092Z",
+  "checked_at": "2026-12-26T01:21:38.740Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -56,6 +56,14 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-26T01:51:21.177Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2829-watch-out-player-warning-shot-sent-he-started-it.json",
+      "id": "2829-watch-out-player-warning-shot-sent-he-started-it",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "instagram_story: ERROR; retry after 2026-12-26T02:21:38.305Z: Error: Media upload has failed with error code 2207032"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

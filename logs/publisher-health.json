@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T00:26:16.690Z",
+  "checked_at": "2026-12-26T00:30:58.585Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -58,11 +58,11 @@
   "publications": [],
   "failures": [
     {
-      "file": "2829-watch-out-player-warning-shot-sent-he-started-it.json",
-      "id": "2829-watch-out-player-warning-shot-sent-he-started-it",
+      "file": "2826-it-s-the-list-you-ve-been-waiting-for-is-here-with-his-six-favor.json",
+      "id": "2826-it-s-the-list-you-ve-been-waiting-for-is-here-with-his-six-favor",
       "platform": "instagram_story",
       "status": "failed",
-      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AQdzoewEkcEoe_9T4CIatAZ\"}}"
+      "error": "instagram_story: ERROR; retry after 2026-12-26T01:00:58.331Z: Error: Media upload has failed with error code 2207032"
     }
   ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."

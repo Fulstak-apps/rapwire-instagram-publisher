@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T12:46:45.840Z",
+  "checked_at": "2026-12-26T14:47:28.609Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-26T12:44:31.066Z",
+    "checked_at": "2026-12-26T14:47:18.838Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-26T12:59:31.066Z",
+    "next_check_at": "2026-12-26T15:02:18.838Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -29,13 +29,13 @@
     "instagram_usage": 12,
     "platform_quota_usage": 12,
     "instagram_remaining": 0,
-    "reserved_story_slots": 1,
-    "next_feed_eligible_at": "2026-12-26T14:39:30.380Z",
-    "next_budget_eligible_at": "2026-12-26T14:39:30.380Z",
+    "reserved_story_slots": 0,
+    "next_feed_eligible_at": "2026-12-26T16:12:49.045Z",
+    "next_budget_eligible_at": "2026-12-26T16:12:49.045Z",
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,23 +45,30 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-26T12:44:31.557Z",
+    "checked_at": "2026-12-26T14:44:59.845Z",
     "usage": 14,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-26T12:59:31.557Z",
+    "next_check_at": "2026-12-26T14:59:59.845Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-26T14:16:45.439Z",
+  "threads_next_eligible_at": "2026-12-26T16:17:17.124Z",
   "publications": [
     {
-      "file": "2838-ynw-melly-s-attorney-blasts-prosecutors-for-treating-the-rapper-.json",
-      "id": "2838-ynw-melly-s-attorney-blasts-prosecutors-for-treating-the-rapper-",
+      "file": "2839-young-the-president-working-beside-a-giant-in-the-game-give-it-b.json",
+      "id": "2839-young-the-president-working-beside-a-giant-in-the-game-give-it-b",
       "platform": "threads",
       "status": "published",
-      "media_id": "18677376625021398"
+      "media_id": "18043260887911049"
+    },
+    {
+      "file": "2833-a-ap-rocky-and-rihanna-made-a-stylish-appearance-together-as-the.json",
+      "id": "2833-a-ap-rocky-and-rihanna-made-a-stylish-appearance-together-as-the",
+      "platform": "instagram_story",
+      "status": "published",
+      "media_id": "18084123437415598"
     }
   ],
   "failures": [],

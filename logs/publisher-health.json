@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T08:47:55.811Z",
+  "checked_at": "2026-12-26T09:45:57.344Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-26T08:42:36.458Z",
-    "usage": 12,
+    "checked_at": "2026-12-26T09:43:47.919Z",
+    "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-26T08:57:36.458Z",
+    "next_check_at": "2026-12-26T09:58:47.919Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,16 +26,16 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 12,
-    "platform_quota_usage": 12,
-    "instagram_remaining": 0,
-    "reserved_story_slots": 1,
-    "next_feed_eligible_at": "2026-12-26T09:33:33.709Z",
-    "next_budget_eligible_at": "2026-12-26T09:33:33.709Z",
-    "feed_allowed": false,
-    "story_allowed": false
+    "instagram_usage": 11,
+    "platform_quota_usage": 11,
+    "instagram_remaining": 1,
+    "reserved_story_slots": 0,
+    "next_feed_eligible_at": "2026-12-26T03:28:35.883Z",
+    "next_budget_eligible_at": null,
+    "feed_allowed": true,
+    "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-26T08:42:37.026Z",
+    "checked_at": "2026-12-26T09:43:48.306Z",
     "usage": 13,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-26T08:57:37.026Z",
+    "next_check_at": "2026-12-26T09:58:48.306Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-26T10:14:49.984Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2829-watch-out-player-warning-shot-sent-he-started-it.json",
+      "id": "2829-watch-out-player-warning-shot-sent-he-started-it",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "instagram_story: ERROR; media refresh required after 3 failed containers"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

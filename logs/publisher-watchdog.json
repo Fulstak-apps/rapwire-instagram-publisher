@@ -1,20 +1,17 @@
 {
-  "reserve_count": 45,
-  "reserve_hours": 22.5,
+  "reserve_count": 44,
+  "reserve_hours": 22,
   "reserve_low": false,
   "queue_empty": false,
   "overdue": false,
   "cap_held": true,
-  "health_stale": false,
+  "health_stale": true,
   "processing": [],
   "blocked": false,
   "threads_pending": true,
-  "threads_video_overdue": false,
+  "threads_video_overdue": true,
   "threads_blocked": false,
   "ready": [
-    "2842-tobey-maguire-was-clearly-not-expecting-that-kind-of-question-th",
-    "2843-finish-the-lyric-tyler-the-creator-edition-hit-the-streets-to-se",
-    "2844-gta-vi-s-lucia-voice-actress-mannilperez-is-giving-fans-a-closer",
     "2845-is-sending-christmas-wishes-to-canadians-across-the-country-as-f",
     "2846-ye-shares-footage-from-his-wedding-including-bianca-censori-s-tr",
     "2847-jake-paul-has-been-ko-d-out-by-cedric-doumbe-in-a-shocking-turn-",
@@ -56,10 +53,12 @@
     "2883-50-cent-says-he-doing-a-floyd-mayweather-documentary",
     "2884-g-herbo-had-everybody-doing-a-double-take-this-christmas-after-g",
     "2885-nba-youngboy-i-see-why-you-left-the-states-and-only-had-lul-tim-",
-    "2886-blp-kosher-shows-off-his-new-hairstyle-without-his-wicks-in-his-"
+    "2886-blp-kosher-shows-off-his-new-hairstyle-without-his-wicks-in-his-",
+    "2887-boosie-badazz-definitely-isn-t-running-out-of-gas-on-the-highway",
+    "2888-druski-was-clearly-not-expecting-that-moment-after-hearing-dwayn"
   ],
-  "dispatch": false,
-  "reason": "cap_held",
-  "checked_at": "2026-12-26T19:46:06.416Z",
+  "dispatch": true,
+  "reason": "missed_threads_video_window",
+  "checked_at": "2026-12-26T23:03:02.209Z",
   "deferred": []
 }

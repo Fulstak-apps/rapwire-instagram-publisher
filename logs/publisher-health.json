@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T20:57:01.080Z",
+  "checked_at": "2026-12-26T21:02:24.345Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-26T20:56:59.641Z",
-    "usage": 11,
+    "checked_at": "2026-12-26T20:59:56.670Z",
+    "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-26T21:11:59.641Z",
+    "next_check_at": "2026-12-26T21:14:56.670Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,17 +26,17 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 11,
-    "platform_quota_usage": 11,
-    "instagram_remaining": 1,
-    "reserved_story_slots": 0,
-    "next_feed_eligible_at": "2026-12-26T20:56:19.793Z",
-    "next_budget_eligible_at": null,
-    "feed_allowed": true,
-    "story_allowed": true
+    "instagram_usage": 12,
+    "platform_quota_usage": 12,
+    "instagram_remaining": 0,
+    "reserved_story_slots": 1,
+    "next_feed_eligible_at": "2026-12-27T00:21:36.730Z",
+    "next_budget_eligible_at": "2026-12-27T00:21:36.730Z",
+    "feed_allowed": false,
+    "story_allowed": false
   },
-  "instagram_steps": 1,
-  "threads_steps": 0,
+  "instagram_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -46,7 +46,7 @@
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
     "checked_at": "2026-12-26T20:51:59.722Z",
-    "usage": 14,
+    "usage": 15,
     "total": 250,
     "blocked": false,
     "next_check_at": "2026-12-26T21:06:59.722Z",
@@ -54,8 +54,16 @@
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-26T20:59:06.596Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-26T22:32:23.925Z",
+  "publications": [
+    {
+      "file": "2843-finish-the-lyric-tyler-the-creator-edition-hit-the-streets-to-se.json",
+      "id": "2843-finish-the-lyric-tyler-the-creator-edition-hit-the-streets-to-se",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18016153488007925"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

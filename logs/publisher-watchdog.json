@@ -1,22 +1,17 @@
 {
-  "reserve_count": 45,
-  "reserve_hours": 22.5,
+  "reserve_count": 42,
+  "reserve_hours": 21,
   "reserve_low": false,
   "queue_empty": false,
   "overdue": false,
   "cap_held": true,
-  "health_stale": true,
+  "health_stale": false,
   "processing": [],
   "blocked": false,
   "threads_pending": true,
   "threads_video_overdue": true,
   "threads_blocked": false,
   "ready": [
-    "2828-travis-scott-drops-new-video-for-burn-this-sh-t-down-off-the-new",
-    "2829-watch-out-player-warning-shot-sent-he-started-it",
-    "2830-dillon-brooks-x-lyvechat-are-sending-you-to-toronto-one-winner-g",
-    "2831-shaq-son-want-to-stop-competing-wit-his-dad-for-tings-on-the-gra",
-    "2832-blueface-s-bm-jaidyn-alexis-buys-herself-a-christmas-present-mer",
     "2833-a-ap-rocky-and-rihanna-made-a-stylish-appearance-together-as-the",
     "2834-ynw-melly-s-lawyer-calls-out-prosecutors-for-treating-him-like-a",
     "2835-new-ye-production-tonight-greenscreen",
@@ -56,10 +51,12 @@
     "2869-cardi-b-is-bringing-a-whole-new-meaning-to-the-phrase-christmas-",
     "2870-bravo-the-bagchaser-blesses-woman-on-the-street-with-500-for-chr",
     "2871-merry-christmas-y-all-r-i-p-dmx",
-    "2872-jake-paul-speaks-after-suffering-brutal-knockout-loss"
+    "2872-jake-paul-speaks-after-suffering-brutal-knockout-loss",
+    "2873-merry-christmas-from-nipsey-hussle-the-marathon-team-nipsey-huss",
+    "2874-new-jersey-s-own-and-chicago-s-are-putting-two-different-worlds-"
   ],
   "dispatch": true,
   "reason": "missed_threads_video_window",
-  "checked_at": "2026-12-25T23:16:33.592Z",
+  "checked_at": "2026-12-26T03:04:18.458Z",
   "deferred": []
 }

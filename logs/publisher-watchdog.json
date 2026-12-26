@@ -1,20 +1,17 @@
 {
-  "reserve_count": 46,
-  "reserve_hours": 23,
+  "reserve_count": 43,
+  "reserve_hours": 21.5,
   "reserve_low": false,
   "queue_empty": false,
-  "overdue": true,
+  "overdue": false,
   "cap_held": true,
-  "health_stale": true,
+  "health_stale": false,
   "processing": [],
   "blocked": false,
   "threads_pending": true,
   "threads_video_overdue": true,
   "threads_blocked": false,
   "ready": [
-    "2833-a-ap-rocky-and-rihanna-made-a-stylish-appearance-together-as-the",
-    "2834-ynw-melly-s-lawyer-calls-out-prosecutors-for-treating-him-like-a",
-    "2835-new-ye-production-tonight-greenscreen",
     "2836-when-jpegmafia-wants-to-get-hype-before-a-show-he-s-putting-on-s",
     "2837-travis-scott-really-turned-gta-6-into-a-live-action-music-video-",
     "2838-ynw-melly-s-attorney-blasts-prosecutors-for-treating-the-rapper-",
@@ -61,6 +58,6 @@
   ],
   "dispatch": true,
   "reason": "missed_threads_video_window",
-  "checked_at": "2026-12-26T09:43:04.605Z",
+  "checked_at": "2026-12-26T15:54:07.951Z",
   "deferred": []
 }

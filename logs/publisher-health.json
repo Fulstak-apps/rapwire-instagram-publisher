@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T19:31:26.689Z",
+  "checked_at": "2026-12-26T19:36:04.734Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-26T19:18:49.828Z",
-    "usage": 15,
+    "checked_at": "2026-12-26T19:33:58.096Z",
+    "usage": 14,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-26T19:33:49.828Z",
+    "next_check_at": "2026-12-26T19:48:58.096Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-26T20:59:06.596Z",
-  "publications": [
-    {
-      "file": "2841-the-end-of-the-year-is-here-but-these-albums-still-deserve-love-.json",
-      "id": "2841-the-end-of-the-year-is-here-but-these-albums-still-deserve-love-",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "18121286875840000"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

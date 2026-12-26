@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T09:45:57.344Z",
+  "checked_at": "2026-12-26T10:48:29.371Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-26T09:43:47.919Z",
-    "usage": 11,
+    "checked_at": "2026-12-26T10:48:10.305Z",
+    "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-26T09:58:47.919Z",
+    "next_check_at": "2026-12-26T11:03:10.305Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,17 +26,17 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 11,
-    "platform_quota_usage": 11,
-    "instagram_remaining": 1,
-    "reserved_story_slots": 0,
-    "next_feed_eligible_at": "2026-12-26T03:28:35.883Z",
-    "next_budget_eligible_at": null,
-    "feed_allowed": true,
-    "story_allowed": true
+    "instagram_usage": 12,
+    "platform_quota_usage": 12,
+    "instagram_remaining": 0,
+    "reserved_story_slots": 1,
+    "next_feed_eligible_at": "2026-12-26T14:39:30.380Z",
+    "next_budget_eligible_at": "2026-12-26T14:39:30.380Z",
+    "feed_allowed": false,
+    "story_allowed": false
   },
   "instagram_steps": 1,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,25 +45,33 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-26T09:43:48.306Z",
-    "usage": 13,
+    "checked_at": "2026-12-26T10:46:00.846Z",
+    "usage": 14,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-26T09:58:48.306Z",
+    "next_check_at": "2026-12-26T11:01:00.846Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-26T10:14:49.984Z",
-  "publications": [],
-  "failures": [
+  "threads_next_eligible_at": "2026-12-26T12:18:28.958Z",
+  "publications": [
     {
-      "file": "2829-watch-out-player-warning-shot-sent-he-started-it.json",
-      "id": "2829-watch-out-player-warning-shot-sent-he-started-it",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "instagram_story: ERROR; media refresh required after 3 failed containers"
+      "file": "2833-a-ap-rocky-and-rihanna-made-a-stylish-appearance-together-as-the.json",
+      "id": "2833-a-ap-rocky-and-rihanna-made-a-stylish-appearance-together-as-the",
+      "platform": "instagram",
+      "status": "published",
+      "media_id": "17999832687116796",
+      "content_type": "video"
+    },
+    {
+      "file": "2837-travis-scott-really-turned-gta-6-into-a-live-action-music-video-.json",
+      "id": "2837-travis-scott-really-turned-gta-6-into-a-live-action-music-video-",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "17909848821607798"
     }
   ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T12:26:36.114Z",
+  "checked_at": "2026-12-27T12:33:59.598Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,8 +35,8 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
-  "threads_steps": 1,
+  "instagram_steps": 0,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,23 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-27T13:56:35.831Z",
-  "publications": [
-    {
-      "file": "2857-all-ray-j-wanted-was-a-hug.json",
-      "id": "2857-all-ray-j-wanted-was-a-hug",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18125131354956098",
-      "content_type": "video"
-    },
-    {
-      "file": "2861-a-u-s-army-soldier-gave-his-kids-the-greatest-christmas-gift-the.json",
-      "id": "2861-a-u-s-army-soldier-gave-his-kids-the-greatest-christmas-gift-the",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "17959453818289541"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

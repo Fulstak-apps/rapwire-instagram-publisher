@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T00:29:22.953Z",
+  "checked_at": "2026-12-27T01:05:17.045Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-27T00:24:16.851Z",
+    "checked_at": "2026-12-27T01:03:01.541Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-27T00:39:16.851Z",
+    "next_check_at": "2026-12-27T01:18:01.542Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-27T00:29:22.577Z",
-    "usage": 13,
+    "checked_at": "2026-12-27T01:03:02.093Z",
+    "usage": 14,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-27T00:44:22.577Z",
+    "next_check_at": "2026-12-27T01:18:02.093Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-27T00:36:08.594Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-27T02:35:16.546Z",
+  "publications": [
+    {
+      "file": "2852-duke-dennis-had-one-of-those-moments-that-reminds-you-there-is-s.json",
+      "id": "2852-duke-dennis-had-one-of-those-moments-that-reminds-you-there-is-s",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "17902362408416175"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

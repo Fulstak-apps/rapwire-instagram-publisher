@@ -1,20 +1,17 @@
 {
-  "reserve_count": 38,
-  "reserve_hours": 19,
+  "reserve_count": 39,
+  "reserve_hours": 19.5,
   "reserve_low": false,
   "queue_empty": false,
   "overdue": false,
   "cap_held": true,
-  "health_stale": false,
+  "health_stale": true,
   "processing": [],
   "blocked": false,
   "threads_pending": true,
-  "threads_video_overdue": true,
+  "threads_video_overdue": false,
   "threads_blocked": false,
   "ready": [
-    "2854-blueface-stunna-girl-started-laughing-after-blueface-s-girlfrien",
-    "2855-lil-tjay-says-summyah-fell-in-love-w-him-for-48-hours-dam",
-    "2856-brehs-just-dropped-on-one-she-going-crazy-from-nyc-streets-sayin",
     "2857-all-ray-j-wanted-was-a-hug",
     "2858-jake-paul-got-knocked-out-in-his-boxing-match-today",
     "2859-blueface-s-life-is-really-a-movie-he-started-his-day-with-his-gi",
@@ -49,10 +46,14 @@
     "2888-druski-was-clearly-not-expecting-that-moment-after-hearing-dwayn",
     "2889-blueface-announces-he-s-temporarily-retiring-from-streaming-afte",
     "2890-2026-was-so-stacked-this-needed-a-part-2-lists-5-albums-dropped-",
-    "2891-s-o-to-everyone-that-came-out-and-supported-the-giveaway-and-i-w"
+    "2891-s-o-to-everyone-that-came-out-and-supported-the-giveaway-and-i-w",
+    "2892-polo-g-mom-goes-off-on-her-daughter-and-blames-polo-g-current-ca",
+    "2893-thank-you-dad-soulja-boy-s-son-had-the-most-wholesome-reaction-t",
+    "2894-lil-tjay-closing-out-the-year-with-another-drop-how-s-it-soundin",
+    "2895-crazy-scenes-from-sq1-after-an-alleged-brawl-breaks-out-in-the-m"
   ],
-  "dispatch": true,
-  "reason": "missed_threads_video_window",
-  "checked_at": "2026-12-27T02:24:54.171Z",
+  "dispatch": false,
+  "reason": "cap_held",
+  "checked_at": "2026-12-27T09:02:54.791Z",
   "deferred": []
 }

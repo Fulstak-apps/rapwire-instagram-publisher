@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T09:31:48.490Z",
+  "checked_at": "2026-12-27T10:48:04.036Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-27T09:29:41.132Z",
+    "checked_at": "2026-12-27T10:45:49.417Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-27T09:44:41.132Z",
+    "next_check_at": "2026-12-27T11:00:49.417Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-27T09:29:41.646Z",
-    "usage": 13,
+    "checked_at": "2026-12-27T10:45:49.978Z",
+    "usage": 14,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-27T09:44:41.646Z",
+    "next_check_at": "2026-12-27T11:00:49.978Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-27T10:06:34.329Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-27T12:18:03.541Z",
+  "publications": [
+    {
+      "file": "2860-the-ultimate-orange-showdown-made-play-orange-this-or-that-on-so.json",
+      "id": "2860-the-ultimate-orange-showdown-made-play-orange-this-or-that-on-so",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18118278776590071"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

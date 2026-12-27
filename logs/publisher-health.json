@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T15:18:29.677Z",
+  "checked_at": "2026-12-27T15:59:19.916Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-27T15:18:28.147Z",
+    "checked_at": "2026-12-27T15:59:12.599Z",
     "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-27T15:33:28.147Z",
+    "next_check_at": "2026-12-27T16:14:12.599Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": true
   },
   "instagram_steps": 1,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,17 +45,33 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-27T15:16:20.555Z",
-    "usage": 13,
+    "checked_at": "2026-12-27T15:56:48.102Z",
+    "usage": 14,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-27T15:31:20.555Z",
+    "next_check_at": "2026-12-27T16:11:48.102Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-27T15:29:47.829Z",
-  "publications": [],
-  "failures": [],
+  "threads_next_eligible_at": "2026-12-27T17:29:10.639Z",
+  "publications": [
+    {
+      "file": "2863-big-sad-1900-says-free-lil-durk-and-sends-love-to-all-the-real-o.json",
+      "id": "2863-big-sad-1900-says-free-lil-durk-and-sends-love-to-all-the-real-o",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "17896856982623275"
+    }
+  ],
+  "failures": [
+    {
+      "file": "2857-all-ray-j-wanted-was-a-hug.json",
+      "id": "2857-all-ray-j-wanted-was-a-hug",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"A1Mtx_CMFdzEYHTSO9vIRnQ\"}}"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

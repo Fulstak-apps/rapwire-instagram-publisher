@@ -1,20 +1,17 @@
 {
-  "reserve_count": 39,
-  "reserve_hours": 19.5,
+  "reserve_count": 36,
+  "reserve_hours": 18,
   "reserve_low": false,
   "queue_empty": false,
-  "overdue": false,
-  "cap_held": true,
-  "health_stale": true,
+  "overdue": true,
+  "cap_held": false,
+  "health_stale": false,
   "processing": [],
   "blocked": false,
   "threads_pending": true,
   "threads_video_overdue": false,
   "threads_blocked": false,
   "ready": [
-    "2857-all-ray-j-wanted-was-a-hug",
-    "2858-jake-paul-got-knocked-out-in-his-boxing-match-today",
-    "2859-blueface-s-life-is-really-a-movie-he-started-his-day-with-his-gi",
     "2860-the-ultimate-orange-showdown-made-play-orange-this-or-that-on-so",
     "2861-a-u-s-army-soldier-gave-his-kids-the-greatest-christmas-gift-the",
     "2862-blueface-spent-christmas-eve-with-his-son-jonathan-jr-surprising",
@@ -52,8 +49,8 @@
     "2894-lil-tjay-closing-out-the-year-with-another-drop-how-s-it-soundin",
     "2895-crazy-scenes-from-sq1-after-an-alleged-brawl-breaks-out-in-the-m"
   ],
-  "dispatch": false,
-  "reason": "cap_held",
-  "checked_at": "2026-12-27T09:02:54.791Z",
+  "dispatch": true,
+  "reason": "missed_feed_window",
+  "checked_at": "2026-12-27T15:59:50.085Z",
   "deferred": []
 }

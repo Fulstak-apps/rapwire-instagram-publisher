@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T00:24:28.072Z",
+  "checked_at": "2026-12-27T00:29:22.953Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-27T00:14:10.102Z",
-    "usage": 14,
+    "checked_at": "2026-12-27T00:29:22.577Z",
+    "usage": 13,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-27T00:29:10.102Z",
+    "next_check_at": "2026-12-27T00:44:22.577Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-27T00:36:08.594Z",
-  "publications": [
-    {
-      "file": "2842-tobey-maguire-was-clearly-not-expecting-that-kind-of-question-th.json",
-      "id": "2842-tobey-maguire-was-clearly-not-expecting-that-kind-of-question-th",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "18145562179711903"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

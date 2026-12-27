@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T14:50:28.957Z",
+  "checked_at": "2026-12-27T15:18:29.677Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-27T14:50:24.435Z",
+    "checked_at": "2026-12-27T15:18:28.147Z",
     "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-27T15:05:24.435Z",
+    "next_check_at": "2026-12-27T15:33:28.147Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-27T14:45:14.846Z",
-    "usage": 14,
+    "checked_at": "2026-12-27T15:16:20.555Z",
+    "usage": 13,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-27T15:00:14.846Z",
+    "next_check_at": "2026-12-27T15:31:20.555Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-27T15:29:47.829Z",
   "publications": [],
-  "failures": [
-    {
-      "file": "2857-all-ray-j-wanted-was-a-hug.json",
-      "id": "2857-all-ray-j-wanted-was-a-hug",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AtfumFA4GaNAGLBLrnazKoh\"}}"
-    }
-  ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

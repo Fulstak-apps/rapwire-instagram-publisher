@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T02:51:44.706Z",
+  "checked_at": "2026-12-28T02:56:39.925Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-28T02:39:17.601Z",
+    "checked_at": "2026-12-28T02:54:25.348Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-28T02:54:17.601Z",
+    "next_check_at": "2026-12-28T03:09:25.348Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-28T02:39:18.155Z",
-    "usage": 13,
+    "checked_at": "2026-12-28T02:54:25.752Z",
+    "usage": 14,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-28T02:54:18.155Z",
+    "next_check_at": "2026-12-28T03:09:25.752Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-28T02:53:28.135Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-28T04:26:39.400Z",
+  "publications": [
+    {
+      "file": "2876-who-y-all-taking-in-this-fight-6.json",
+      "id": "2876-who-y-all-taking-in-this-fight-6",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "17962842636324544"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

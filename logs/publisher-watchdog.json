@@ -1,21 +1,17 @@
 {
-  "reserve_count": 29,
-  "reserve_hours": 14.5,
+  "reserve_count": 31,
+  "reserve_hours": 15.5,
   "reserve_low": false,
   "queue_empty": false,
-  "overdue": false,
+  "overdue": true,
   "cap_held": true,
-  "health_stale": false,
-  "processing": [
-    "2874-new-jersey-s-own-and-chicago-s-are-putting-two-different-worlds-"
-  ],
+  "health_stale": true,
+  "processing": [],
   "blocked": false,
   "threads_pending": true,
-  "threads_video_overdue": false,
+  "threads_video_overdue": true,
   "threads_blocked": false,
   "ready": [
-    "2874-new-jersey-s-own-and-chicago-s-are-putting-two-different-worlds-",
-    "2875-blueface-stopped-by-jaidyn-s-house-to-give-his-kids-javaughn-jou",
     "2876-who-y-all-taking-in-this-fight-6",
     "2877-kodak-black-praises-a-fan-for-keeping-his-location-private-after",
     "2878-why-they-rob-the-homie-on-christmas-while-he-on-live",
@@ -42,10 +38,14 @@
     "2899-druski-couldn-t-keep-a-straight-face-after-a-guy-pulled-up-to-hi",
     "2900-the-tension-surrounding-polo-g-s-family-is-making-headlines-once",
     "2901-boosie-s-family-really-got-him-his-own-gas-tank-for-christmas-so",
-    "2902-it-took-every-ounce-of-courage-for-bro-to-say-it-6-via"
+    "2902-it-took-every-ounce-of-courage-for-bro-to-say-it-6-via",
+    "2903-deserves-more-love-for-how-he-plays-with-his-words-s-k-a-t-e-is-",
+    "2904-plaqueboymax-debuts-his-new-look-after-getting-a-silk-press",
+    "2905-man-shooting-a-wall-and-stealing-a-tv-butt-naked-reaction-video",
+    "2906-blueface-s-bm-nevaeh-pulled-up-to-his-house-and-trashed-the-plac"
   ],
-  "dispatch": false,
-  "reason": "cap_held",
-  "checked_at": "2026-12-28T00:03:41.349Z",
+  "dispatch": true,
+  "reason": "missed_threads_video_window",
+  "checked_at": "2026-12-28T05:57:59.052Z",
   "deferred": []
 }

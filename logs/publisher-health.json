@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T11:58:26.957Z",
+  "checked_at": "2026-12-28T14:05:46.602Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-28T11:56:12.560Z",
-    "usage": 12,
+    "checked_at": "2026-12-28T14:03:29.888Z",
+    "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-28T12:11:12.560Z",
+    "next_check_at": "2026-12-28T14:18:29.888Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,16 +26,16 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 12,
-    "platform_quota_usage": 12,
-    "instagram_remaining": 0,
+    "instagram_usage": 11,
+    "platform_quota_usage": 11,
+    "instagram_remaining": 1,
     "reserved_story_slots": 0,
-    "next_feed_eligible_at": "2026-12-28T12:26:28.136Z",
-    "next_budget_eligible_at": "2026-12-28T12:26:28.136Z",
-    "feed_allowed": false,
-    "story_allowed": false
+    "next_feed_eligible_at": "2026-12-28T03:38:24.449Z",
+    "next_budget_eligible_at": null,
+    "feed_allowed": true,
+    "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,25 +45,33 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-28T11:56:13.054Z",
-    "usage": 14,
+    "checked_at": "2026-12-28T14:03:29.261Z",
+    "usage": 13,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-28T12:11:13.054Z",
+    "next_check_at": "2026-12-28T14:18:29.261Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-28T13:28:26.354Z",
+  "threads_next_eligible_at": "2026-12-28T15:35:46.182Z",
   "publications": [
     {
-      "file": "2881-ceddy-nash-explains-the-run-in-with-nba-youngboy-crew-he-says-he.json",
-      "id": "2881-ceddy-nash-explains-the-run-in-with-nba-youngboy-crew-he-says-he",
+      "file": "2882-the-person-who-pulled-my-dread-was-a-fan-and-not-nba-we-chopped-.json",
+      "id": "2882-the-person-who-pulled-my-dread-was-a-fan-and-not-nba-we-chopped-",
       "platform": "threads",
       "status": "published",
-      "media_id": "18071100173628169"
+      "media_id": "18142443589643161"
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2879-ralo-speaks-on-thug.json",
+      "id": "2879-ralo-speaks-on-thug",
+      "platform": "instagram",
+      "status": "failed",
+      "error": "instagram: ERROR; retry after 2026-12-28T14:35:38.038Z: Error: Media upload has failed with error code 2207077"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

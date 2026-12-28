@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T06:01:12.186Z",
+  "checked_at": "2026-12-28T07:42:23.382Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-28T06:01:02.582Z",
+    "checked_at": "2026-12-28T07:40:08.851Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-28T06:16:02.582Z",
+    "next_check_at": "2026-12-28T07:55:08.851Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,30 +45,23 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-28T05:58:44.630Z",
+    "checked_at": "2026-12-28T07:40:09.226Z",
     "usage": 14,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-28T06:13:44.630Z",
+    "next_check_at": "2026-12-28T07:55:09.226Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-28T07:31:00.837Z",
+  "threads_next_eligible_at": "2026-12-28T09:12:22.969Z",
   "publications": [
     {
-      "file": "2878-why-they-rob-the-homie-on-christmas-while-he-on-live.json",
-      "id": "2878-why-they-rob-the-homie-on-christmas-while-he-on-live",
+      "file": "2879-ralo-speaks-on-thug.json",
+      "id": "2879-ralo-speaks-on-thug",
       "platform": "threads",
       "status": "published",
-      "media_id": "17957187282050943"
-    },
-    {
-      "file": "2875-blueface-stopped-by-jaidyn-s-house-to-give-his-kids-javaughn-jou.json",
-      "id": "2875-blueface-stopped-by-jaidyn-s-house-to-give-his-kids-javaughn-jou",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "17922470514508067"
+      "media_id": "18087674714722293"
     }
   ],
   "failures": [],

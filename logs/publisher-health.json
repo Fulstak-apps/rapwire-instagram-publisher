@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T01:14:55.156Z",
+  "checked_at": "2026-12-28T01:20:29.226Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-28T01:03:12.945Z",
+    "checked_at": "2026-12-28T01:18:21.150Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-28T01:18:12.945Z",
+    "next_check_at": "2026-12-28T01:33:21.150Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 0,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,11 +45,11 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-28T01:03:13.274Z",
-    "usage": 14,
+    "checked_at": "2026-12-28T01:18:21.413Z",
+    "usage": 13,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-28T01:18:13.274Z",
+    "next_check_at": "2026-12-28T01:33:21.413Z",
     "reason": "Capacity available",
     "valid": true
   },

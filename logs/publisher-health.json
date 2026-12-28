@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T21:13:10.647Z",
+  "checked_at": "2026-12-28T23:29:09.273Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-28T21:13:09.848Z",
+    "checked_at": "2026-12-28T23:26:39.475Z",
     "usage": 7,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-28T21:28:09.848Z",
+    "next_check_at": "2026-12-28T23:41:39.475Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -30,9 +30,9 @@
     "platform_quota_usage": 7,
     "instagram_remaining": 5,
     "reserved_story_slots": 1,
-    "next_feed_eligible_at": "2026-12-28T19:44:55.428Z",
+    "next_feed_eligible_at": "2026-12-29T00:56:51.192Z",
     "next_budget_eligible_at": null,
-    "feed_allowed": true,
+    "feed_allowed": false,
     "story_allowed": true
   },
   "instagram_steps": 1,
@@ -45,25 +45,33 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-28T21:10:53.452Z",
+    "checked_at": "2026-12-28T23:26:38.169Z",
     "usage": 12,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-28T21:25:53.452Z",
+    "next_check_at": "2026-12-28T23:41:38.169Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-28T22:43:08.943Z",
+  "threads_next_eligible_at": "2026-12-29T00:59:07.702Z",
   "publications": [
     {
-      "file": "2889-blueface-announces-he-s-temporarily-retiring-from-streaming-afte.json",
-      "id": "2889-blueface-announces-he-s-temporarily-retiring-from-streaming-afte",
+      "file": "2890-2026-was-so-stacked-this-needed-a-part-2-lists-5-albums-dropped-.json",
+      "id": "2890-2026-was-so-stacked-this-needed-a-part-2-lists-5-albums-dropped-",
       "platform": "threads",
       "status": "published",
-      "media_id": "18663401173006465"
+      "media_id": "18143520580732030"
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2882-the-person-who-pulled-my-dread-was-a-fan-and-not-nba-we-chopped-.json",
+      "id": "2882-the-person-who-pulled-my-dread-was-a-fan-and-not-nba-we-chopped-",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "instagram_story: ERROR; retry after 2026-12-29T00:29:08.387Z: Error: Media upload has failed with error code 2207085"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

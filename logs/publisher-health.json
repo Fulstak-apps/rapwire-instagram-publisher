@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T00:00:46.976Z",
+  "checked_at": "2026-12-29T00:05:56.996Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,15 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-29T00:59:07.702Z",
-  "publications": [
-    {
-      "file": "2889-blueface-announces-he-s-temporarily-retiring-from-streaming-afte.json",
-      "id": "2889-blueface-announces-he-s-temporarily-retiring-from-streaming-afte",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "18125786105093846"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

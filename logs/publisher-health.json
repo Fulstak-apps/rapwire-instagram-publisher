@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T23:45:17.961Z",
+  "checked_at": "2026-12-29T23:55:02.514Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,8 +35,8 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
-  "threads_steps": 1,
+  "instagram_steps": 0,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,23 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-30T01:15:17.398Z",
-  "publications": [
-    {
-      "file": "2903-deserves-more-love-for-how-he-plays-with-his-words-s-k-a-t-e-is-.json",
-      "id": "2903-deserves-more-love-for-how-he-plays-with-his-words-s-k-a-t-e-is-",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "17987489211174296",
-      "content_type": "video"
-    },
-    {
-      "file": "2905-man-shooting-a-wall-and-stealing-a-tv-butt-naked-reaction-video.json",
-      "id": "2905-man-shooting-a-wall-and-stealing-a-tv-butt-naked-reaction-video",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18184574974387212"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

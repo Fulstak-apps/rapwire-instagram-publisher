@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T01:06:46.420Z",
+  "checked_at": "2026-12-29T01:11:30.635Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,15 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-29T02:31:35.195Z",
-  "publications": [
-    {
-      "file": "2891-s-o-to-everyone-that-came-out-and-supported-the-giveaway-and-i-w.json",
-      "id": "2891-s-o-to-everyone-that-came-out-and-supported-the-giveaway-and-i-w",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "18159228919543641"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

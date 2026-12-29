@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T05:44:25.301Z",
+  "checked_at": "2026-12-29T05:49:06.601Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,8 +35,8 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
-  "threads_steps": 1,
+  "instagram_steps": 0,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,23 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-29T07:14:12.329Z",
-  "publications": [
-    {
-      "file": "2897-blueface-s-family-drama-has-officially-become-a-puppet-show-a-fa.json",
-      "id": "2897-blueface-s-family-drama-has-officially-become-a-puppet-show-a-fa",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18067162427801544"
-    },
-    {
-      "file": "2897-blueface-s-family-drama-has-officially-become-a-puppet-show-a-fa.json",
-      "id": "2897-blueface-s-family-drama-has-officially-become-a-puppet-show-a-fa",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18103360025122412",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

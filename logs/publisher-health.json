@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T10:40:53.966Z",
+  "checked_at": "2026-12-30T10:45:42.983Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-30T10:28:31.117Z",
+    "checked_at": "2026-12-30T10:43:36.283Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-30T10:43:31.117Z",
+    "next_check_at": "2026-12-30T10:58:36.283Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -36,7 +36,7 @@
     "story_allowed": false
   },
   "instagram_steps": 0,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,15 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-30T12:10:53.177Z",
-  "publications": [
-    {
-      "file": "2912-no-jumper-boss-adam22-mentioned-california-landlord-ceddy-nash-i.json",
-      "id": "2912-no-jumper-boss-adam22-mentioned-california-landlord-ceddy-nash-i",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18046958162660732"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

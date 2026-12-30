@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T04:26:51.122Z",
+  "checked_at": "2026-12-30T04:31:29.697Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,8 +35,8 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
-  "threads_steps": 1,
+  "instagram_steps": 0,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,23 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-30T05:56:39.167Z",
-  "publications": [
-    {
-      "file": "2908-a-new-york-man-is-going-viral-after-being-spotted-with-what-migh.json",
-      "id": "2908-a-new-york-man-is-going-viral-after-being-spotted-with-what-migh",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "17995470882095324"
-    },
-    {
-      "file": "2908-a-new-york-man-is-going-viral-after-being-spotted-with-what-migh.json",
-      "id": "2908-a-new-york-man-is-going-viral-after-being-spotted-with-what-migh",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18080720906770089",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

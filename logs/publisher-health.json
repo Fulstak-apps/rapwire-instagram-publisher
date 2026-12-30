@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T02:57:45.778Z",
+  "checked_at": "2026-12-30T03:02:50.616Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,15 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-30T04:22:49.487Z",
-  "publications": [
-    {
-      "file": "2907-floydmayweather-is-already-making-sure-the-next-generation-under.json",
-      "id": "2907-floydmayweather-is-already-making-sure-the-next-generation-under",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "18121774904024713"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

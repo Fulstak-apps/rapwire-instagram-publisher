@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T04:08:36.553Z",
+  "checked_at": "2026-12-31T04:13:48.747Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-31T04:06:29.602Z",
+    "checked_at": "2026-12-31T04:13:43.488Z",
     "usage": 10,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-31T04:21:29.602Z",
+    "next_check_at": "2026-12-31T04:28:43.488Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-31T03:58:26.269Z",
+    "checked_at": "2026-12-31T04:13:41.702Z",
     "usage": 14,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-31T04:13:26.269Z",
+    "next_check_at": "2026-12-31T04:28:41.702Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-31T05:16:41.249Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2917-2026-has-been-an-amazing-year-for-quality-rap-continues-to-list-.json",
+      "id": "2917-2026-has-been-an-amazing-year-for-quality-rap-continues-to-list-",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AoM_hs926bejP0p0d-6osZ7\"}}"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

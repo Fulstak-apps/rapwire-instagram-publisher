@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T01:01:21.652Z",
+  "checked_at": "2026-12-31T02:11:40.970Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-31T00:51:06.236Z",
-    "usage": 12,
+    "checked_at": "2026-12-31T02:11:23.738Z",
+    "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-31T01:06:06.236Z",
+    "next_check_at": "2026-12-31T02:26:23.738Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,17 +26,17 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 12,
-    "platform_quota_usage": 12,
-    "instagram_remaining": 0,
-    "reserved_story_slots": 0,
-    "next_feed_eligible_at": "2026-12-31T01:23:55.418Z",
-    "next_budget_eligible_at": "2026-12-31T01:19:45.020Z",
+    "instagram_usage": 11,
+    "platform_quota_usage": 11,
+    "instagram_remaining": 1,
+    "reserved_story_slots": 1,
+    "next_feed_eligible_at": "2026-12-31T03:41:33.957Z",
+    "next_budget_eligible_at": null,
     "feed_allowed": false,
-    "story_allowed": false
+    "story_allowed": true
   },
-  "instagram_steps": 0,
-  "threads_steps": 0,
+  "instagram_steps": 1,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,17 +45,33 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-31T00:59:15.440Z",
+    "checked_at": "2026-12-31T02:09:14.943Z",
     "usage": 14,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-31T01:14:15.440Z",
+    "next_check_at": "2026-12-31T02:24:14.943Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-31T01:24:01.966Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-31T03:41:40.561Z",
+  "publications": [
+    {
+      "file": "2917-2026-has-been-an-amazing-year-for-quality-rap-continues-to-list-.json",
+      "id": "2917-2026-has-been-an-amazing-year-for-quality-rap-continues-to-list-",
+      "platform": "instagram",
+      "status": "published",
+      "media_id": "18255411010314126",
+      "content_type": "video"
+    },
+    {
+      "file": "2920-another-proclamation-for-who-came-out-to-clayton-county-in-have-.json",
+      "id": "2920-another-proclamation-for-who-came-out-to-clayton-county-in-have-",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "18120678554610148"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

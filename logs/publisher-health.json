@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T02:21:39.533Z",
+  "checked_at": "2026-12-31T02:27:01.762Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,17 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-31T02:09:14.943Z",
+    "checked_at": "2026-12-31T02:24:54.581Z",
     "usage": 14,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-31T02:24:14.943Z",
+    "next_check_at": "2026-12-31T02:39:54.581Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-31T03:41:40.561Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2917-2026-has-been-an-amazing-year-for-quality-rap-continues-to-list-.json",
+      "id": "2917-2026-has-been-an-amazing-year-for-quality-rap-continues-to-list-",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "instagram_story: ERROR; retry after 2026-12-31T02:57:00.897Z: Error: Media upload has failed with error code 2207032"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

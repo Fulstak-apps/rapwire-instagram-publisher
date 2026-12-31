@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T04:18:49.556Z",
+  "checked_at": "2026-12-31T04:23:49.465Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -56,6 +56,14 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-31T05:16:41.249Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2917-2026-has-been-an-amazing-year-for-quality-rap-continues-to-list-.json",
+      "id": "2917-2026-has-been-an-amazing-year-for-quality-rap-continues-to-list-",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "instagram_story: ERROR; media refresh required after 3 failed containers"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T02:11:40.970Z",
+  "checked_at": "2026-12-31T02:16:49.071Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-31T02:11:23.738Z",
+    "checked_at": "2026-12-31T02:16:44.488Z",
     "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-31T02:26:23.738Z",
+    "next_check_at": "2026-12-31T02:31:44.488Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -29,14 +29,14 @@
     "instagram_usage": 11,
     "platform_quota_usage": 11,
     "instagram_remaining": 1,
-    "reserved_story_slots": 1,
+    "reserved_story_slots": 0,
     "next_feed_eligible_at": "2026-12-31T03:41:33.957Z",
     "next_budget_eligible_at": null,
     "feed_allowed": false,
     "story_allowed": true
   },
   "instagram_steps": 1,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,23 +55,15 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2026-12-31T03:41:40.561Z",
-  "publications": [
+  "publications": [],
+  "failures": [
     {
       "file": "2917-2026-has-been-an-amazing-year-for-quality-rap-continues-to-list-.json",
       "id": "2917-2026-has-been-an-amazing-year-for-quality-rap-continues-to-list-",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18255411010314126",
-      "content_type": "video"
-    },
-    {
-      "file": "2920-another-proclamation-for-who-came-out-to-clayton-county-in-have-.json",
-      "id": "2920-another-proclamation-for-who-came-out-to-clayton-county-in-have-",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18120678554610148"
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AQgFFGzMeERc9BctLskhRxp\"}}"
     }
   ],
-  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

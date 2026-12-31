@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T18:38:39.593Z",
+  "checked_at": "2026-12-31T20:11:40.677Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2026-12-31T18:38:39.143Z",
+    "checked_at": "2026-12-31T20:11:29.889Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2026-12-31T18:53:39.143Z",
+    "next_check_at": "2026-12-31T20:26:29.889Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -29,14 +29,14 @@
     "instagram_usage": 12,
     "platform_quota_usage": 12,
     "instagram_remaining": 0,
-    "reserved_story_slots": 1,
-    "next_feed_eligible_at": "2026-12-31T18:45:01.959Z",
-    "next_budget_eligible_at": "2026-12-31T18:45:01.959Z",
+    "reserved_story_slots": 0,
+    "next_feed_eligible_at": "2026-12-31T20:13:13.312Z",
+    "next_budget_eligible_at": "2026-12-31T20:13:13.312Z",
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 0,
-  "threads_steps": 0,
+  "instagram_steps": 1,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,17 +45,32 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2026-12-31T18:38:39.284Z",
+    "checked_at": "2026-12-31T20:09:08.980Z",
     "usage": 13,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2026-12-31T18:53:39.284Z",
+    "next_check_at": "2026-12-31T20:24:08.980Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2026-12-31T19:54:50.423Z",
-  "publications": [],
+  "threads_next_eligible_at": "2026-12-31T21:41:27.471Z",
+  "publications": [
+    {
+      "file": "2930-the-biggest-bauce-taken-in-custody-like-a-boss-bro-ain-t-even-ta.json",
+      "id": "2930-the-biggest-bauce-taken-in-custody-like-a-boss-bro-ain-t-even-ta",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "17937627759428199"
+    },
+    {
+      "file": "2923-and-somehow-it-all-came-together-perfectly-lil-wayne-really-brou.json",
+      "id": "2923-and-somehow-it-all-came-together-perfectly-lil-wayne-really-brou",
+      "platform": "instagram_story",
+      "status": "published",
+      "media_id": "18119715440243149"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

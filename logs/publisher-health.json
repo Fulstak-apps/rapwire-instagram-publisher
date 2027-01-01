@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T21:53:17.427Z",
+  "checked_at": "2027-01-01T21:58:08.610Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,25 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2027-01-01T21:40:51.015Z",
+    "checked_at": "2027-01-01T21:56:02.136Z",
     "usage": 13,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2027-01-01T21:55:51.015Z",
+    "next_check_at": "2027-01-01T22:11:02.136Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2027-01-01T23:13:07.188Z",
-  "publications": [
-    {
-      "file": "2946-gucci-ceo-luca-de-meo-calls-top-customers-who-spend-20k-to-100k-.json",
-      "id": "2946-gucci-ceo-luca-de-meo-calls-top-customers-who-spend-20k-to-100k-",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "17877695739692976"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

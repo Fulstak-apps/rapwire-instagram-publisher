@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T00:50:48.541Z",
+  "checked_at": "2027-01-01T00:56:10.531Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2027-01-01T00:43:45.863Z",
+    "checked_at": "2027-01-01T00:55:58.145Z",
     "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2027-01-01T00:58:45.863Z",
+    "next_check_at": "2027-01-01T01:10:58.145Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -29,14 +29,14 @@
     "instagram_usage": 12,
     "platform_quota_usage": 12,
     "instagram_remaining": 0,
-    "reserved_story_slots": 1,
-    "next_feed_eligible_at": "2027-01-01T01:27:44.151Z",
-    "next_budget_eligible_at": "2027-01-01T00:51:14.296Z",
+    "reserved_story_slots": 0,
+    "next_feed_eligible_at": "2027-01-01T02:11:33.957Z",
+    "next_budget_eligible_at": "2027-01-01T02:11:33.957Z",
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 0,
-  "threads_steps": 0,
+  "instagram_steps": 1,
+  "threads_steps": 1,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,17 +45,32 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2027-01-01T00:38:15.028Z",
-    "usage": 12,
+    "checked_at": "2027-01-01T00:53:38.009Z",
+    "usage": 13,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2027-01-01T00:53:15.028Z",
+    "next_check_at": "2027-01-01T01:08:38.009Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
-  "threads_next_eligible_at": "2027-01-01T00:53:30.781Z",
-  "publications": [],
+  "threads_next_eligible_at": "2027-01-01T02:25:56.209Z",
+  "publications": [
+    {
+      "file": "2932-shiestyvelli-playing-soccer-in-jail-while-patiently-waiting-on-t.json",
+      "id": "2932-shiestyvelli-playing-soccer-in-jail-while-patiently-waiting-on-t",
+      "platform": "threads",
+      "status": "published",
+      "media_id": "17881206522587714"
+    },
+    {
+      "file": "2925-there-seems-to-be-no-middle-ground-with-tim-s-these-days-which-w.json",
+      "id": "2925-there-seems-to-be-no-middle-ground-with-tim-s-these-days-which-w",
+      "platform": "instagram_story",
+      "status": "published",
+      "media_id": "17925864372531674"
+    }
+  ],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

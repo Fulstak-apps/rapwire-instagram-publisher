@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T21:48:46.767Z",
+  "checked_at": "2027-01-01T21:53:17.427Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2027-01-01T21:48:34.333Z",
-    "usage": 11,
+    "checked_at": "2027-01-01T21:53:07.907Z",
+    "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2027-01-01T22:03:34.333Z",
+    "next_check_at": "2027-01-01T22:08:07.907Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,14 +26,14 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 11,
-    "platform_quota_usage": 11,
-    "instagram_remaining": 1,
+    "instagram_usage": 12,
+    "platform_quota_usage": 12,
+    "instagram_remaining": 0,
     "reserved_story_slots": 1,
-    "next_feed_eligible_at": "2027-01-01T23:18:46.358Z",
-    "next_budget_eligible_at": null,
+    "next_feed_eligible_at": "2027-01-01T23:23:42.647Z",
+    "next_budget_eligible_at": "2027-01-01T23:23:42.647Z",
     "feed_allowed": false,
-    "story_allowed": true
+    "story_allowed": false
   },
   "instagram_steps": 1,
   "threads_steps": 0,
@@ -57,12 +57,11 @@
   "threads_next_eligible_at": "2027-01-01T23:13:07.188Z",
   "publications": [
     {
-      "file": "2947-welcome-to-the-busta-rhymes-extended-universe-arab-money-by-is-t.json",
-      "id": "2947-welcome-to-the-busta-rhymes-extended-universe-arab-money-by-is-t",
-      "platform": "instagram",
+      "file": "2946-gucci-ceo-luca-de-meo-calls-top-customers-who-spend-20k-to-100k-.json",
+      "id": "2946-gucci-ceo-luca-de-meo-calls-top-customers-who-spend-20k-to-100k-",
+      "platform": "instagram_story",
       "status": "published",
-      "media_id": "18125065765995669",
-      "content_type": "video"
+      "media_id": "17877695739692976"
     }
   ],
   "failures": [],

@@ -1,21 +1,19 @@
 {
-  "reserve_count": 32,
-  "reserve_hours": 16,
+  "reserve_count": 29,
+  "reserve_hours": 14.5,
   "reserve_low": false,
   "queue_empty": false,
-  "overdue": false,
+  "overdue": true,
   "cap_held": false,
   "health_stale": true,
-  "processing": [],
+  "processing": [
+    "2946-gucci-ceo-luca-de-meo-calls-top-customers-who-spend-20k-to-100k-"
+  ],
   "blocked": false,
   "threads_pending": true,
   "threads_video_overdue": true,
   "threads_blocked": false,
   "ready": [
-    "2942-that-transition-into-fetty-wap-s-verse-on-keke-is-undefeated-rel",
-    "2943-ye-is-dropping-all-is-love-from-war-greenscreen",
-    "2944-shop-with-a-cop",
-    "2945-katy-perry-and-chief-keef-linking-up-13-years-after-their-twitte",
     "2946-gucci-ceo-luca-de-meo-calls-top-customers-who-spend-20k-to-100k-",
     "2947-welcome-to-the-busta-rhymes-extended-universe-arab-money-by-is-t",
     "2948-all-caps-is-all-we-want-to-listen-to-one-of-the-biggest-movies-o",
@@ -43,10 +41,11 @@
     "2970-tylil-got-worried-after-a-police-officer-pulled-him-over-only-to",
     "2971-thank-you-2026-what-started-as-a-small-instagram-page-back-in-20",
     "2972-voice-of-the-v-music-video-out-now",
-    "2973-fans-say-finesse2tymes-is-going-to-end-up-tearing-a-muscle-after"
+    "2973-fans-say-finesse2tymes-is-going-to-end-up-tearing-a-muscle-after",
+    "2974-trying-to-enjoy-draco-while-future-keeps-reminding-you-of-your-s"
   ],
   "dispatch": true,
   "reason": "missed_threads_video_window",
-  "checked_at": "2027-01-01T11:54:18.641Z",
+  "checked_at": "2027-01-01T19:06:30.375Z",
   "deferred": []
 }

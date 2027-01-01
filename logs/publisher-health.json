@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T00:56:10.531Z",
+  "checked_at": "2027-01-01T01:00:56.599Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,8 +35,8 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
-  "threads_steps": 1,
+  "instagram_steps": 0,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -55,22 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2027-01-01T02:25:56.209Z",
-  "publications": [
-    {
-      "file": "2932-shiestyvelli-playing-soccer-in-jail-while-patiently-waiting-on-t.json",
-      "id": "2932-shiestyvelli-playing-soccer-in-jail-while-patiently-waiting-on-t",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "17881206522587714"
-    },
-    {
-      "file": "2925-there-seems-to-be-no-middle-ground-with-tim-s-these-days-which-w.json",
-      "id": "2925-there-seems-to-be-no-middle-ground-with-tim-s-these-days-which-w",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "17925864372531674"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

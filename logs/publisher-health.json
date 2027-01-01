@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T11:57:15.085Z",
+  "checked_at": "2027-01-01T12:17:29.841Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2027-01-01T11:57:13.748Z",
+    "checked_at": "2027-01-01T12:17:25.316Z",
     "usage": 9,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2027-01-01T12:12:13.748Z",
+    "next_check_at": "2027-01-01T12:32:25.316Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -29,14 +29,14 @@
     "instagram_usage": 9,
     "platform_quota_usage": 9,
     "instagram_remaining": 3,
-    "reserved_story_slots": 1,
+    "reserved_story_slots": 0,
     "next_feed_eligible_at": "2027-01-01T12:00:34.334Z",
     "next_budget_eligible_at": null,
-    "feed_allowed": false,
+    "feed_allowed": true,
     "story_allowed": true
   },
   "instagram_steps": 1,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -45,25 +45,25 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2027-01-01T11:54:56.988Z",
+    "checked_at": "2027-01-01T12:15:13.729Z",
     "usage": 13,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2027-01-01T12:09:56.988Z",
+    "next_check_at": "2027-01-01T12:30:13.730Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2027-01-01T13:27:12.744Z",
-  "publications": [
+  "publications": [],
+  "failures": [
     {
-      "file": "2942-that-transition-into-fetty-wap-s-verse-on-keke-is-undefeated-rel.json",
-      "id": "2942-that-transition-into-fetty-wap-s-verse-on-keke-is-undefeated-rel",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18038044430858537"
+      "file": "2941-we-made-pick-between-kendrick-lamar-and-nas-watch-this-clip-from.json",
+      "id": "2941-we-made-pick-between-kendrick-lamar-and-nas-watch-this-clip-from",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"A9QCovFoWY5NTzr7MCG8dXk\"}}"
     }
   ],
-  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

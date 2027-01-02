@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T03:57:37.583Z",
+  "checked_at": "2027-01-02T04:02:34.789Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2027-01-02T03:57:33.083Z",
-    "usage": 11,
+    "checked_at": "2027-01-02T04:02:25.679Z",
+    "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2027-01-02T04:12:33.083Z",
+    "next_check_at": "2027-01-02T04:17:25.679Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,17 +26,17 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 11,
-    "platform_quota_usage": 11,
-    "instagram_remaining": 1,
+    "instagram_usage": 12,
+    "platform_quota_usage": 12,
+    "instagram_remaining": 0,
     "reserved_story_slots": 1,
-    "next_feed_eligible_at": "2027-01-02T04:14:47.390Z",
-    "next_budget_eligible_at": null,
+    "next_feed_eligible_at": "2027-01-02T05:27:09.499Z",
+    "next_budget_eligible_at": "2027-01-02T05:27:09.499Z",
     "feed_allowed": false,
-    "story_allowed": true
+    "story_allowed": false
   },
   "instagram_steps": 1,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -57,21 +57,13 @@
   "threads_next_eligible_at": "2027-01-02T05:27:31.101Z",
   "publications": [
     {
-      "file": "2953-blueface-ends-the-contract-with-his-101-dalmation-ashley-after-f.json",
-      "id": "2953-blueface-ends-the-contract-with-his-101-dalmation-ashley-after-f",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "18419344021094094"
-    }
-  ],
-  "failures": [
-    {
-      "file": "2949-lil-tjay-never-lied-u-gotta-check-the-phone-allegations-are-not-.json",
-      "id": "2949-lil-tjay-never-lied-u-gotta-check-the-phone-allegations-are-not-",
+      "file": "2950-plaqueboymax-calls-out-lil-tony-following-the-rapper-s-arrest-on.json",
+      "id": "2950-plaqueboymax-calls-out-lil-tony-following-the-rapper-s-arrest-on",
       "platform": "instagram_story",
-      "status": "failed",
-      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AUHTyt2BNIRLk6_j6UXenEy\"}}"
+      "status": "published",
+      "media_id": "18063673382571595"
     }
   ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

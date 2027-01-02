@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T00:04:56.932Z",
+  "checked_at": "2027-01-02T00:09:55.134Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -55,15 +55,7 @@
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2027-01-02T00:47:17.230Z",
-  "publications": [
-    {
-      "file": "2948-all-caps-is-all-we-want-to-listen-to-one-of-the-biggest-movies-o.json",
-      "id": "2948-all-caps-is-all-we-want-to-listen-to-one-of-the-biggest-movies-o",
-      "platform": "instagram_story",
-      "status": "published",
-      "media_id": "17993713034881262"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

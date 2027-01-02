@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T00:55:21.002Z",
+  "checked_at": "2027-01-02T01:00:32.198Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2027-01-02T00:50:19.347Z",
-    "usage": 12,
+    "checked_at": "2027-01-02T01:00:26.759Z",
+    "usage": 11,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2027-01-02T01:05:19.347Z",
+    "next_check_at": "2027-01-02T01:15:26.759Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,16 +26,16 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 12,
-    "platform_quota_usage": 12,
-    "instagram_remaining": 0,
-    "reserved_story_slots": 1,
+    "instagram_usage": 11,
+    "platform_quota_usage": 11,
+    "instagram_remaining": 1,
+    "reserved_story_slots": 0,
     "next_feed_eligible_at": "2027-01-02T01:04:46.457Z",
-    "next_budget_eligible_at": "2027-01-02T00:56:09.728Z",
+    "next_budget_eligible_at": null,
     "feed_allowed": false,
-    "story_allowed": false
+    "story_allowed": true
   },
-  "instagram_steps": 0,
+  "instagram_steps": 1,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -56,6 +56,14 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2027-01-02T02:20:30.958Z",
   "publications": [],
-  "failures": [],
+  "failures": [
+    {
+      "file": "2947-welcome-to-the-busta-rhymes-extended-universe-arab-money-by-is-t.json",
+      "id": "2947-welcome-to-the-busta-rhymes-extended-universe-arab-money-by-is-t",
+      "platform": "instagram_story",
+      "status": "failed",
+      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"ActG8xathk6kUj-FKIV5pfY\"}}"
+    }
+  ],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T05:38:49.399Z",
+  "checked_at": "2027-01-02T05:43:33.938Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": false
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -45,26 +45,17 @@
   },
   "threads_interval_seconds": 5400,
   "threads_publishing_quota": {
-    "checked_at": "2027-01-02T05:26:17.324Z",
-    "usage": 14,
+    "checked_at": "2027-01-02T05:41:27.466Z",
+    "usage": 13,
     "total": 250,
     "blocked": false,
-    "next_check_at": "2027-01-02T05:41:17.324Z",
+    "next_check_at": "2027-01-02T05:56:27.466Z",
     "reason": "Capacity available",
     "valid": true
   },
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2027-01-02T07:01:46.342Z",
-  "publications": [
-    {
-      "file": "2956-comedian-kountry-wayne-fires-back-at-joe-budden-for-criticizing-.json",
-      "id": "2956-comedian-kountry-wayne-fires-back-at-joe-budden-for-criticizing-",
-      "platform": "instagram",
-      "status": "published",
-      "media_id": "18142329763572610",
-      "content_type": "video"
-    }
-  ],
+  "publications": [],
   "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T16:01:40.129Z",
+  "checked_at": "2027-01-02T16:06:29.698Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -35,7 +35,7 @@
     "feed_allowed": false,
     "story_allowed": true
   },
-  "instagram_steps": 1,
+  "instagram_steps": 0,
   "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
@@ -56,14 +56,6 @@
   "instagram_processing_interval_seconds": 120,
   "threads_next_eligible_at": "2027-01-02T16:41:01.443Z",
   "publications": [],
-  "failures": [
-    {
-      "file": "2962-it-s-queens-vs-harlem-was-forced-by-to-pick-between-dipset-vs-g-.json",
-      "id": "2962-it-s-queens-vs-harlem-was-forced-by-to-pick-between-dipset-vs-g-",
-      "platform": "instagram_story",
-      "status": "failed",
-      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AstsflDycqpYb_HrByKUIB8\"}}"
-    }
-  ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

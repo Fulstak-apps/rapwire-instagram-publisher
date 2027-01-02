@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T10:50:57.604Z",
+  "checked_at": "2027-01-02T10:57:23.866Z",
   "instagram_auth": {
     "available": true,
     "error": null
@@ -10,11 +10,11 @@
   },
   "instagram_cooldown_until": null,
   "instagram_publishing_quota": {
-    "checked_at": "2027-01-02T10:50:52.813Z",
-    "usage": 11,
+    "checked_at": "2027-01-02T10:57:14.102Z",
+    "usage": 12,
     "total": 100,
     "blocked": false,
-    "next_check_at": "2027-01-02T11:05:52.813Z",
+    "next_check_at": "2027-01-02T11:12:14.102Z",
     "manual_capacity_check_requested_at": "2026-09-02T15:26:50.000Z",
     "reason": "Capacity available",
     "detected_at": "2026-09-07T20:38:47.979Z",
@@ -26,17 +26,17 @@
   "delivery_policy": {
     "feed_interval_minutes": 90,
     "instagram_daily_cap": 12,
-    "instagram_usage": 11,
-    "platform_quota_usage": 11,
-    "instagram_remaining": 1,
-    "reserved_story_slots": 1,
-    "next_feed_eligible_at": "2027-01-02T07:08:48.724Z",
-    "next_budget_eligible_at": null,
+    "instagram_usage": 12,
+    "platform_quota_usage": 12,
+    "instagram_remaining": 0,
+    "reserved_story_slots": 0,
+    "next_feed_eligible_at": "2027-01-02T14:05:24.623Z",
+    "next_budget_eligible_at": "2027-01-02T14:05:24.623Z",
     "feed_allowed": false,
-    "story_allowed": true
+    "story_allowed": false
   },
   "instagram_steps": 1,
-  "threads_steps": 1,
+  "threads_steps": 0,
   "facebook_steps": 0,
   "instagram_recovery": {
     "item_id": null,
@@ -57,21 +57,13 @@
   "threads_next_eligible_at": "2027-01-02T12:20:50.995Z",
   "publications": [
     {
-      "file": "2960-blueface-ashley-have-officially-broken-up-blueface-kicked-her-ou.json",
-      "id": "2960-blueface-ashley-have-officially-broken-up-blueface-kicked-her-ou",
-      "platform": "threads",
-      "status": "published",
-      "media_id": "17940355740226191"
-    }
-  ],
-  "failures": [
-    {
-      "file": "2949-lil-tjay-never-lied-u-gotta-check-the-phone-allegations-are-not-.json",
-      "id": "2949-lil-tjay-never-lied-u-gotta-check-the-phone-allegations-are-not-",
+      "file": "2956-comedian-kountry-wayne-fires-back-at-joe-budden-for-criticizing-.json",
+      "id": "2956-comedian-kountry-wayne-fires-back-at-joe-budden-for-criticizing-",
       "platform": "instagram_story",
-      "status": "failed",
-      "error": "media_publish failed: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207032,\"is_transient\":false,\"error_user_msg\":\"Create media fail, please try to re-create media\",\"error_user_title\":\"Cannot Create Media\",\"fbtrace_id\":\"AVwGo_IIaLU2XsQOYh_8FNv\"}}"
+      "status": "published",
+      "media_id": "17902155123417331"
     }
   ],
+  "failures": [],
   "note": "A completed workflow is not proof of publication. Only published media IDs confirm delivery."
 }

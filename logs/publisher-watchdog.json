@@ -1,20 +1,17 @@
 {
-  "reserve_count": 39,
-  "reserve_hours": 19.5,
+  "reserve_count": 36,
+  "reserve_hours": 18,
   "reserve_low": false,
   "queue_empty": false,
-  "overdue": false,
+  "overdue": true,
   "cap_held": true,
-  "health_stale": false,
+  "health_stale": true,
   "processing": [],
   "blocked": false,
   "threads_pending": true,
   "threads_video_overdue": true,
   "threads_blocked": false,
   "ready": [
-    "2957-streamer-baeasia-was-livestreaming-behind-the-wheel-of-a-tesla-c",
-    "2958-throwback-to-chief-keef-s-grandma-giving-sosa-an-entire-lecture-",
-    "2959-there-s-nothing-quite-like-witnessing-a-little-one-reach-a-miles",
     "2960-blueface-ashley-have-officially-broken-up-blueface-kicked-her-ou",
     "2961-xxl-s-pass-or-play-is-back-this-isn-t-a-competition-just-putting",
     "2962-it-s-queens-vs-harlem-was-forced-by-to-pick-between-dipset-vs-g-",
@@ -54,6 +51,6 @@
   ],
   "dispatch": true,
   "reason": "missed_threads_video_window",
-  "checked_at": "2027-01-02T07:00:56.264Z",
+  "checked_at": "2027-01-02T14:18:40.458Z",
   "deferred": []
 }
